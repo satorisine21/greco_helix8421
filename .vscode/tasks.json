@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "start",
+			"path": "recoarmour21",
+			"problemMatcher": [
+				"$gulp-tsc"
+			],
+			"label": "npm: start - recoarmour21",
+			"detail": "next start"
+		}
+	]
+}
