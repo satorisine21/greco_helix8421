@@ -29,3 +29,30 @@ This repo includes a local container setup for testing Greco-style plain-languag
 ## Data model
 - SQL init file: `sql/10_greco_lab.sql`
 - API endpoint: `POST /api/greco` (body: `{ "command": "..." }`)
+
+## Archive IBM roundup (local or Supabase)
+
+Use this to inventory Android/scanner media from your `assurance` and OneDrive paths.
+
+### 1) Run inventory export
+From `grecoarmour21`:
+
+`npm run archive:roundup`
+
+Default roots scanned:
+- `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive`
+- `C:\Users\Sator\OneDrive\Pictures`
+- `E:\HPSCANS`
+
+Output:
+- CSV + summary JSON in `archive_roundups/` (repo root)
+
+### 2) Load into local Postgres or Supabase
+Run SQL once:
+- `sql/11_archive_media_inventory.sql`
+
+Then run with DB URL:
+
+`npm run archive:roundup -- --db-url "postgresql://..."`
+
+It upserts into `public.archive_media_inventory`.
