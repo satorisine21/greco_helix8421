@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "manifest_v1.json",
+  "title": "Greco Archive Manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "asset_id",
+    "original_path",
+    "ingest_time_utc",
+    "media_type",
+    "tags",
+    "collection",
+    "notes",
+    "hashes",
+    "dedupe",
+    "witness",
+    "derivatives"
+  ],
+  "properties": {
+    "asset_id": {"type": "string"},
+    "original_path": {"type": "string"},
+    "ingest_time_utc": {"type": "string", "format": "date-time"},
+    "media_type": {"type": "string", "enum": ["image", "pdf", "doc", "text", "unknown"]},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "collection": {"type": "string"},
+    "location": {"type": ["string", "null"]},
+    "notes": {"type": "string"},
+    "hashes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sha256", "size_bytes"],
+      "properties": {
+        "sha256": {"type": "string"},
+        "phash": {"type": ["string", "null"]},
+        "size_bytes": {"type": "integer"}
+      }
+    },
+    "dedupe": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "canonical_id": {"type": ["string", "null"]},
+        "variant_of": {"type": ["string", "null"]},
+        "similarity_score": {"type": ["number", "null"]}
+      }
+    },
+    "witness": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["run_id", "tool_versions", "command", "git_commit", "context"],
+      "properties": {
+        "run_id": {"type": "string"},
+        "tool_versions": {"type": "object", "additionalProperties": {"type": "string"}},
+        "command": {"type": "string"},
+        "git_commit": {"type": "string"},
+        "context": {"type": "object"}
+      }
+    },
+    "derivatives": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "thumb_path": {"type": ["string", "null"]},
+        "preview_path": {"type": ["string", "null"]},
+        "extracted_text_path": {"type": ["string", "null"]}
+      }
+    },
+    "ocr": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "engine": {"type": ["string", "null"]},
+        "language": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

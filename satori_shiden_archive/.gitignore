@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.pyc
+.venv*/
+.env*
+# node
+node_modules/
+.next/
+# data (do not commit)
+data/_inbox/
+data/_staging/
+data/_store/
+data/_thumbs/
+data/_reports/
+# misc
+.DS_Store
