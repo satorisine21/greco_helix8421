@@ -2,7 +2,10 @@ param(
   [string]$ReleaseRoot = ".\release",
   [string[]]$AssurRoots = @("C:\Users\ASSUR\OneDrive\Documents"),
   [switch]$SkipHarvest,
-  [switch]$SkipTests
+  [switch]$SkipTests,
+  [int]$RetainCount = 5,
+  [switch]$NoLatest,
+  [switch]$NoChecksums
 )
 
 Set-StrictMode -Version Latest
@@ -24,6 +27,20 @@ function Copy-IfExists {
   } else {
     Write-Host "WARN missing: $Source"
   }
+}
+
+function Write-Sha256File {
+  param([string]$BaseDir, [string]$OutPath)
+  $lines = @()
+  Get-ChildItem -Path $BaseDir -Recurse -File |
+    Sort-Object FullName |
+    ForEach-Object {
+      $hash = (Get-FileHash -Algorithm SHA256 -Path $_.FullName).Hash.ToLowerInvariant()
+      $rel = Resolve-Path -Path $_.FullName -Relative
+      if ($rel.StartsWith(".\")) { $rel = $rel.Substring(2) }
+      $lines += "$hash  $rel"
+    }
+  $lines | Set-Content -Path $OutPath -Encoding utf8
 }
 
 Run-Step "Run full consolidation pipeline" {
@@ -96,6 +113,64 @@ Run-Step "Zip packet" {
   $zipPath = $packetDir + ".zip"
   if (Test-Path $zipPath) { Remove-Item -Path $zipPath -Force }
   Compress-Archive -Path (Join-Path $packetDir "*") -DestinationPath $zipPath -CompressionLevel Optimal
+}
+
+if (-not $NoChecksums) {
+  Run-Step "Write checksums" {
+    $sumPath = Join-Path $packetDir "SHA256SUMS.txt"
+    Push-Location $packetDir
+    try {
+      Write-Sha256File -BaseDir "." -OutPath $sumPath
+    } finally {
+      Pop-Location
+    }
+    $zipPath = $packetDir + ".zip"
+    $zipHash = (Get-FileHash -Algorithm SHA256 -Path $zipPath).Hash.ToLowerInvariant()
+    $zipHash | Set-Content -Path ($zipPath + ".sha256.txt") -Encoding utf8
+  }
+}
+
+if (-not $NoLatest) {
+  Run-Step "Update latest packet mirror" {
+    $latestDir = Join-Path $ReleaseRoot "latest"
+    if (Test-Path $latestDir) {
+      Remove-Item -Path $latestDir -Recurse -Force
+    }
+    Copy-Item -Path $packetDir -Destination $latestDir -Recurse
+  }
+}
+
+if ($RetainCount -gt 0) {
+  Run-Step "Prune old packets (retain $RetainCount)" {
+    $packets = Get-ChildItem -Path $ReleaseRoot -Directory -Filter "greco_packet_*" |
+      Sort-Object Name -Descending
+    if ($packets.Count -gt $RetainCount) {
+      $toDelete = $packets[$RetainCount..($packets.Count - 1)]
+      foreach ($d in $toDelete) {
+        Remove-Item -Path $d.FullName -Recurse -Force
+        $z = $d.FullName + ".zip"
+        if (Test-Path $z) { Remove-Item -Path $z -Force }
+        $zh = $z + ".sha256.txt"
+        if (Test-Path $zh) { Remove-Item -Path $zh -Force }
+      }
+    }
+  }
+}
+
+Run-Step "Update release index" {
+  $indexPath = Join-Path $ReleaseRoot "RELEASE_INDEX.txt"
+  $lines = @()
+  $lines += "GRECO Release Index"
+  $lines += "Updated: " + (Get-Date -Format s)
+  $lines += ""
+  Get-ChildItem -Path $ReleaseRoot -Directory -Filter "greco_packet_*" |
+    Sort-Object Name -Descending |
+    ForEach-Object {
+      $zip = $_.FullName + ".zip"
+      $size = if (Test-Path $zip) { (Get-Item $zip).Length } else { 0 }
+      $lines += "$($_.Name)  zip_bytes=$size"
+    }
+  $lines | Set-Content -Path $indexPath -Encoding utf8
 }
 
 Write-Host "==> Complete"

@@ -151,6 +151,15 @@ Command:
 
 `powershell -ExecutionPolicy Bypass -File .\scripts\export-release-packet.ps1`
 
+Fast export:
+
+`powershell -ExecutionPolicy Bypass -File .\scripts\export-release-packet.ps1 -SkipHarvest -SkipTests`
+
+Options:
+- `-RetainCount 5` keep latest N timestamped packets and prune older ones
+- `-NoLatest` skip updating `release/latest`
+- `-NoChecksums` skip SHA256 output files
+
 ## Optional advanced lab
 
 Use `greco-failure-atlas/` for deterministic failure-mode geometry analysis and replay.
