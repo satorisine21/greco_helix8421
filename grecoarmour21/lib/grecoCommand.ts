@@ -124,7 +124,6 @@ export async function runGrecoCommand(
     ok: true,
     message: `Read ${read.rowCount} ${axis} entries from '${channel}'.`,
     rows: read.rows,
-    count: read.rowCount,
+    count: read.rowCount ?? 0,
   };
 }
-
