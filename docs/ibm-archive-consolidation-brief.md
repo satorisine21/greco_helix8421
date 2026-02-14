@@ -1,6 +1,6 @@
 # IBM Archive Consolidation Brief
 
-Generated: 2026-02-14T04:42:01
+Generated: 2026-02-14T04:42:22
 Source manifests:
 - `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\knowledge\greco_satori_manifest_2026-02-14T04-06-39.csv`
 - `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\assur_ibm_inventory.csv`
