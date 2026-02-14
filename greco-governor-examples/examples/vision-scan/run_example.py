@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from lib.commit_ledger import append_commit_record, build_commit_record
 from lib.governor import Metrics, Params, RFA, govern
 
 
@@ -23,7 +24,10 @@ def run(fixture_name: str):
         metrics=Metrics(**payload["metrics"]),
         params=params,
     )
-    print(f"fixture={fixture_name} verdict={decision.verdict} damp_mask={decision.damp_mask}")
+    record = build_commit_record(f"vision_{fixture_name}", to_rfa(payload["from_rfa"]), to_rfa(payload["observed_rfa"]), decision, payload)
+    ledger_path = ROOT / "examples" / "logs" / "commit_ledger.jsonl"
+    append_commit_record(ledger_path, record)
+    print(f"fixture={fixture_name} verdict={decision.verdict} damp_mask={decision.damp_mask} ledger={ledger_path}")
 
 
 if __name__ == "__main__":

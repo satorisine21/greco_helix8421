@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from lib.commit_ledger import append_commit_record, build_commit_record
 from lib.governor import Metrics, Params, RFA, govern
 
 
@@ -24,6 +25,10 @@ if __name__ == "__main__":
         params=Params(eps_e=0.05, kappa_e=0.12, h_max=0.75, v_max=0, o_max=0.65),
     )
 
+    record = build_commit_record("robotics_reject_fixture", to_rfa(fixture["from_rfa"]), to_rfa(fixture["observed_rfa"]), decision, fixture)
+    ledger_path = ROOT / "examples" / "logs" / "commit_ledger.jsonl"
+    append_commit_record(ledger_path, record)
+
     replay_log = {
         "proposal": "forward_step",
         "verdict": decision.verdict,
@@ -32,4 +37,4 @@ if __name__ == "__main__":
     }
     out = root / "examples" / "robotics" / "replay_log.json"
     out.write_text(json.dumps(replay_log, indent=2))
-    print(f"wrote {out}")
+    print(f"wrote {out}; ledger={ledger_path}")

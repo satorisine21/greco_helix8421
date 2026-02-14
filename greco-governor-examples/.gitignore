@@ -1,3 +1,5 @@
 examples/robotics/replay_log.json
 __pycache__/
 *.pyc
+
+examples/logs/

@@ -23,6 +23,7 @@ python3 examples/vision-scan/run_example.py
 python3 examples/robotics/run_example.py
 python3 tests/test_fixtures.py
 python3 tests/test_master_equations.py
+python3 tests/test_commit_ledger.py
 ```
 
 ## Notes
@@ -30,7 +31,10 @@ python3 tests/test_master_equations.py
 - Examples are deterministic and fixture-backed for repeatable demos.
 - These examples complement (not replace) model/controller logic.
 
-
 ## Artifact policy
 
 Generated files such as `examples/robotics/replay_log.json` are runtime outputs and are ignored in git.
+
+## Commit ledger
+
+Examples emit COMMIT-ratified entries into `examples/logs/commit_ledger.jsonl` with GFV/GFH identity fields.
