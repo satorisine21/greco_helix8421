@@ -302,7 +302,7 @@ def write_markdown(report: Dict[str, object], path: Path) -> None:
         f"- Restart: **{restart['restart']}**",
         "",
         "## Lattice snap",
-        f"- Mode: `{angle['mode']}` ({angle['step_deg']}°)",
+        f"- Mode: `{angle['mode']}` ({angle['step_deg']} deg)",
         f"- In tolerance: {angle['within_tolerance_count']} / {angle['total_angles']} ({angle['within_tolerance_ratio']:.2%})",
         "",
         "## Symmetry error",
