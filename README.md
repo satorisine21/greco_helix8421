@@ -82,6 +82,7 @@ Outputs in `archive_roundups/knowledge/`:
 - Presentation outline: `docs/greco-presentation-outline-v1.md`
 - Design reference: `docs/greco-design-reference.md`
 - Inclusion decision: `docs/greco-inclusion-decision.md`
+- Master brief: `docs/greco-master-brief.md`
 
 Rebuild the brief from current CSV indexes:
 
@@ -102,6 +103,16 @@ Include additional ASSUR inventory when available:
 Outputs:
 - `archive_roundups/consolidated/ibm_archive_master.csv`
 - `docs/ibm-archive-consolidation-brief.md`
+
+## One-command pipeline
+
+Run full consolidation + briefs + tests:
+
+`powershell -ExecutionPolicy Bypass -File .\scripts\run-full-consolidation.ps1`
+
+Fast path (skip full harvest):
+
+`powershell -ExecutionPolicy Bypass -File .\scripts\run-full-consolidation.ps1 -SkipHarvest`
 
 ## Optional advanced lab
 
