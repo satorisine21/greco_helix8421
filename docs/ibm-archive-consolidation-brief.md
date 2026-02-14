@@ -1,12 +1,14 @@
 # IBM Archive Consolidation Brief
 
-Generated: 2026-02-14T04:33:32
-Source manifest: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\knowledge\greco_satori_manifest_2026-02-14T04-06-39.csv`
+Generated: 2026-02-14T04:42:01
+Source manifests:
+- `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\knowledge\greco_satori_manifest_2026-02-14T04-06-39.csv`
+- `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\assur_ibm_inventory.csv`
 Master CSV: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\ibm_archive_master.csv`
 
 ## Consolidation Snapshot
-- Consolidated files: 1015
-- Aggregate bytes: 2,755,834,474
+- Consolidated files: 2448
+- Aggregate bytes: 3,143,312,430
 - Name+size duplicate groups: 1061
 - Name+size duplicate rows: 3262
 - Scanner hash run rows: 269
@@ -14,21 +16,23 @@ Master CSV: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\conso
 - Scanner hash duplicate files: 132
 
 ## Topic Mix
+- archive: 1486
 - general: 589
-- scans: 260
-- archive: 116
-- spec: 32
+- scans: 317
+- spec: 37
 - gpt_assets: 9
 - equations: 6
-- patent: 3
+- patent: 4
 
 ## File Type Mix
-- image: 629
-- pdf: 316
-- word_docx: 69
-- markdown: 1
+- markdown: 1237
+- image: 632
+- pdf: 380
+- word_docx: 126
+- text: 73
 
 ## Top Roots
+- 1433 :: `C:\Users\ASSUR\OneDrive\Documents`
 - 952 :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive`
 - 63 :: `C:\Users\Sator\CrossDevice`
 
@@ -42,6 +46,8 @@ Master CSV: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\conso
 - 26,800,573 bytes :: `scan0019.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\Pictures\Satori_Shiden_Archive_Uploads\scan0019.pdf`
 - 23,295,885 bytes :: `scan0016 (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\consolidate all satori\Satori_Shiden_Archive_Uploads (1)\scan0016 (1).pdf`
 - 23,295,885 bytes :: `scan0016.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\Pictures\Satori_Shiden_Archive_Uploads\scan0016.pdf`
+- 21,096,203 bytes :: `2025_08_07 3_02 PM Office Lens.docx` :: `C:\Users\ASSUR\OneDrive\Documents\GPTPDF2121\Office Lens\2025_08_07 3_02 PM Office Lens.docx`
+- 20,136,927 bytes :: `2025_08_21 9_55 PM Office Lens.pdf` :: `C:\Users\ASSUR\OneDrive\Documents\GPTPDF2121\Office Lens\2025_08_21 9_55 PM Office Lens.pdf`
 - 19,948,030 bytes :: `scan0020 (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\consolidate all satori\Satori_Shiden_Archive_Uploads (1)\scan0020 (1).pdf`
 - 19,948,030 bytes :: `scan0020.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\Pictures\Satori_Shiden_Archive_Uploads\scan0020.pdf`
 - 18,286,131 bytes :: `Copy of Scanned_20250516-0045 (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\consolidate all satori\Satori_Shiden_Archive_Uploads (1)\Copy of Scanned_20250516-0045 (1).pdf`
@@ -51,8 +57,6 @@ Master CSV: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\conso
 - 17,641,639 bytes :: `early education 1969-70s[b].pdf` :: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\21MASTERIBMARCHIVE-20251015T091735Z-1-001\21MASTERIBMARCHIVE\early education 1969-70s[b].pdf`
 - 17,641,639 bytes :: `early education 1969-70s[b].pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\early education 1969-70s[b].pdf`
 - 17,435,682 bytes :: `Library Document Station(9).pdf` :: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\21MASTERIBMARCHIVE-20251015T091735Z-1-001\21MASTERIBMARCHIVE\Library Document Station(9).pdf`
-- 17,435,682 bytes :: `Library Document Station (4).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\Library Document Station (4).pdf`
-- 15,538,410 bytes :: `Library Document Station(10).pdf` :: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\21MASTERIBMARCHIVE-20251015T091735Z-1-001\21MASTERIBMARCHIVE\Library Document Station(10).pdf`
 
 ## Next Power Moves
 1. Canonicalize one copy per duplicate cluster and record canonical path in a sidecar CSV.

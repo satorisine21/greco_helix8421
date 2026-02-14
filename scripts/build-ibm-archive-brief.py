@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 from dataclasses import dataclass
@@ -98,6 +99,50 @@ def _read_manifest(path: Path) -> List[Entry]:
     return entries
 
 
+def _read_supplemental_csv(path: Path) -> List[Entry]:
+    entries: List[Entry] = []
+    with path.open("r", encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            full_path = row.get("full_path", row.get("FullName", ""))
+            file_name = row.get("file_name", row.get("Name", ""))
+            directory_path = row.get("directory_path", row.get("DirectoryName", ""))
+            if not file_name and full_path:
+                file_name = Path(full_path).name
+            extension = row.get("extension", "")
+            if not extension and file_name:
+                extension = Path(file_name).suffix.lower()
+
+            normalized = {
+                "topic": row.get("topic", "general"),
+                "file_name": file_name,
+                "full_path": full_path,
+                "directory_path": directory_path,
+                "root_path": row.get("root_path", ""),
+            }
+            if not _is_ibm_relevant(normalized):
+                continue
+
+            file_type = row.get("file_type", "")
+            if not file_type:
+                file_type = "pdf" if extension == ".pdf" else ("image" if extension in {".jpg", ".jpeg", ".png", ".heic"} else "other")
+
+            entries.append(
+                Entry(
+                    source_manifest=path.name,
+                    root_path=row.get("root_path", ""),
+                    full_path=full_path,
+                    directory_path=directory_path,
+                    file_name=file_name,
+                    extension=extension,
+                    file_type=file_type,
+                    topic=row.get("topic", "general"),
+                    bytes=_to_int(row.get("bytes", row.get("Length", "0"))),
+                    modified_at=row.get("modified_at", row.get("LastWriteTime", "")),
+                )
+            )
+    return entries
+
+
 def _dedupe(entries: Iterable[Entry]) -> List[Entry]:
     best: Dict[str, Entry] = {}
     for e in entries:
@@ -161,7 +206,7 @@ def _write_master(entries: List[Entry]) -> None:
             )
 
 
-def _build_brief(entries: List[Entry], manifest: Optional[Path], dup_stats: Tuple[int, int], scanner_summary: Dict[str, object]) -> str:
+def _build_brief(entries: List[Entry], manifests: List[Path], dup_stats: Tuple[int, int], scanner_summary: Dict[str, object]) -> str:
     total_bytes = sum(e.bytes for e in entries)
     topic_counts: Dict[str, int] = {}
     type_counts: Dict[str, int] = {}
@@ -183,7 +228,12 @@ def _build_brief(entries: List[Entry], manifest: Optional[Path], dup_stats: Tupl
     lines.append("# IBM Archive Consolidation Brief")
     lines.append("")
     lines.append(f"Generated: {datetime.now().isoformat(timespec='seconds')}")
-    lines.append(f"Source manifest: `{manifest}`" if manifest else "Source manifest: missing")
+    if manifests:
+        lines.append("Source manifests:")
+        for m in manifests:
+            lines.append(f"- `{m}`")
+    else:
+        lines.append("Source manifests: missing")
     lines.append(f"Master CSV: `{MASTER_CSV}`")
     lines.append("")
     lines.append("## Consolidation Snapshot")
@@ -220,21 +270,61 @@ def _build_brief(entries: List[Entry], manifest: Optional[Path], dup_stats: Tupl
     return "\n".join(lines) + "\n"
 
 
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description="Build IBM archive consolidation artifacts")
+    p.add_argument("--manifest", default="", help="Optional primary manifest path (defaults to latest knowledge manifest)")
+    p.add_argument(
+        "--include-csv",
+        action="append",
+        default=[],
+        help="Optional supplemental inventory CSV path; repeatable",
+    )
+    p.add_argument("--scanner-summary", default="", help="Optional scanner summary json path")
+    return p.parse_args()
+
+
 def main() -> None:
-    manifest = _latest("greco_satori_manifest_*.csv", KNOWLEDGE_DIR)
-    if manifest is None:
+    args = parse_args()
+
+    if args.manifest:
+        manifest = Path(args.manifest)
+        if not manifest.is_absolute():
+            manifest = ROOT / manifest
+    else:
+        manifest = _latest("greco_satori_manifest_*.csv", KNOWLEDGE_DIR)
+
+    if manifest is None or not manifest.exists():
         raise SystemExit("No greco_satori_manifest_*.csv found in archive_roundups/knowledge")
 
-    entries = _dedupe(_read_manifest(manifest))
+    manifests: List[Path] = [manifest]
+    entries = _read_manifest(manifest)
+
+    for extra in args.include_csv:
+        p = Path(extra)
+        if not p.is_absolute():
+            p = ROOT / p
+        if not p.exists():
+            continue
+        manifests.append(p)
+        entries.extend(_read_supplemental_csv(p))
+
+    entries = _dedupe(entries)
     _write_master(entries)
 
     dup_file = KNOWLEDGE_DIR / "manifest_name_size_duplicates.csv"
     dup_stats = _read_duplicate_count(dup_file if dup_file.exists() else None)
 
-    scanner_summary = _read_scanner_summary(_latest("archive_ibm_scanner_usb_*.summary.json", ARCHIVE_DIR))
+    if args.scanner_summary:
+        scanner_path = Path(args.scanner_summary)
+        if not scanner_path.is_absolute():
+            scanner_path = ROOT / scanner_path
+    else:
+        scanner_path = _latest("archive_ibm_scanner_usb_*.summary.json", ARCHIVE_DIR)
+
+    scanner_summary = _read_scanner_summary(scanner_path)
 
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
-    BRIEF_MD.write_text(_build_brief(entries, manifest, dup_stats, scanner_summary), encoding="utf-8")
+    BRIEF_MD.write_text(_build_brief(entries, manifests, dup_stats, scanner_summary), encoding="utf-8")
 
     print(f"MANIFEST={manifest}")
     print(f"MASTER={MASTER_CSV}")

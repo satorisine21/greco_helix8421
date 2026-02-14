@@ -93,6 +93,12 @@ Build a consolidated IBM/scan master index + presentation-ready brief:
 
 `python .\scripts\build-ibm-archive-brief.py`
 
+Include additional ASSUR inventory when available:
+
+`powershell -ExecutionPolicy Bypass -File .\scripts\scan-assur-archive.ps1`
+
+`python .\scripts\build-ibm-archive-brief.py --include-csv .\archive_roundups\consolidated\assur_ibm_inventory.csv`
+
 Outputs:
 - `archive_roundups/consolidated/ibm_archive_master.csv`
 - `docs/ibm-archive-consolidation-brief.md`
