@@ -84,3 +84,13 @@ Outputs in `archive_roundups/knowledge/`:
 Rebuild the brief from current CSV indexes:
 
 `python .\scripts\build-greco-finalization.py`
+
+## IBM archive consolidation brief
+
+Build a consolidated IBM/scan master index + presentation-ready brief:
+
+`python .\scripts\build-ibm-archive-brief.py`
+
+Outputs:
+- `archive_roundups/consolidated/ibm_archive_master.csv`
+- `docs/ibm-archive-consolidation-brief.md`
