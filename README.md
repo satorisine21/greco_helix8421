@@ -80,6 +80,8 @@ Outputs in `archive_roundups/knowledge/`:
 - Generated finalization brief: `docs/greco-finalization-brief.md`
 - Release checklist: `docs/greco-release-checklist-v1.md`
 - Presentation outline: `docs/greco-presentation-outline-v1.md`
+- Design reference: `docs/greco-design-reference.md`
+- Inclusion decision: `docs/greco-inclusion-decision.md`
 
 Rebuild the brief from current CSV indexes:
 
@@ -94,3 +96,8 @@ Build a consolidated IBM/scan master index + presentation-ready brief:
 Outputs:
 - `archive_roundups/consolidated/ibm_archive_master.csv`
 - `docs/ibm-archive-consolidation-brief.md`
+
+## Optional advanced lab
+
+Use `greco-failure-atlas/` for deterministic failure-mode geometry analysis and replay.
+This module is optional and does not gate the core release runbook.

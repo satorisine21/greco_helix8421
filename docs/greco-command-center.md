@@ -8,6 +8,8 @@ Turn distributed GRECO/Satori assets into a verified, provenance-preserving, pre
 - Canonical verification tool: `greco_verify.py`.
 - Canonical curation output location: `docs/`.
 - Canonical evidence strategy: always retain original path, size, and timestamp metadata.
+- Deterministic gate outputs (`commit`, `reloop`, `reject`) are first-class release artifacts.
+- Snap-zone is treated as a measurable intersection metric.
 
 ## Work Tracks
 1. `specs`: manuals, frameworks, whitepapers.
@@ -27,3 +29,7 @@ Turn distributed GRECO/Satori assets into a verified, provenance-preserving, pre
 3. Rebuild brief (`scripts/build-greco-finalization.py`).
 4. Resolve highest-priority duplicate clusters.
 5. Publish updated `docs` summaries with dated change notes.
+
+## Optional Deep Analysis
+- `greco-failure-atlas/` can be run for deterministic failure-route simulation and additional evidence.
+- Atlas use is advisory for deeper diagnosis, not required for baseline release readiness.
