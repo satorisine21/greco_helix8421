@@ -47,6 +47,10 @@ Default roots scanned:
 Output:
 - CSV + summary JSON in `archive_roundups/` (repo root)
 
+Scanner-only second pass + hash dedupe (includes USB drives):
+
+`npm run archive:roundup -- --mode scanner --hash --roots "C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive,C:\Users\Sator\OneDrive\Pictures,D:,E:" --profile archive_ibm_scanner_usb`
+
 ### 2) Load into local Postgres or Supabase
 Run SQL once:
 - `sql/11_archive_media_inventory.sql`
