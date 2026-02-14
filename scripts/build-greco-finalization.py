@@ -76,12 +76,29 @@ def read_csv(path: Path) -> List[Row]:
 
 
 def top_recent(rows: Iterable[Row], limit: int = 12) -> List[Row]:
-    dated = [r for r in rows if r.modified_at is not None]
+    dedup: Dict[str, Row] = {}
+    for r in rows:
+        if not r.full_path:
+            continue
+        prev = dedup.get(r.full_path)
+        if prev is None:
+            dedup[r.full_path] = r
+            continue
+        if r.modified_at and (prev.modified_at is None or r.modified_at > prev.modified_at):
+            dedup[r.full_path] = r
+    dated = [r for r in dedup.values() if r.modified_at is not None]
     return sorted(dated, key=lambda r: r.modified_at, reverse=True)[:limit]
 
 
 def top_by_size(rows: Iterable[Row], limit: int = 12) -> List[Row]:
-    return sorted(rows, key=lambda r: r.bytes, reverse=True)[:limit]
+    dedup: Dict[str, Row] = {}
+    for r in rows:
+        if not r.full_path:
+            continue
+        prev = dedup.get(r.full_path)
+        if prev is None or r.bytes > prev.bytes:
+            dedup[r.full_path] = r
+    return sorted(dedup.values(), key=lambda r: r.bytes, reverse=True)[:limit]
 
 
 def classify_focus(name: str, full_path: str) -> str:

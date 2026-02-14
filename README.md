@@ -72,3 +72,13 @@ Outputs in `archive_roundups/knowledge/`:
 - Snippets Markdown (from `.docx`, `.txt`, `.md`)
 - Duplicate hash CSV
 - Repo-candidate report Markdown
+
+## Finalization docs
+
+- Verification spec: `docs/greco-verify.md`
+- Command-center operating plan: `docs/greco-command-center.md`
+- Generated finalization brief: `docs/greco-finalization-brief.md`
+
+Rebuild the brief from current CSV indexes:
+
+`python .\scripts\build-greco-finalization.py`
