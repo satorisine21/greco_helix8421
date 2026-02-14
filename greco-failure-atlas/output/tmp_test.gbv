@@ -1,1 +1,5 @@
-ALGO Demo\nVAR risk = 3\nEVENT shock = 1\nBAR a -> b : 2\nBAR b -> c : 1.5\n
+ALGO Demo
+VAR risk = 3
+EVENT shock = 1
+BAR a -> b : 2
+BAR b -> c : 1.5

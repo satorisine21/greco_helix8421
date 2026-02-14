@@ -188,7 +188,7 @@ def evaluate_case(case: CaseGraph) -> Dict[str, object]:
 
 
 def load_builtin_cases(path: Path) -> List[CaseGraph]:
-    raw = json.loads(path.read_text(encoding="utf-8"))
+    raw = json.loads(path.read_text(encoding="utf-8-sig"))
     cases = []
     for item in raw.get("cases", []):
         edges = [Edge(src=e["src"], dst=e["dst"], weight=float(e["weight"])) for e in item.get("bars", [])]

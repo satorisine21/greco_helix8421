@@ -1,0 +1,524 @@
+{
+  "results": [
+    {
+      "name": "Therac25_Race_1985",
+      "description": "Concurrency race bypassed interlocks and amplified unsafe beam state.",
+      "node_points": {
+        "beam_fire": [
+          2.758501,
+          2.992587
+        ],
+        "beam_mode": [
+          3.906895,
+          1.140645
+        ],
+        "interlock": [
+          -3.116333,
+          2.617894
+        ],
+        "operator_input": [
+          3.791628,
+          -1.479343
+        ],
+        "race_window": [
+          -1.931945,
+          3.582246
+        ],
+        "ui_state": [
+          -1.308246,
+          3.85401
+        ]
+      },
+      "transitions": [
+        {
+          "src": "operator_input",
+          "dst": "ui_state",
+          "weight": 2.4,
+          "angle_deg": 133.718,
+          "snapped_deg": 135.0,
+          "residual_deg": -1.282
+        },
+        {
+          "src": "ui_state",
+          "dst": "beam_mode",
+          "weight": 3.6,
+          "angle_deg": -27.4873,
+          "snapped_deg": -22.5,
+          "residual_deg": -4.9873
+        },
+        {
+          "src": "beam_mode",
+          "dst": "interlock",
+          "weight": 3.9,
+          "angle_deg": 168.1217,
+          "snapped_deg": 157.5,
+          "residual_deg": 10.6217
+        },
+        {
+          "src": "interlock",
+          "dst": "beam_fire",
+          "weight": 4.8,
+          "angle_deg": 3.6493,
+          "snapped_deg": 0.0,
+          "residual_deg": 3.6493
+        },
+        {
+          "src": "beam_mode",
+          "dst": "race_window",
+          "weight": 3.2,
+          "angle_deg": 157.307,
+          "snapped_deg": 157.5,
+          "residual_deg": -0.193
+        },
+        {
+          "src": "race_window",
+          "dst": "beam_fire",
+          "weight": 4.6,
+          "angle_deg": -7.1653,
+          "snapped_deg": 0.0,
+          "residual_deg": -7.1653
+        }
+      ],
+      "intersections": [
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "x": 0.626564,
+          "y": 1.830622
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "x": -0.298119,
+          "y": 2.797638
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "x": -0.45968,
+          "y": 2.966596
+        },
+        {
+          "pair": [
+            0,
+            5
+          ],
+          "x": -0.927651,
+          "y": 3.455991
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "x": 0.610713,
+          "y": 2.855602
+        },
+        {
+          "pair": [
+            1,
+            5
+          ],
+          "x": -0.42077,
+          "y": 3.392269
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "x": -0.087724,
+          "y": 2.811057
+        }
+      ],
+      "metrics": {
+        "edge_count": 6,
+        "intersection_count": 7,
+        "intersection_density": 1.166667,
+        "mean_snap_residual_deg": 4.649767,
+        "weight_sum": 22.5,
+        "snap_zone_score": 0.380616,
+        "cascade_risk": 0.690308
+      },
+      "greco_rework": {
+        "recommendation": "Apply medium damp + snap correction and replay checks.",
+        "deterministic_gate": "commit",
+        "damp_factor": 0.5858
+      }
+    },
+    {
+      "name": "KnightCapital_Deploy_2012",
+      "description": "Stale deployment path activated uncontrolled order flow.",
+      "node_points": {
+        "deploy": [
+          -1.088148,
+          -3.588653
+        ],
+        "kill_switch": [
+          3.5625,
+          -1.170937
+        ],
+        "loss_loop": [
+          -1.831799,
+          -3.272157
+        ],
+        "market": [
+          2.619296,
+          2.683615
+        ],
+        "monitor": [
+          3.17377,
+          -1.99742
+        ],
+        "order_engine": [
+          2.594355,
+          -2.707733
+        ],
+        "router": [
+          2.839725,
+          -2.449176
+        ]
+      },
+      "transitions": [
+        {
+          "src": "deploy",
+          "dst": "router",
+          "weight": 3.5,
+          "angle_deg": 16.1775,
+          "snapped_deg": 22.5,
+          "residual_deg": -6.3225
+        },
+        {
+          "src": "router",
+          "dst": "order_engine",
+          "weight": 4.2,
+          "angle_deg": -133.5009,
+          "snapped_deg": -135.0,
+          "residual_deg": 1.4991
+        },
+        {
+          "src": "order_engine",
+          "dst": "market",
+          "weight": 5.0,
+          "angle_deg": 89.7349,
+          "snapped_deg": 90.0,
+          "residual_deg": -0.2651
+        },
+        {
+          "src": "market",
+          "dst": "loss_loop",
+          "weight": 4.7,
+          "angle_deg": -126.7729,
+          "snapped_deg": -135.0,
+          "residual_deg": 8.2271
+        },
+        {
+          "src": "loss_loop",
+          "dst": "router",
+          "weight": 3.8,
+          "angle_deg": 9.9913,
+          "snapped_deg": 0.0,
+          "residual_deg": 9.9913
+        },
+        {
+          "src": "monitor",
+          "dst": "kill_switch",
+          "weight": 1.4,
+          "angle_deg": 64.8104,
+          "snapped_deg": 67.5,
+          "residual_deg": -2.6896
+        }
+      ],
+      "intersections": [
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "x": 2.595223,
+          "y": -2.520106
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "x": 2.595352,
+          "y": -2.492227
+        }
+      ],
+      "metrics": {
+        "edge_count": 6,
+        "intersection_count": 2,
+        "intersection_density": 0.333333,
+        "mean_snap_residual_deg": 4.83245,
+        "weight_sum": 22.6,
+        "snap_zone_score": 0.153798,
+        "cascade_risk": 0.576899
+      },
+      "greco_rework": {
+        "recommendation": "Apply medium damp + snap correction and replay checks.",
+        "deterministic_gate": "commit",
+        "damp_factor": 0.6539
+      }
+    },
+    {
+      "name": "Ariane5_Overflow_1996",
+      "description": "Inertial reference conversion overflow propagated into guidance loss.",
+      "node_points": {
+        "actuator": [
+          3.429892,
+          0.0272
+        ],
+        "converter": [
+          2.965095,
+          1.724271
+        ],
+        "fault_handler": [
+          -0.983165,
+          3.286075
+        ],
+        "guidance": [
+          0.965058,
+          3.291438
+        ],
+        "inertial_ref": [
+          0.572211,
+          -3.381934
+        ],
+        "sensor": [
+          -1.035407,
+          -3.26999
+        ],
+        "shutdown": [
+          3.429996,
+          0.00497
+        ]
+      },
+      "transitions": [
+        {
+          "src": "sensor",
+          "dst": "inertial_ref",
+          "weight": 2.2,
+          "angle_deg": -3.9833,
+          "snapped_deg": 0.0,
+          "residual_deg": -3.9833
+        },
+        {
+          "src": "inertial_ref",
+          "dst": "converter",
+          "weight": 3.4,
+          "angle_deg": 64.8911,
+          "snapped_deg": 67.5,
+          "residual_deg": -2.6089
+        },
+        {
+          "src": "converter",
+          "dst": "guidance",
+          "weight": 4.0,
+          "angle_deg": 141.9189,
+          "snapped_deg": 135.0,
+          "residual_deg": 6.9189
+        },
+        {
+          "src": "guidance",
+          "dst": "actuator",
+          "weight": 2.5,
+          "angle_deg": -52.9435,
+          "snapped_deg": -45.0,
+          "residual_deg": -7.9435
+        },
+        {
+          "src": "converter",
+          "dst": "fault_handler",
+          "weight": 1.8,
+          "angle_deg": 158.4179,
+          "snapped_deg": 157.5,
+          "residual_deg": 0.9179
+        },
+        {
+          "src": "fault_handler",
+          "dst": "shutdown",
+          "weight": 3.1,
+          "angle_deg": -36.6301,
+          "snapped_deg": -45.0,
+          "residual_deg": 8.3699
+        }
+      ],
+      "intersections": [
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "x": 2.652355,
+          "y": 1.05691
+        },
+        {
+          "pair": [
+            1,
+            5
+          ],
+          "x": 2.4877,
+          "y": 0.70555
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "x": 1.800602,
+          "y": 2.184906
+        }
+      ],
+      "metrics": {
+        "edge_count": 6,
+        "intersection_count": 3,
+        "intersection_density": 0.5,
+        "mean_snap_residual_deg": 5.123733,
+        "weight_sum": 17.0,
+        "snap_zone_score": 0.203377,
+        "cascade_risk": 0.526688
+      },
+      "greco_rework": {
+        "recommendation": "Apply medium damp + snap correction and replay checks.",
+        "deterministic_gate": "commit",
+        "damp_factor": 0.684
+      }
+    },
+    {
+      "name": "RA1990_Fortran_Offshoot",
+      "description": "GBV imported",
+      "node_points": {
+        "correction_bus": [
+          -0.971922,
+          3.372754
+        ],
+        "decision": [
+          -1.976054,
+          -2.900915
+        ],
+        "evaluator": [
+          2.129648,
+          -2.790107
+        ],
+        "graph_core": [
+          -2.775751,
+          -2.148326
+        ],
+        "source_feed": [
+          -2.661377,
+          -2.288487
+        ],
+        "var_engine": [
+          -2.298748,
+          2.652519
+        ]
+      },
+      "transitions": [
+        {
+          "src": "source_feed",
+          "dst": "evaluator",
+          "weight": 2.4,
+          "angle_deg": -5.9771,
+          "snapped_deg": 0.0,
+          "residual_deg": -5.9771
+        },
+        {
+          "src": "evaluator",
+          "dst": "graph_core",
+          "weight": 3.1,
+          "angle_deg": 172.5462,
+          "snapped_deg": 180.0,
+          "residual_deg": -7.4538
+        },
+        {
+          "src": "graph_core",
+          "dst": "var_engine",
+          "weight": 2.8,
+          "angle_deg": 84.3258,
+          "snapped_deg": 90.0,
+          "residual_deg": -5.6742
+        },
+        {
+          "src": "var_engine",
+          "dst": "decision",
+          "weight": 3.6,
+          "angle_deg": -86.6744,
+          "snapped_deg": -90.0,
+          "residual_deg": 3.3256
+        },
+        {
+          "src": "decision",
+          "dst": "correction_bus",
+          "weight": 2.0,
+          "angle_deg": 80.9067,
+          "snapped_deg": 90.0,
+          "residual_deg": -9.0933
+        },
+        {
+          "src": "correction_bus",
+          "dst": "evaluator",
+          "weight": 1.7,
+          "angle_deg": -63.2854,
+          "snapped_deg": -67.5,
+          "residual_deg": 4.2146
+        }
+      ],
+      "intersections": [
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "x": -2.007664,
+          "y": -2.35693
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "x": -1.890943,
+          "y": -2.369151
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "x": -2.013994,
+          "y": -2.247988
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "x": -1.874472,
+          "y": -2.266242
+        }
+      ],
+      "metrics": {
+        "edge_count": 6,
+        "intersection_count": 4,
+        "intersection_density": 0.666667,
+        "mean_snap_residual_deg": 5.956433,
+        "weight_sum": 15.6,
+        "snap_zone_score": 0.259916,
+        "cascade_risk": 0.519958
+      },
+      "greco_rework": {
+        "recommendation": "Apply medium damp + snap correction and replay checks.",
+        "deterministic_gate": "commit",
+        "damp_factor": 0.688
+      }
+    }
+  ]
+}

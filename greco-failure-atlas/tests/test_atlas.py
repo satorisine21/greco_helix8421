@@ -24,7 +24,7 @@ class TestAtlas(unittest.TestCase):
         gbv = ROOT / 'output' / 'tmp_test.gbv'
         gbv.parent.mkdir(parents=True, exist_ok=True)
         gbv.write_text(
-            'ALGO Demo\\nVAR risk = 3\\nEVENT shock = 1\\nBAR a -> b : 2\\nBAR b -> c : 1.5\\n',
+            'ALGO Demo\nVAR risk = 3\nEVENT shock = 1\nBAR a -> b : 2\nBAR b -> c : 1.5\n',
             encoding='utf-8',
         )
         case = parse_gbv(gbv)
