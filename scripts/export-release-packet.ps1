@@ -54,8 +54,9 @@ Run-Step "Run full consolidation pipeline" {
   powershell @cmd
 }
 
+$releaseRootAbs = [System.IO.Path]::GetFullPath((Join-Path (Get-Location) $ReleaseRoot))
 $stamp = Get-Date -Format "yyyyMMdd_HHmmss"
-$packetDir = Join-Path $ReleaseRoot ("greco_packet_" + $stamp)
+$packetDir = Join-Path $releaseRootAbs ("greco_packet_" + $stamp)
 $docsDir = Join-Path $packetDir "docs"
 $dataDir = Join-Path $packetDir "data"
 
@@ -132,7 +133,7 @@ if (-not $NoChecksums) {
 
 if (-not $NoLatest) {
   Run-Step "Update latest packet mirror" {
-    $latestDir = Join-Path $ReleaseRoot "latest"
+    $latestDir = Join-Path $releaseRootAbs "latest"
     if (Test-Path $latestDir) {
       Remove-Item -Path $latestDir -Recurse -Force
     }
@@ -142,7 +143,7 @@ if (-not $NoLatest) {
 
 if ($RetainCount -gt 0) {
   Run-Step "Prune old packets (retain $RetainCount)" {
-    $packets = Get-ChildItem -Path $ReleaseRoot -Directory -Filter "greco_packet_*" |
+    $packets = Get-ChildItem -Path $releaseRootAbs -Directory -Filter "greco_packet_*" |
       Sort-Object Name -Descending
     if ($packets.Count -gt $RetainCount) {
       $toDelete = $packets[$RetainCount..($packets.Count - 1)]
@@ -158,12 +159,12 @@ if ($RetainCount -gt 0) {
 }
 
 Run-Step "Update release index" {
-  $indexPath = Join-Path $ReleaseRoot "RELEASE_INDEX.txt"
+  $indexPath = Join-Path $releaseRootAbs "RELEASE_INDEX.txt"
   $lines = @()
   $lines += "GRECO Release Index"
   $lines += "Updated: " + (Get-Date -Format s)
   $lines += ""
-  Get-ChildItem -Path $ReleaseRoot -Directory -Filter "greco_packet_*" |
+  Get-ChildItem -Path $releaseRootAbs -Directory -Filter "greco_packet_*" |
     Sort-Object Name -Descending |
     ForEach-Object {
       $zip = $_.FullName + ".zip"
