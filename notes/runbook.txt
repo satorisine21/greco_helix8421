@@ -1,0 +1,4 @@
+greco_armour21 runbook
+- ./scripts/full_run.sh
+- /armor demo
+- armor-lab suite
