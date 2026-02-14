@@ -37,6 +37,16 @@ python3 greco_verify.py --in points.json --out report.json --md report.md
 - Reflection symmetry error about A0/A90 and center O.
 - Restart condition: `CenterLocked && AxisLocked && AngleSnapped`.
 
+## Acceptance thresholds (v1 decisions)
+
+- `restart_condition.restart` must be `true` for pass.
+- `angle_clustering.within_tolerance_ratio` should be `>= 0.75`.
+- `tangency_test.tangent_consistent` should be `true` when D1..D4 are supplied.
+- `symmetry.center_mean_error` target is `<= 1.0` (canvas units).
+- Any failed threshold requires either:
+  - corrected point capture and rerun, or
+  - an explicit exception note in the release brief.
+
 ## Quick WSL loop
 
 ```bash
