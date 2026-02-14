@@ -79,6 +79,7 @@ Outputs in `archive_roundups/knowledge/`:
 - Command-center operating plan: `docs/greco-command-center.md`
 - Generated finalization brief: `docs/greco-finalization-brief.md`
 - Release checklist: `docs/greco-release-checklist-v1.md`
+- Presentation outline: `docs/greco-presentation-outline-v1.md`
 
 Rebuild the brief from current CSV indexes:
 

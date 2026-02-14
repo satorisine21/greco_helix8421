@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
 
 Point = Tuple[float, float]
+BASE_DIR = Path(__file__).resolve().parent
 
 
 @dataclass
@@ -214,16 +215,24 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    base_cases = load_builtin_cases(Path(args.cases))
+    cases_path = Path(args.cases)
+    if not cases_path.is_absolute():
+        cases_path = BASE_DIR / cases_path
+    base_cases = load_builtin_cases(cases_path)
 
     selected = base_cases if args.all else base_cases[:2]
     if args.gbv:
-        selected.append(parse_gbv(Path(args.gbv)))
+        gbv_path = Path(args.gbv)
+        if not gbv_path.is_absolute():
+            gbv_path = BASE_DIR / gbv_path
+        selected.append(parse_gbv(gbv_path))
 
     results = [evaluate_case(c) for c in selected]
     results.sort(key=lambda r: r["metrics"]["cascade_risk"], reverse=True)
 
     out_path = Path(args.out)
+    if not out_path.is_absolute():
+        out_path = BASE_DIR / out_path
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps({"results": results}, indent=2) + "\n", encoding="utf-8")
 
