@@ -1,0 +1,46 @@
+﻿{
+  "cases": [
+    {
+      "name": "Ariane5_Overflow_1996",
+      "description": "Inertial reference conversion overflow propagated into guidance loss.",
+      "vars": {"risk": 3.6, "latency": 1.9, "validation": 0.7},
+      "events": {"overflow": 1.0, "exception": 1.0, "shutdown": 1.0},
+      "bars": [
+        {"src": "sensor", "dst": "inertial_ref", "weight": 2.2},
+        {"src": "inertial_ref", "dst": "converter", "weight": 3.4},
+        {"src": "converter", "dst": "guidance", "weight": 4.0},
+        {"src": "guidance", "dst": "actuator", "weight": 2.5},
+        {"src": "converter", "dst": "fault_handler", "weight": 1.8},
+        {"src": "fault_handler", "dst": "shutdown", "weight": 3.1}
+      ]
+    },
+    {
+      "name": "KnightCapital_Deploy_2012",
+      "description": "Stale deployment path activated uncontrolled order flow.",
+      "vars": {"risk": 4.0, "latency": 2.5, "validation": 0.8},
+      "events": {"deploy": 1.0, "misroute": 1.0, "feedback": 1.0},
+      "bars": [
+        {"src": "deploy", "dst": "router", "weight": 3.5},
+        {"src": "router", "dst": "order_engine", "weight": 4.2},
+        {"src": "order_engine", "dst": "market", "weight": 5.0},
+        {"src": "market", "dst": "loss_loop", "weight": 4.7},
+        {"src": "loss_loop", "dst": "router", "weight": 3.8},
+        {"src": "monitor", "dst": "kill_switch", "weight": 1.4}
+      ]
+    },
+    {
+      "name": "Therac25_Race_1985",
+      "description": "Concurrency race bypassed interlocks and amplified unsafe beam state.",
+      "vars": {"risk": 4.4, "latency": 1.4, "validation": 0.5},
+      "events": {"race": 1.0, "interlock_bypass": 1.0, "overdose": 1.0},
+      "bars": [
+        {"src": "operator_input", "dst": "ui_state", "weight": 2.4},
+        {"src": "ui_state", "dst": "beam_mode", "weight": 3.6},
+        {"src": "beam_mode", "dst": "interlock", "weight": 3.9},
+        {"src": "interlock", "dst": "beam_fire", "weight": 4.8},
+        {"src": "beam_mode", "dst": "race_window", "weight": 3.2},
+        {"src": "race_window", "dst": "beam_fire", "weight": 4.6}
+      ]
+    }
+  ]
+}
