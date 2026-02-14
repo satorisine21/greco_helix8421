@@ -1,6 +1,6 @@
 # GRECO Master Brief
 
-Generated: 2026-02-14T04:44:18
+Generated: 2026-02-14T05:57:09
 
 ## Executive Position
 - GRECO now runs as a deterministic, provenance-first program with a presentable consolidation pipeline.

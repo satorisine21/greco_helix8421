@@ -124,6 +124,19 @@ Fast path (skip full harvest):
 
 `powershell -ExecutionPolicy Bypass -File .\scripts\run-full-consolidation.ps1 -SkipHarvest`
 
+## Release packet export
+
+Create a clean timestamped presentation packet (`release/`) with:
+- master brief
+- checklist
+- presentation outline
+- IBM consolidation brief
+- key CSV files
+
+Command:
+
+`powershell -ExecutionPolicy Bypass -File .\scripts\export-release-packet.ps1`
+
 ## Optional advanced lab
 
 Use `greco-failure-atlas/` for deterministic failure-mode geometry analysis and replay.
