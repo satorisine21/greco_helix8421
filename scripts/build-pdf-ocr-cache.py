@@ -132,6 +132,16 @@ def main() -> None:
             continue
         if (not args.force) and fp in out_rows and out_rows[fp].get("text"):
             continue
+        if "\\CrossDevice\\" in fp:
+            out_rows[fp] = {
+                "full_path": fp,
+                "topic": r.get("topic", ""),
+                "file_name": r.get("file_name", ""),
+                "bytes": r.get("bytes", "0"),
+                "extract_method": "skipped_crossdevice",
+                "text": "",
+            }
+            continue
         path = Path(fp)
         if not path.exists():
             out_rows[fp] = {

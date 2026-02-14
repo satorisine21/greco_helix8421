@@ -1,6 +1,6 @@
 # Spec Reference Summary
 
-Generated: 2026-02-14T05:59:12
+Generated: 2026-02-14T09:19:24
 Source canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 Total references: 26
 
@@ -88,25 +88,25 @@ Total references: 26
 ### greco_developer_integration_manual_phase_omega1 (1) (1).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### greco_developer_integration_manual_phase_omega1 (1) (2).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### greco_developer_integration_manual_phase_omega1 (1) (3).pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_developer_integration_manual_phase_omega1 (1) (3).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### greco_developer_integration_manual_phase_omega1 (1).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### SATORI CORE SPEC — DRAFT RUN 1 tm4.docx
@@ -124,7 +124,7 @@ SECTION 7 — MATHEMATICAL DEFINITIONS --- SECTION 7 — MATHEMATICAL FORMALISM 
 ### greco_master_framework_v1_1.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_master_framework_v1_1.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### SATORI CORE SPEC — DRAFT RUN 1tm3.docx
@@ -136,7 +136,7 @@ SATORI CORE SPEC — DRAFT RUN 1 SECTION 6 — OPERATIONAL PHASES (FULL PIPELINE
 ### greco_developer_integration_manual_phase_omega1 (1) (7).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\greco_developer_integration_manual_phase_omega1 (1) (7).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### SATORI CORE SPEC — DRAFT RUN 1 tm2.docx
@@ -154,6 +154,6 @@ SATORI CORE SPEC — DRAFT RUN 1 SECTION 7 — MATHEMATICAL DEFINITIONS &amp; FO
 ### greco_gfv_spec_v1_0.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_gfv_spec_v1_0.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 

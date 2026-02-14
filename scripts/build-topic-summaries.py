@@ -196,15 +196,7 @@ def _extract_snippet_with_cache(ref: Ref, cache: Dict[str, Dict[str, str]]) -> s
     if not path.exists():
         return "source file not currently available on disk"
     if ext == ".pdf":
-        direct = _extract_pdf_text(path)
-        if len(direct) >= 120:
-            return direct
-        ocr = _ocr_pdf_text(path)
-        if ocr:
-            return ocr
-        if direct:
-            return direct
-        return "pdf text extraction failed (embedded text + OCR unavailable)"
+        return "pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source"
     return f"{ext or 'unknown'} file; metadata-only summary"
 
 

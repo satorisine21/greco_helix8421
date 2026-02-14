@@ -1,6 +1,6 @@
 # Equations Reference Summary
 
-Generated: 2026-02-14T05:59:12
+Generated: 2026-02-14T09:19:24
 Source canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 Total references: 6
 
@@ -28,25 +28,25 @@ Total references: 6
 ### Grecochelix latex main list (1).pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\Grecochelix latex main list (1).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf cached with method=skipped_crossdevice, but no text extracted
 ```
 
 ### Grecochelix latex main list.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\Grecochelix latex main list.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf cached with method=skipped_crossdevice, but no text extracted
 ```
 
 ### greco_master_equations_full.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_master_equations_full.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf cached with method=skipped_crossdevice, but no text extracted
 ```
 
 ### greco_helix_equations_pipeline.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_helix_equations_pipeline.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf cached with method=skipped_crossdevice, but no text extracted
 ```
 
 ### Grecochelix latex main list.docx
@@ -58,6 +58,6 @@ Below is exactly what you need: a single, consistent, consolidated notation set 
 ### GRECO_Master_Equations_Watch.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\FEF1-A987\Download\GRECO_Master_Equations_Watch.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf cached with method=skipped_crossdevice, but no text extracted
 ```
 

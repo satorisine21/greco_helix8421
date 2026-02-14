@@ -1,6 +1,6 @@
 # Patent Reference Summary
 
-Generated: 2026-02-14T05:59:12
+Generated: 2026-02-14T09:19:24
 Source canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 Total references: 4
 
@@ -22,7 +22,7 @@ Total references: 4
 ### GrecoChelix_InventionSummary 3.pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\GrecoChelix_InventionSummary 3.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### USPTO PROMPT DEFENSE KERNEL.docx
@@ -34,12 +34,12 @@ PATENT CLAIMS — GRECO STRUCTURAL BOUNDARY KERNEL Claim Set Overview Independen
 ### GRECO_USPTO_Spec.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\FEF1-A987\Download\GRECO_USPTO_Spec.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### GRECO_CPU_First_Hybrid_USPTO.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\GRECO_CPU_First_Hybrid_USPTO.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 

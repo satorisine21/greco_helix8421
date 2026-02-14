@@ -1,6 +1,6 @@
 # Archive Reference Summary
 
-Generated: 2026-02-14T05:59:12
+Generated: 2026-02-14T09:19:24
 Source canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 Total references: 174
 
@@ -130,72 +130,72 @@ Total references: 174
 ### early education 1969-70s[b].pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\early education 1969-70s[b].pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### early education 1969-70s.pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\early education 1969-70s.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### IBM@!@!@21.pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\IBM@!@!@21.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### early education 1969-70s[g].pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\early education 1969-70s[g].pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### v10065-012-0012-4.pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\Satori_Shiden_Archive_Uploads\v10065-012-0012-4.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### ibm isg0005.pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\satori21\ibm isg0005.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### ibm1970 internsl0004.pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\satori21\ibm1970 internsl0004.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### ibm isg0001.pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\satori21\ibm isg0001.pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### Library Document Station (4).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\Library Document Station (4).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### Library Document Station(9).pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\21MASTERIBMARCHIVE-20251015T091735Z-1-001\21MASTERIBMARCHIVE\Library Document Station(9).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### Library Document Station (3).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\Library Document Station (3).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### Library Document Station(10).pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\21MASTERIBMARCHIVE-20251015T091735Z-1-001\21MASTERIBMARCHIVE\Library Document Station(10).pdf`
 ```text
-pdf detected; OCR/text extraction deferred (metadata-only summary)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 

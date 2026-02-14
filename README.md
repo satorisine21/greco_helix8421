@@ -116,6 +116,14 @@ Outputs:
 
 ## Topic reference summaries
 
+Build OCR/text cache for PDF-heavy topics first (so summaries include real extracted text):
+
+`python .\scripts\build-pdf-ocr-cache.py --topics equations,scans --top 24 --pages 2 --max-chars 1800`
+
+Notes:
+- OCR cache file: `archive_roundups/consolidated/pdf_text_cache.csv`
+- `CrossDevice` paths are marked `skipped_crossdevice` in cache when they are not reliably readable from this host session.
+
 Generate topic-organized reference briefs from canonical materials:
 
 `python .\scripts\build-topic-summaries.py`
