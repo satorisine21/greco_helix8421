@@ -104,6 +104,16 @@ Outputs:
 - `archive_roundups/consolidated/ibm_archive_master.csv`
 - `docs/ibm-archive-consolidation-brief.md`
 
+## Canonical reference index
+
+Build a canonical source-of-truth map across duplicate materials:
+
+`python .\scripts\build-reference-index.py`
+
+Outputs:
+- `archive_roundups/consolidated/canonical_reference_map.csv`
+- `docs/reference-material-index.md`
+
 ## One-command pipeline
 
 Run full consolidation + briefs + tests:
