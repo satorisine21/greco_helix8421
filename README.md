@@ -60,3 +60,15 @@ Then run with DB URL:
 `npm run archive:roundup -- --db-url "postgresql://..."`
 
 It upserts into `public.archive_media_inventory`.
+
+## Greco/Satori knowledge harvest
+
+Build a local dossier from Word/PDF/images tagged around Greco/Satori/GPT:
+
+`powershell -ExecutionPolicy Bypass -File .\scripts\harvest-greco-assets.ps1 -Hash`
+
+Outputs in `archive_roundups/knowledge/`:
+- Manifest CSV
+- Snippets Markdown (from `.docx`, `.txt`, `.md`)
+- Duplicate hash CSV
+- Repo-candidate report Markdown
