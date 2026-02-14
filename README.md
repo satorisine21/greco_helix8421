@@ -114,6 +114,20 @@ Outputs:
 - `archive_roundups/consolidated/canonical_reference_map.csv`
 - `docs/reference-material-index.md`
 
+## Topic reference summaries
+
+Generate topic-organized reference briefs from canonical materials:
+
+`python .\scripts\build-topic-summaries.py`
+
+Outputs:
+- `docs/references/spec-summary.md`
+- `docs/references/equations-summary.md`
+- `docs/references/patent-summary.md`
+- `docs/references/archive-summary.md`
+- `docs/references/scans-summary.md`
+- `docs/references/gpt_assets-summary.md`
+
 ## One-command pipeline
 
 Run full consolidation + briefs + tests:
