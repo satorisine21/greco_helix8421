@@ -4,7 +4,9 @@
 from __future__ import annotations
 
 import csv
+import os
 import re
+import shutil
 import zipfile
 from dataclasses import dataclass
 from datetime import datetime
@@ -15,6 +17,23 @@ ROOT = Path(__file__).resolve().parents[1]
 CANONICAL = ROOT / "archive_roundups" / "consolidated" / "canonical_reference_map.csv"
 OUT_ROOT = ROOT / "docs" / "references"
 TOPICS = ["spec", "equations", "patent", "archive", "scans", "gpt_assets"]
+MAX_SNIPPET_CHARS = 1800
+OCR_PAGE_LIMIT = 2
+
+try:
+    import fitz  # type: ignore
+except Exception:
+    fitz = None  # type: ignore
+
+try:
+    from pypdf import PdfReader  # type: ignore
+except Exception:
+    PdfReader = None  # type: ignore
+
+try:
+    import pytesseract  # type: ignore
+except Exception:
+    pytesseract = None  # type: ignore
 
 
 @dataclass
@@ -44,14 +63,14 @@ def _read_refs() -> List[Ref]:
     return refs
 
 
-def _safe_read_text(path: Path, max_chars: int = 1800) -> str:
+def _safe_read_text(path: Path, max_chars: int = MAX_SNIPPET_CHARS) -> str:
     try:
         return path.read_text(encoding="utf-8", errors="ignore")[:max_chars]
     except Exception:
         return ""
 
 
-def _read_docx_text(path: Path, max_chars: int = 1800) -> str:
+def _read_docx_text(path: Path, max_chars: int = MAX_SNIPPET_CHARS) -> str:
     try:
         with zipfile.ZipFile(path, "r") as z:
             with z.open("word/document.xml") as f:
@@ -59,6 +78,68 @@ def _read_docx_text(path: Path, max_chars: int = 1800) -> str:
         xml = xml.replace("</w:p>", "\n")
         text = re.sub(r"<[^>]+>", " ", xml)
         text = re.sub(r"\s+", " ", text).strip()
+        return text[:max_chars]
+    except Exception:
+        return ""
+
+
+def _find_tesseract() -> str:
+    if not pytesseract:
+        return ""
+    if shutil.which("tesseract"):
+        return "tesseract"
+    candidates = [
+        r"C:\Program Files\Tesseract-OCR\tesseract.exe",
+        r"C:\Program Files (x86)\Tesseract-OCR\tesseract.exe",
+    ]
+    for c in candidates:
+        if Path(c).exists():
+            return c
+    return ""
+
+
+def _extract_pdf_text(path: Path, max_chars: int = MAX_SNIPPET_CHARS) -> str:
+    if PdfReader is None:
+        return ""
+    try:
+        reader = PdfReader(str(path))
+        chunks: List[str] = []
+        for page in reader.pages[:OCR_PAGE_LIMIT]:
+            txt = page.extract_text() or ""
+            if txt.strip():
+                chunks.append(txt)
+            if sum(len(c) for c in chunks) >= max_chars:
+                break
+        text = re.sub(r"\s+", " ", " ".join(chunks)).strip()
+        return text[:max_chars]
+    except Exception:
+        return ""
+
+
+def _ocr_pdf_text(path: Path, max_chars: int = MAX_SNIPPET_CHARS) -> str:
+    if fitz is None or pytesseract is None:
+        return ""
+    tesseract_bin = _find_tesseract()
+    if not tesseract_bin:
+        return ""
+    try:
+        pytesseract.pytesseract.tesseract_cmd = tesseract_bin
+        doc = fitz.open(str(path))
+        chunks: List[str] = []
+        for i in range(min(OCR_PAGE_LIMIT, doc.page_count)):
+            page = doc.load_page(i)
+            pix = page.get_pixmap(matrix=fitz.Matrix(2.0, 2.0), alpha=False)
+            mode = "RGB" if pix.n >= 3 else "L"
+            from PIL import Image  # local import
+
+            img = Image.frombytes(mode, [pix.width, pix.height], pix.samples)
+            txt = pytesseract.image_to_string(img, lang="eng")
+            if txt.strip():
+                chunks.append(txt)
+            if sum(len(c) for c in chunks) >= max_chars:
+                break
+        doc.close()
+        text = re.sub(r"\s+", " ", " ".join(chunks)).strip()
         return text[:max_chars]
     except Exception:
         return ""
@@ -76,7 +157,15 @@ def _extract_snippet(ref: Ref) -> str:
         s = _read_docx_text(path)
         return s if s else "docx text extraction failed"
     if ext == ".pdf":
-        return "pdf detected; OCR/text extraction deferred (metadata-only summary)"
+        direct = _extract_pdf_text(path)
+        if len(direct) >= 120:
+            return direct
+        ocr = _ocr_pdf_text(path)
+        if ocr:
+            return ocr
+        if direct:
+            return direct
+        return "pdf text extraction failed (embedded text + OCR unavailable)"
     return f"{ext or 'unknown'} file; metadata-only summary"
 
 
