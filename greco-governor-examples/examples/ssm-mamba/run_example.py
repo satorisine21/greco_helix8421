@@ -32,4 +32,8 @@ if __name__ == "__main__":
     record = build_commit_record("ssm_commit_fixture", to_rfa(payload["from_rfa"]), to_rfa(payload["observed_rfa"]), result, payload)
     ledger_path = ROOT / "examples" / "logs" / "commit_ledger.jsonl"
     append_commit_record(ledger_path, record)
+<<<<<<< ours
     print(f"fixture=commit verdict={result.verdict} reasons={result.reasons} ledger={ledger_path}")
+=======
+    print(f"fixture=commit verdict={result.verdict} reasons={result.reasons} ledger={ledger_path}")
+>>>>>>> theirs

@@ -2,16 +2,28 @@
 
 ## Why this document exists
 
+<<<<<<< ours
 This is the single orientation reference that connects:
+=======
+This is the **single orientation reference** that connects:
+>>>>>>> theirs
 - earlier conceptual work (geometry-first deterministic safety)
 - current executable implementation (governor/equations/ledger/adapters)
 - near-term roadmap (claim-evidence, demos, productization)
 
 Use this when resuming after long gaps.
 
+<<<<<<< ours
 ## Design north star
 
 GRECO is implemented as a deterministic legitimacy layer for model/controller outputs.
+=======
+---
+
+## Design north star
+
+GRECO is implemented as a **deterministic legitimacy layer** for model/controller outputs.
+>>>>>>> theirs
 
 Core contract:
 - proposal in
@@ -19,10 +31,19 @@ Core contract:
 - only ratified (`COMMIT`) state can become durable truth
 
 Key principles:
+<<<<<<< ours
 1. Deterministic state discipline over latent drift.
 2. Geometry-aware legitimacy via seam/heat/lock/overlap checks.
 3. GFV/GFH identity rails for auditable ratification.
 4. CPU-dominant reproducibility first, optional accelerators later.
+=======
+1. **Deterministic state discipline** over latent drift.
+2. **Geometry-aware legitimacy** via seam/heat/lock/overlap checks.
+3. **GFV/GFH identity rails** for auditable ratification.
+4. **CPU-dominant reproducibility first**, optional accelerators later.
+
+---
+>>>>>>> theirs
 
 ## Source-of-truth map (current)
 
@@ -36,7 +57,11 @@ Key principles:
 - Interface doc: `app/docs/green-zone-governor-v0.1.md`
 - Python reference governor: `greco-governor-examples/lib/governor.py`
 
+<<<<<<< ours
 ### 3) Ratification and identity
+=======
+### 3) Ratification & identity
+>>>>>>> theirs
 - Commit ledger module: `greco-governor-examples/lib/commit_ledger.py`
 - Ledger test: `greco-governor-examples/tests/test_commit_ledger.py`
 
@@ -54,6 +79,11 @@ Key principles:
 - Checklist: `docs/greco-verify.md`
 - One-command helper: `scripts/greco_verify.sh`
 
+<<<<<<< ours
+=======
+---
+
+>>>>>>> theirs
 ## Priority interpretations (what to trust first)
 
 If docs diverge from code, prefer in this order:
@@ -64,6 +94,7 @@ If docs diverge from code, prefer in this order:
 
 Rationale: determinism must be proven by executable outcomes.
 
+<<<<<<< ours
 ## What was added recently
 
 1. Master-equation codification in both TS and Python.
@@ -73,6 +104,21 @@ Rationale: determinism must be proven by executable outcomes.
 5. Program-level phased backlog for continuation and handoff.
 
 ## Immediate next build targets
+=======
+---
+
+## What was added recently (latest architectural moves)
+
+1. **Master-equation codification** in both TS + Python.
+2. **Commit-only append discipline** via ledger utilities.
+3. **GFV/GFH-bearing records** in example flows.
+4. **Stream-mode robotics fast path** with rolling metrics.
+5. **Program-level phased backlog** for continuation and handoff.
+
+---
+
+## Immediate next build targets (recommended)
+>>>>>>> theirs
 
 1. Add `CommitRecord` integration to all governor paths (not just examples).
 2. Add invariance/property tests for seam transforms and threshold monotonicity.
@@ -80,6 +126,7 @@ Rationale: determinism must be proven by executable outcomes.
 4. Add claim-to-test-to-artifact matrix generator for evidence packaging.
 5. Add a single app-based demo page that plays back ledgered runs.
 
+<<<<<<< ours
 ## Handoff note format
 
 When handing off, include:
@@ -114,3 +161,17 @@ Generated from local synced Google Drive/Word/scan review artifacts in `archive_
 - Curated shortlist: `docs/greco_repo_ingest_shortlist.md`
 - Duplicate heuristics: `archive_roundups/knowledge/manifest_name_size_duplicates.csv`
 - Scanner dedupe run: `archive_roundups/archive_ibm_scanner_usb_2026-02-14T10-32-32.177Z.summary.json`
+=======
+---
+
+## Handoff note format (for GPT-5 continuity)
+
+When handing off, include:
+1. current commit hash
+2. what changed (3–5 bullets)
+3. what passed (exact commands)
+4. open risks/gaps
+5. next 1–2 concrete tasks
+
+This keeps design leadership continuity intact while preserving deterministic rigor.
+>>>>>>> theirs

@@ -149,7 +149,10 @@ def _ocr_pdf_text(path: Path, max_chars: int = MAX_SNIPPET_CHARS) -> str:
             from PIL import Image  # local import
 
             img = Image.frombytes(mode, [pix.width, pix.height], pix.samples)
-            txt = pytesseract.image_to_string(img, lang="eng")
+            try:
+                txt = pytesseract.image_to_string(img, lang="eng", timeout=25)
+            except RuntimeError:
+                txt = ""
             if txt.strip():
                 chunks.append(txt)
             if sum(len(c) for c in chunks) >= max_chars:

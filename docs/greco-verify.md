@@ -6,6 +6,7 @@ Provide a repeatable verification gate proving that Green Zone governance, GFV/G
 
 ## Required checks
 
+<<<<<<< ours
 1. Governor fixture verdict determinism
    - Command: `python3 greco-governor-examples/tests/test_fixtures.py`
 2. Master equation consistency
@@ -13,13 +14,28 @@ Provide a repeatable verification gate proving that Green Zone governance, GFV/G
 3. Commit-ledger discipline
    - Command: `python3 greco-governor-examples/tests/test_commit_ledger.py`
 4. Adapter execution sanity
+=======
+1. **Governor fixture verdict determinism**
+   - Command: `python3 greco-governor-examples/tests/test_fixtures.py`
+2. **Master equation consistency**
+   - Command: `python3 greco-governor-examples/tests/test_master_equations.py`
+3. **Commit-ledger discipline**
+   - Command: `python3 greco-governor-examples/tests/test_commit_ledger.py`
+4. **Adapter execution sanity**
+>>>>>>> theirs
    - Commands:
      - `python3 greco-governor-examples/examples/ssm-mamba/run_example.py`
      - `python3 greco-governor-examples/examples/vision-scan/run_example.py`
      - `python3 greco-governor-examples/examples/robotics/run_example.py`
+<<<<<<< ours
 5. Robotics stream-mode rolling behavior
    - Command: `python3 greco-green-zone-robotics/track-a/stdio_governor.py` with newline-delimited JSON inputs
 6. App lint gate
+=======
+5. **Robotics stream-mode rolling behavior**
+   - Command: `python3 greco-green-zone-robotics/track-a/stdio_governor.py` with newline-delimited JSON inputs
+6. **App lint gate**
+>>>>>>> theirs
    - Command: `cd app && npm run lint`
 
 ## Pass criteria
@@ -29,11 +45,16 @@ Provide a repeatable verification gate proving that Green Zone governance, GFV/G
 - GFV/GFH values are present in committed records.
 - Robotics stream mode outputs expected verdict transitions under rolling averages.
 
+<<<<<<< ours
+=======
+
+>>>>>>> theirs
 ## One-command mode
 
 Run all checks with:
 
 - `./scripts/greco_verify.sh`
+<<<<<<< ours
 
 ## Legacy geometry verifier reference
 
@@ -73,3 +94,5 @@ python3 greco_verify.py --in points.json --out report.json --md report.md
 - Angle clustering to L16/L64 snap lattice.
 - Reflection symmetry error about A0/A90 and center O.
 - Restart condition: `CenterLocked && AxisLocked && AngleSnapped`.
+=======
+>>>>>>> theirs

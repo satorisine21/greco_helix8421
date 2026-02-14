@@ -37,4 +37,8 @@ if __name__ == "__main__":
     }
     out = root / "examples" / "robotics" / "replay_log.json"
     out.write_text(json.dumps(replay_log, indent=2))
+<<<<<<< ours
     print(f"wrote {out}; ledger={ledger_path}")
+=======
+    print(f"wrote {out}; ledger={ledger_path}")
+>>>>>>> theirs
