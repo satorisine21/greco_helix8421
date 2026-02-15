@@ -32,8 +32,4 @@ def run(fixture_name: str):
 
 if __name__ == "__main__":
     run("damp.json")
-<<<<<<< ours
     run("reloop.json")
-=======
-    run("reloop.json")
->>>>>>> theirs
