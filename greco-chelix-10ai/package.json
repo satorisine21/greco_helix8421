@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "dev": "node --loader ts-node/esm examples/run_basic.ts"
+    "dev": "node --loader ts-node/esm examples/run_basic.ts",
+    "probe:failure": "node --loader ts-node/esm examples/run_failure_probe.ts"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

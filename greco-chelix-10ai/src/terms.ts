@@ -1,4 +1,5 @@
 export type Real = number;
+export type IndexBase = 0 | 1;
 
 /** Core constants */
 export const JL: Real = Math.PI; // John Law
@@ -36,4 +37,11 @@ export type Thresholds = {
   eps_n: Partial<Record<ShellN, Real>>; // εₙ
   kappa_n: Partial<Record<ShellN, Real>>; // κₙ
   tau: Real; // τ
+};
+
+/** Experimental only: reverse-radius side test config (law-preserving default via index_base=1) */
+export type ReverseRadiusConfig = {
+  alpha: Real;
+  r_min: Real;
+  index_base?: IndexBase;
 };

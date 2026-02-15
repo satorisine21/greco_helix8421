@@ -17,6 +17,12 @@ See `docs/02_core_constants.md`
 ## 3) Shells (S-index)
 See `docs/03_shells_S_index.md`
 
+## 11) Reverse Radius + IBM Side Track
+See `docs/11_reverse_radius_ibm.md`
+
+## 12) Failure Probe Defaults
+See `docs/12_failure_probe_defaults.md`
+
 ## 4) Green Zone / Snap-Lock / Precision Alignment
 See `docs/04_green_zone_and_snap.md`
 

@@ -23,6 +23,7 @@ This repo area is the canonical master reference + minimal implementation scaffo
 ## Canonical Documents
 - `docs/10_master_equations.md` is the top authority.
 - Terminology must stay synchronized across all docs and code.
+- Reverse-radius/IBM geometry side track (non-breaking): `docs/11_reverse_radius_ibm.md`.
 
 ## Quick Start
 ```bash
@@ -30,6 +31,7 @@ cd greco-chelix-10ai
 npm install
 npm run typecheck
 npm run dev
+npm run probe:failure
 ```
 
 ## Rule: No drift

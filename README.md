@@ -104,6 +104,15 @@ Outputs:
 - `archive_roundups/consolidated/ibm_archive_master.csv`
 - `docs/ibm-archive-consolidation-brief.md`
 
+## Reverse-radius IBM side brief
+
+Build a failure-geometry side brief that maps IBM/archive references into reverse-radius snap-zone analysis:
+
+`python .\scripts\build-reverse-radius-brief.py`
+
+Output:
+- `docs/reverse-radius-ibm-brief.md`
+
 ## Canonical reference index
 
 Build a canonical source-of-truth map across duplicate materials:

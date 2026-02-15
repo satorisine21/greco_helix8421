@@ -1,8 +1,13 @@
-import { JL, SIGMA_1, Real, ShellN, GFV, Trajectory, Thresholds } from "./terms.js";
+import { JL, SIGMA_1, Real, ShellN, GFV, Trajectory, Thresholds, IndexBase } from "./terms.js";
 
 /** Rₙ = n · JL */
 export function radius_n(n: Real): Real {
   return n * JL;
+}
+
+/** Reverse-radius side model: R_rev = max(R - alpha*|v|, r_min). */
+export function reverse_radius(R: Real, magnitude: Real, alpha: Real, r_min: Real): Real {
+  return Math.max(R - alpha * Math.abs(magnitude), r_min);
 }
 
 /** Cₙ = 2πRₙ */
@@ -35,6 +40,14 @@ export function shell_distortion(n: ShellN, R: Real): Real {
   const Pn = perimeter_approx(n, R);
   const C = circumference(R);
   return Math.abs(Pn - C);
+}
+
+/** Experimental index mapping helper; canonical is base=1. */
+export function shell_lane_index(shell: ShellN, index_base: IndexBase = 1): number {
+  const canonical: readonly ShellN[] = [3, 4, 5, 6, 7, 8, 9, 10, 16, 64];
+  const pos = canonical.indexOf(shell);
+  if (pos < 0) return -1;
+  return index_base === 0 ? pos : pos + 1;
 }
 
 /** GZₙ = ΔSₙ ≤ εₙ */
