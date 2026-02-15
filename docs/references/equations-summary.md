@@ -1,6 +1,6 @@
 # Equations Reference Summary
 
-Generated: 2026-02-14T09:19:24
+Generated: 2026-02-14T19:11:16
 Source canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 Total references: 6
 
