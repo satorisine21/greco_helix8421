@@ -123,6 +123,15 @@ Outputs:
 - `archive_roundups/consolidated/greco_finishup_intake.csv`
 - `docs/greco-finishup-intake.md`
 
+## Greco next-step loop
+
+Build a cycle brief that fuses your program plan + governor contract + intake gates:
+
+`python .\scripts\build-greco-loop-brief.py`
+
+Output:
+- `docs/greco-next-step-loop.md`
+
 ## Canonical reference index
 
 Build a canonical source-of-truth map across duplicate materials:
