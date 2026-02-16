@@ -681,8 +681,13 @@ def main() -> None:
     report = build_report(canvas, points, lattice, axes, center_name)
 
     out_path = Path(args.output_path)
-    out_path.write_text(json.dumps(report, indent=2) + "\n")
-    write_markdown(report, Path(args.markdown_path))
+    md_path = Path(args.markdown_path)
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    md_path.parent.mkdir(parents=True, exist_ok=True)
+
+    out_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    write_markdown(report, md_path)
 
 
 if __name__ == "__main__":

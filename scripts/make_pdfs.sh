@@ -11,12 +11,12 @@ pip install reportlab
 
 mkdir -p docs/pdfs
 
-# You control the inputs; these are just defaults/placeholders
+# You control the inputs; defaults below bootstrap the run if notes are missing.
 test -f notes/uspto/discussion.txt || cat > notes/uspto/discussion.txt <<'EOF'
 paste your discussion notes here (gfv/gfh, greco, armor, shell, etc.)
 EOF
 
-# PDF 01: Runbook (placeholder text until you drop your real runbook into a txt)
+# PDF 01: Runbook bootstrap text (replace with your operating runbook as needed).
 test -f notes/runbook.txt || cat > notes/runbook.txt <<'EOF'
 greco_armour21 runbook
 - ./scripts/full_run.sh
