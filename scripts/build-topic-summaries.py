@@ -15,6 +15,7 @@ from typing import Dict, Iterable, List
 
 ROOT = Path(__file__).resolve().parents[1]
 CANONICAL = ROOT / "archive_roundups" / "consolidated" / "canonical_reference_map.csv"
+CACHE = ROOT / "archive_roundups" / "consolidated" / "pdf_text_cache.csv"
 OUT_ROOT = ROOT / "docs" / "references"
 TOPICS = ["spec", "equations", "patent", "archive", "scans", "gpt_assets"]
 MAX_SNIPPET_CHARS = 1800
@@ -68,6 +69,21 @@ def _safe_read_text(path: Path, max_chars: int = MAX_SNIPPET_CHARS) -> str:
         return path.read_text(encoding="utf-8", errors="ignore")[:max_chars]
     except Exception:
         return ""
+
+
+def _read_pdf_cache() -> Dict[str, Dict[str, str]]:
+    if not CACHE.exists():
+        return {}
+    out: Dict[str, Dict[str, str]] = {}
+    try:
+        with CACHE.open("r", encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                fp = r.get("full_path", "")
+                if fp:
+                    out[fp] = r
+    except Exception:
+        return {}
+    return out
 
 
 def _read_docx_text(path: Path, max_chars: int = MAX_SNIPPET_CHARS) -> str:
@@ -133,7 +149,10 @@ def _ocr_pdf_text(path: Path, max_chars: int = MAX_SNIPPET_CHARS) -> str:
             from PIL import Image  # local import
 
             img = Image.frombytes(mode, [pix.width, pix.height], pix.samples)
-            txt = pytesseract.image_to_string(img, lang="eng")
+            try:
+                txt = pytesseract.image_to_string(img, lang="eng", timeout=25)
+            except RuntimeError:
+                txt = ""
             if txt.strip():
                 chunks.append(txt)
             if sum(len(c) for c in chunks) >= max_chars:
@@ -157,19 +176,31 @@ def _extract_snippet(ref: Ref) -> str:
         s = _read_docx_text(path)
         return s if s else "docx text extraction failed"
     if ext == ".pdf":
-        direct = _extract_pdf_text(path)
-        if len(direct) >= 120:
-            return direct
-        ocr = _ocr_pdf_text(path)
-        if ocr:
-            return ocr
-        if direct:
-            return direct
-        return "pdf text extraction failed (embedded text + OCR unavailable)"
+        return "pdf text not cached yet; run scripts/build-pdf-ocr-cache.py first"
     return f"{ext or 'unknown'} file; metadata-only summary"
 
 
-def _build_topic_doc(topic: str, refs: List[Ref]) -> str:
+def _extract_snippet_with_cache(ref: Ref, cache: Dict[str, Dict[str, str]]) -> str:
+    path = Path(ref.full_path)
+    ext = path.suffix.lower()
+    if ext != ".pdf":
+        return _extract_snippet(ref)
+    row = cache.get(ref.full_path)
+    if row:
+        txt = (row.get("text", "") or "").strip()
+        method = (row.get("extract_method", "") or "").strip()
+        if txt:
+            return txt[:MAX_SNIPPET_CHARS]
+        if method:
+            return f"pdf cached with method={method}, but no text extracted"
+    if not path.exists():
+        return "source file not currently available on disk"
+    if ext == ".pdf":
+        return "pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source"
+    return f"{ext or 'unknown'} file; metadata-only summary"
+
+
+def _build_topic_doc(topic: str, refs: List[Ref], cache: Dict[str, Dict[str, str]]) -> str:
     lines: List[str] = []
     lines.append(f"# {topic.title()} Reference Summary")
     lines.append("")
@@ -191,7 +222,7 @@ def _build_topic_doc(topic: str, refs: List[Ref]) -> str:
         lines.append(f"### {r.file_name}")
         lines.append(f"Source: `{r.full_path}`")
         lines.append("```text")
-        lines.append(_extract_snippet(r))
+        lines.append(_extract_snippet_with_cache(r, cache))
         lines.append("```")
         lines.append("")
 
@@ -200,6 +231,7 @@ def _build_topic_doc(topic: str, refs: List[Ref]) -> str:
 
 def main() -> None:
     refs = _read_refs()
+    cache = _read_pdf_cache()
     OUT_ROOT.mkdir(parents=True, exist_ok=True)
 
     for topic in TOPICS:
@@ -207,7 +239,7 @@ def main() -> None:
         if not subset:
             continue
         out = OUT_ROOT / f"{topic}-summary.md"
-        out.write_text(_build_topic_doc(topic, subset), encoding="utf-8")
+        out.write_text(_build_topic_doc(topic, subset, cache), encoding="utf-8")
         print(f"WROTE={out} rows={len(subset)}")
 
 

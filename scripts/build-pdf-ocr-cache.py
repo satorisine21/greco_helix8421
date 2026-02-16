@@ -85,7 +85,10 @@ def extract_pdf_text(path: Path, page_limit: int, max_chars: int) -> Dict[str, s
             pix = page.get_pixmap(matrix=fitz.Matrix(2.0, 2.0), alpha=False)
             mode = "RGB" if pix.n >= 3 else "L"
             img = Image.frombytes(mode, [pix.width, pix.height], pix.samples)
-            txt = pytesseract.image_to_string(img, lang="eng").strip()
+            try:
+                txt = pytesseract.image_to_string(img, lang="eng", timeout=25).strip()
+            except RuntimeError:
+                txt = ""
             if txt:
                 ocr_parts.append(txt)
             if sum(len(x) for x in ocr_parts) >= max_chars:
@@ -128,6 +131,16 @@ def main() -> None:
         if not fp:
             continue
         if (not args.force) and fp in out_rows and out_rows[fp].get("text"):
+            continue
+        if "\\CrossDevice\\" in fp:
+            out_rows[fp] = {
+                "full_path": fp,
+                "topic": r.get("topic", ""),
+                "file_name": r.get("file_name", ""),
+                "bytes": r.get("bytes", "0"),
+                "extract_method": "skipped_crossdevice",
+                "text": "",
+            }
             continue
         path = Path(fp)
         if not path.exists():

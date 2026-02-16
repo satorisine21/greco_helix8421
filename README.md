@@ -104,6 +104,25 @@ Outputs:
 - `archive_roundups/consolidated/ibm_archive_master.csv`
 - `docs/ibm-archive-consolidation-brief.md`
 
+## Reverse-radius IBM side brief
+
+Build a failure-geometry side brief that maps IBM/archive references into reverse-radius snap-zone analysis:
+
+`python .\scripts\build-reverse-radius-brief.py`
+
+Output:
+- `docs/reverse-radius-ibm-brief.md`
+
+## Greco finish-up intake gate
+
+Build a drive-derived finishing shortlist with Greco Green-Zone gating (`commit/reloop/reject`):
+
+`python .\scripts\build-greco-finishup-intake.py`
+
+Outputs:
+- `archive_roundups/consolidated/greco_finishup_intake.csv`
+- `docs/greco-finishup-intake.md`
+
 ## Canonical reference index
 
 Build a canonical source-of-truth map across duplicate materials:
@@ -115,6 +134,14 @@ Outputs:
 - `docs/reference-material-index.md`
 
 ## Topic reference summaries
+
+Build OCR/text cache for PDF-heavy topics first (so summaries include real extracted text):
+
+`python .\scripts\build-pdf-ocr-cache.py --topics equations,scans --top 24 --pages 2 --max-chars 1800`
+
+Notes:
+- OCR cache file: `archive_roundups/consolidated/pdf_text_cache.csv`
+- `CrossDevice` paths are marked `skipped_crossdevice` in cache when they are not reliably readable from this host session.
 
 Generate topic-organized reference briefs from canonical materials:
 
