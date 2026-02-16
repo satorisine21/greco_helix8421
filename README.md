@@ -113,6 +113,16 @@ Build a failure-geometry side brief that maps IBM/archive references into revers
 Output:
 - `docs/reverse-radius-ibm-brief.md`
 
+## Greco finish-up intake gate
+
+Build a drive-derived finishing shortlist with Greco Green-Zone gating (`commit/reloop/reject`):
+
+`python .\scripts\build-greco-finishup-intake.py`
+
+Outputs:
+- `archive_roundups/consolidated/greco_finishup_intake.csv`
+- `docs/greco-finishup-intake.md`
+
 ## Canonical reference index
 
 Build a canonical source-of-truth map across duplicate materials:
