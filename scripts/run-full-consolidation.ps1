@@ -33,6 +33,22 @@ Run-Step "Build GRECO finalization brief" {
   python .\scripts\build-greco-finalization.py
 }
 
+Run-Step "Build canonical reference index" {
+  python .\scripts\build-reference-index.py
+}
+
+Run-Step "Build finish-up intake" {
+  python .\scripts\build-greco-finishup-intake.py
+}
+
+Run-Step "Build next-step loop brief" {
+  python .\scripts\build-greco-loop-brief.py
+}
+
+Run-Step "Sync recent repo materials" {
+  python .\scripts\sync-repo-materials.py
+}
+
 Run-Step "Build GRECO master brief" {
   python .\scripts\build-master-brief.py
 }

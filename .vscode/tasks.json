@@ -4,7 +4,7 @@
 		{
 			"type": "npm",
 			"script": "start",
-			"path": "recoarmour21",
+			"path": "grecoarmour21",
 			"problemMatcher": [
 				"$gulp-tsc"
 			],

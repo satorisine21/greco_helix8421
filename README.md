@@ -132,6 +132,19 @@ Build a cycle brief that fuses your program plan + governor contract + intake ga
 Output:
 - `docs/greco-next-step-loop.md`
 
+## Repo material sync loop
+
+Detect latest generated/uploaded material and sync a concise summary into consumer repos:
+
+`python .\scripts\sync-repo-materials.py`
+
+Outputs:
+- `reports/recent_repo_summary.md`
+- `reports/recent_repo_summary.json`
+- `app/docs/recent_repo_summary.md`
+- `grecoarmour21/public/briefs/recent_repo_summary.md`
+- `grecoarmour21/public/briefs/recent_repo_summary.json`
+
 ## Canonical reference index
 
 Build a canonical source-of-truth map across duplicate materials:
@@ -173,6 +186,14 @@ Run full consolidation + briefs + tests:
 Fast path (skip full harvest):
 
 `powershell -ExecutionPolicy Bypass -File .\scripts\run-full-consolidation.ps1 -SkipHarvest`
+
+This loop now also refreshes:
+- `archive_roundups/consolidated/canonical_reference_map.csv`
+- `archive_roundups/consolidated/greco_finishup_intake.csv`
+- `docs/greco-next-step-loop.md`
+- `reports/recent_repo_summary.md` + `.json`
+- `app/docs/recent_repo_summary.md`
+- `grecoarmour21/public/briefs/recent_repo_summary.md` + `.json`
 
 ## Release packet export
 
