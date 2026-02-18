@@ -1,6 +1,6 @@
 # Recent Repo Summary
 
-Generated: 2026-02-17T15:00:15
+Generated: 2026-02-17T18:47:32
 
 ## Material Snapshot
 - `greco_finishup_intake.csv` rows: 240
@@ -9,17 +9,17 @@ Generated: 2026-02-17T15:00:15
 - `canonical_reference_map.csv` rows: 1105
 
 ## Latest Material Changes
-1. `docs/greco-finishup-intake.md` | modified=2026-02-17T15:00:15 | bytes=15,659
-2. `docs/greco-next-step-loop.md` | modified=2026-02-17T15:00:15 | bytes=6,129
-3. `docs/reference-material-index.md` | modified=2026-02-17T15:00:15 | bytes=23,074
-4. `archive_roundups/consolidated/canonical_reference_map.csv` | modified=2026-02-17T15:00:15 | bytes=317,681
-5. `archive_roundups/consolidated/greco_finishup_intake.csv` | modified=2026-02-17T15:00:15 | bytes=75,257
-6. `docs/greco-finalization-brief.md` | modified=2026-02-17T15:00:14 | bytes=5,347
-7. `docs/ibm-archive-consolidation-brief.md` | modified=2026-02-17T15:00:14 | bytes=5,287
-8. `archive_roundups/consolidated/ibm_archive_master.csv` | modified=2026-02-17T15:00:14 | bytes=897,452
-9. `archive_roundups/consolidated/assur_ibm_inventory.csv` | modified=2026-02-17T15:00:13 | bytes=470,657
-10. `docs/greco-master-brief.md` | modified=2026-02-17T14:59:49 | bytes=1,141
-11. `app/docs/recent_repo_summary.md` | modified=2026-02-17T14:59:49 | bytes=2,937
+1. `docs/greco-finishup-intake.md` | modified=2026-02-17T18:47:31 | bytes=15,659
+2. `docs/greco-next-step-loop.md` | modified=2026-02-17T18:47:31 | bytes=6,129
+3. `archive_roundups/consolidated/greco_finishup_intake.csv` | modified=2026-02-17T18:47:31 | bytes=75,257
+4. `docs/greco-finalization-brief.md` | modified=2026-02-17T18:47:30 | bytes=5,347
+5. `docs/reference-material-index.md` | modified=2026-02-17T18:47:30 | bytes=23,074
+6. `archive_roundups/consolidated/canonical_reference_map.csv` | modified=2026-02-17T18:47:30 | bytes=317,681
+7. `docs/ibm-archive-consolidation-brief.md` | modified=2026-02-17T18:47:28 | bytes=5,287
+8. `archive_roundups/consolidated/assur_ibm_inventory.csv` | modified=2026-02-17T18:47:28 | bytes=470,657
+9. `archive_roundups/consolidated/ibm_archive_master.csv` | modified=2026-02-17T18:47:28 | bytes=897,452
+10. `docs/greco-master-brief.md` | modified=2026-02-17T15:00:16 | bytes=1,141
+11. `app/docs/recent_repo_summary.md` | modified=2026-02-17T15:00:15 | bytes=2,937
 12. `archive_roundups/consolidated/out/canonical_reference_map.csv.sha256.txt` | modified=2026-02-15T19:27:22 | bytes=94
 13. `archive_roundups/consolidated/out/ibm_archive_master.csv.sha256.txt` | modified=2026-02-15T19:27:22 | bytes=89
 14. `archive_roundups/consolidated/out/canonical_reference_map.csv` | modified=2026-02-15T19:27:08 | bytes=317,681

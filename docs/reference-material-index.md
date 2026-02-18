@@ -1,6 +1,6 @@
 # Reference Material Index
 
-Generated: 2026-02-17T15:00:15
+Generated: 2026-02-17T18:47:30
 Source master: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\ibm_archive_master.csv`
 Canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 
