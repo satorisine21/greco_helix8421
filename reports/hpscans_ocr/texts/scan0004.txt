@@ -1,0 +1,405 @@
+
+
+--- PAGE 1 (ocr) ---
+GC28.0709-1
+File No. $370-37
+
+i
+|
+|
+
+international Business Machines Corporation
+Data Processing Division
+1133 Westchester Avenne wns. a...
+
+--- PAGE 2 (ocr) ---
+4104 MON
+yuowy
+
+Ob tiwag
+$S219 Is44
+
+( (
+
+ZO9ZL 404 Many ‘aisdaaxybnog
+
+O6E xog Og
+
+2-902 Burpiing ‘ggq iuawaiedag
+Yo!e10d405 sau yoey Ssaulsng Jeuoieusajuy
+
+24q pied aq ij1m abersog
+
+“9-S'N 242 Ui payiew 41 Asessaoau dweis abersod on,
+HW Aiday ssoursng
+
+--- PAGE 3 (ocr) ---
+U0, MAN
+yuoway
+
+Op wwieg
+S819 S414
+
+if if
+
+Z09Z1 440A many ‘aisdaaxybnog
+
+O6E xog Og
+
+2-904 Burpiing ‘ggg iuaursedag
+YonesodioD saulyoeW ssauisng jeuoneusaru}
+
+Aq pied aq j11m a6eisog
+
+“YSN 241 U! payew 41 Asessaosu dwers ‘aBexsod on,
+NEW Ajdoy ssoulsng
+
+--- PAGE 4 (text) ---
+
+
+--- PAGE 5 (ocr) ---
+OFFSETS © TWPE LENGTH NAME DESCRIPTION
+
+seed MCTSFOS RESERVED
+65 (41) UNKNOMN 1 HCTOFLGS FLAGS MODIFIED
+UNDER SAH LOCK
+Rese cee MCTASHE ASH FIRST
+LEVEL SHORTAGE
+NeTASH, AS SECOND
+LEVEL SHORTAGE
+RESERVED
+erans2 ASH SECOND
+LEVEL HESSAGE
+MeTSHS! 0A FIRST
+LEVEL MESSAGE
+nerstis2 S@A SECOND
+LEVEL MESSAGE
+MeTFXI FIX PS 1ST
+LeveL MSG
+MeTRX2 FIX PG 28D
+LEVEL HSS
+66 (42) UNKNOH 1 MCTXRSVD RESERVED
+67 (43) _UNKROWN 1 NETRSVE RESERVED
+
+TINE INTERVAL VALUES FOR PRL TNVOCATION
+
+68 (44) UNKNORN 4 MecurceD ure Limit
+BEFORE
+ADJUSTING
+
+72 (48) UNKHOHN & MECUICIN PRL INTERVAL
+INCREMENT
+
+76 (4C) UNKNOWN 4 NECPRIEN INITIAL
+RMEPINT FOR
+PAL
+
+20 (50) UNKNOHN 4 MOCENTHX MAX PRI
+INTERVAL
+
+84 (54) UNKNORN 4 MCVRSVFL RESERVED
+
+88 (58) UNKKOKN 4% MCVRSVFe RESERVED
+
+92 (5C) UNKNOWN 3 MCVRSVFS RESERVED
+
+--- PAGE 6 (ocr) ---
+£95 SuoI;diuosag eauy epeg
+ean an
+
+39vKvO
+TWEAK 90K oasuaan
+aovKvE
+0019 +80.x eoawaan sprees
+3ovuva
+eBHIL 01x ousuawn
+Au3A0338
+WAISAS .02.x asauaen
+3ovuvo
+‘9NISS390¢
+105.% og swen terete
+aomuva
+HISAS .09.% ossuown
+SEDWae
+440 31Ag IST 1 X3H (08) oy
+
+(oxe-282
+‘SNOTL¥207
+3978015
+ous 030K)
+3009 1ansuauNt
+3O3K9. SNTHOWH sTokeN @ XH (Of) oy
+
+crig-262
+SnOTLY201
+20¥e01S Hous
+‘O3A0W) Vau¥
+40901 o3axta
+
+YO3H2 aNIHOWH orsuas7 oge xaH (Of) ey
+
+(35-39
+SNOTLY201
+329¥u01S
+wows) Sd O70
+
+O39 SNIHOWH MSONNaaT @ x2 (82) 0%
+
+(azrs 018
+‘ONTXD3HO)
+HLONIT
+
+‘don TWOTSAMd TNanan 1 XIN (22) oe
+
+ran
+e804 aa na3Hos
+SI 20
+eA Bod 3N NT
+
+SE auvas .10.x aAKaeT
+‘vivO O3xrd
+39¥d SHIWLNOD
+
+BHVYS 1 204X xs94neun
+vost
+eos 3sn HE
+
+SI uvds 0.x estan
+Vos Od 36 NE
+
+ST auvas .00.x vossHean
+BOvUOIS KIISAS,
+IN3QIS38
+UNDeWueaS
+‘SHIVANOD
+
+BHVUd .OT.X onwown
+Buvad NT
+'$un930 wowed
+
+--- PAGE 7 (ocr) ---
+$98 *UoHdtso8ag eayy reg
+cy
+
+(NOT tenes tir
+O3H9
+SNTHOWW StH
+404 aseo1g
+Y4¥0 1304 49
+
+49013 sto, D0nWae Tere sea,
+
+ALLOIIA sete
+80S$33083
+"20,%
+
+Sanger Tere nae
+Azarwya
+
+394)
+470907, 20, wey)
+
+--- PAGE 8 (ocr) ---
+295 SuoLsdiadseq easy e}eg
+aa an
+
+aaLyaoaint
+£0 woLsa735
+‘O3L¥4931NT
+20 woxa vat Lin
+3Lyeo31NT
+TO NroNeun
+BekL T3NNVHD
+00 13N¥HO
+SNITIVS 40 OT OrHo2ad1 1 —_uaLdvEWHD (8) 2
+
+(gon kos)
+34AL 391030 anazaoaey OINOIs (oy) 99
+
+mS9.030NaLx3 msoagai1 GINIIS (0) 99
+
+aemivs
+Av GaN01S M59 rsouaT @ = MBLDVUYHD (8f) 95
+
+99 SNTITVs Mooueet 8 = NBLOVEYHD (Of) oh
+
+Cunewno/saA0
+2) O/T 3ATLO¥
+40 ss3ecav orvagyy ot wauavawHo (02) ze
+
+woud TaNNeHD
+VNE 03470538
+ort asonn
+
+gor 30 3HYNGOr gorsay) @ © wRLIVUYHD (@T) 92.
+
+x0238 wsTONYH 303H2 TNH
+
+BAAL
+30tAaa .OLs zaagueuy » — aaLavEWHO (8E) 95
+
+390030 OL,
+
+40 yn9 ABvKTad zynowsu? £ —-UaLdvEWHO (SE) $s
+301030 OL
+
+40 OL WoISAnd 2Hayowy <T — MRLDVEYHO (HE) 2S
+aaa
+
+301A30 WOUd. a30aes? > ——_URLDVEVHD (Of) So
+
+39IA30 .HOBd.
+
+a0 yo Auvisted Tynowayy £ | -waLDvEYHD (GZ) sy
+301030
+40 ar Warsi Thawae) Tt UaLovEYHD (92) bb
+
+391A20 OL. NO
+‘GBINNOW 3LMIOA ZrOAWANT 9 © —-ARLDVEWHD (92) SE
+301030
+HOw, NO
+@aLNnoHd auNIOA Tmonwsst 9 = asuavawHo (oz) ze
+
+BHYN
+gor s.83sn.
+BOIAIO .HOwd. soreayy @ — uaL2vaWHD (OT) 82
+
+--- PAGE 9 (ocr) ---
+60g SuoLydiuosea easy e300
+aut
+
+° us wa 10) 0
+nats
+
+vaya aasn usmiest 1 xaH (02) 2g
+3003
+
+auvis LIvK asmaat 6 xaH (1) oz
+Peru
+
+‘ayooa4 938907 wen» GISTs (81) 92
+
+(080038 NOTLYNIHESL WILSAS
+
+viva
+aswas 39TAIC SN3soaNT 2 MBLOVAHD (02) 2
+a3GKnN
+wraas aumi0A Yorcsay 9 waoverHo Ct) 92
+WO AUVHTUE twnoggey 2 waLDva¥HO (OT) 92
+
+gyo2ay wIqNODI8 Viva sNoINYTTaISIN
+
+‘TWABINE 3HTL ANINGST <@ = BULD¥SVHD (OL) oy
+aon Hous)
+B4AL 39TA30 sara > aaNers (32) oy
+wacion
+qwraas 3uMI0A Jornaay 9 waLdvavHD (92) ot
+vno Auvuras Twnongay € — wRLavaWHD (£2) SE
+301030
+aHL SS3eaq¥
+4 03s ¥no aynonauy € —_wS49VaWHD (02) 2E
+‘SNTONas
+Sym 0/1 3S0Him
+sor 40 auvnaor sornayy ¢ — aaaveNHa (ot) 92
+
+Qucuas ETTOYH WTLeruersiNT qurTosTy
+
+--- PAGE 10 (ocr) ---
+16g #UO1;ds989g way eye
+en
+
+on
+(02)
+ep
+(2p
+coz)
+101ex
+ton.x
+108.x
+on
+2
+102.
+aD
+a)
+(ox)
+(se
+«az
+(92)
+ap
+(or)
+(2)
+10x
+(02)
+a2)
+1080K
+oD
+180%
+tox
+toix
+£20.X
+20x
+s90.x
+t20.x
+S10.X
+190.%
+forex
+toe.x
+tro.x
+tozix
+1900x
+Tt0.x
+to0ix
+tozix
+forex
+St0.x
+(02)
+1206
+
+an
+
+osmi@at
+asniget
+core
+z10ANee
+Toneant
+isigaasy
+Dasaae
+err
+zHd ga
+Tgaaen
+waeouaet
+‘eoracat
+zaa0woeT
+qagades
+zynouae
+Tague
+oANan
+sornaat
+INTRON
+sagaNee
+W3qNeN
+zvnoneet
+Twnowasn
+waoNat
+sneer
+oonaat
+asAWaa7
+Danna
+Lana
+wanwaen
+SHAHEST
+STAKae
+VIANGE
+wonwaet
+SNES
+Vanna
+Poetry
+‘ORANGE
+wont
+D0aWaeT
+Naruuoan
+uaa
+S3siMasT
+ANNE
+Pret
+‘HaHa

@@ -1,0 +1,1107 @@
+
+
+--- PAGE 1 (ocr) ---
+Operating Systems Competiveness
+eee
+
+VM/ESA
+
+370 Feature ESA Feature
+
+[ CP/370 CP/ESA
+
+-—s2TTT7—_->YY
+CMS
+
+GCS
+
+eee
+
+TSAF
+
+AVS
+
+IPCS DVF
+DFSMS/VM
+
+Figure 10. VM/ESA Features and Components. (from Fischofer, W. T., “VM/ESA: A single
+system for centralized and distributed computing,” /BM Systems Journal, Vol. 30,
+No. 1, 1991, p. 10)
+
+eee
+May 1991 OS1990S.106 IBM Confidential
+
+--- PAGE 2 (ocr) ---
+Operating Systems Competiveness
+
+meso ‘Date ‘A204 von gras eases sqm 3 ey eae ‘3
+vn + AZ “uns "XVA AZ.) ndwos mowey Suey ‘au 1A voneysues, 20A008-weHD Pezyprepums SoH
+yueg wou ‘eee: yooq Nv peeds: Aydosoyd
+|_ssues on vm a9 181 wn 4 vone2oHte Nd> ‘reunusen ‘n> | vn “abt wowsn> ued sossacaig Bosque
+ou
+wwe | powecme | operittmes | sag perce | gnomes | amen num | aan meme | man none
+dny2e9 #10 VORMSVOM “Dd /L8 'XWA se ewes Burouvereq peo] “vonezqueany vn meu ‘avdL 278 Lm 03 eueny
+wonseoid | 28 "Dd/1W eur wonr jae ssa
+214 VAS-KINN 200085 ewe BIA, ‘2d XA “Uns AZ AZ] 420} ‘oureu “oiy [ sues 1iny "WOX 28A305-WeN) Py MOWeY sam
+S60)
+‘Sa ‘Aunses (avs) voddns fees ‘bury Aresqr) $010 SVS A (S45) wersts we edocs efues
+vonesjunuAWo? eOs0wvounied vemos “OLE/S. 2es e1qeeD Buyjdne3 e800) wid paseys ven MULWNS) Sadv prs pesueyuz 88 dS
+a —T Eee
+‘you 320) Brew uognied youseng ‘SHA puepums: Buueys peo, ow jeu (19) 59q séqwor SWAUXVA,
+eu Koumsisuop ung 894 1D "XWA. se ewes uies6-98s20> 28 OH Os yin perye1reds, Aunqeers yoy 20PXYA
+‘aed os bens oddns -sveneates | Koweu pass wu
+AZ AZ] “Dd/L8 XWA, vel Jeyewyneny Gin povesbowy yous yeep sew pedky ‘muod oBessony dN An) Pe
+sepues young ‘yous ‘voursuen ‘dy Avew-oy-) ed
+30 ah e1geney vu “uns "WA ‘NES svorsuene 3 wones6rw 120/40, s802016 20190, tiny ‘> 0Fgo BIA, * uhsy sroeuebcseiey snues)
+sua veunas | atin a a ats pana
+|__2peq9 canning vn “KVA 'ZErXeW! -wes6oid uep3 vn | pelge “sse2015 “Rap pemonns Jenser-wend _31P peresbewy vera
+5190) youeg3 ‘eBenbue; Guru ‘wonnquy ‘tore? vone} ‘S}e2 29/puey ‘spefgo pangin
+‘m2elgo 2wory vin SKWASHIN wesbord snBry 510 peo} jenuey ‘yew s0uP3 suey wep Lins ‘Aowou pereys SIP weysisUOD nba
+Garyo01 ‘von —] —yauas estydz I ouseu m2efGo a Savarese
+sede 21woIy t1A Kanorey ‘uns “XWA eben6ue) sieew_| vin miesis18g, s20/qo 1A, 280085-W9H|D Pewer0-32/90_ spoT
+wake
+s6endue, surrey oy esd (510) weeks syovsey “So pega
+wonesides 94 vin youseyng ‘uns, Guywwesbaid ys Peo} 2uewoIny -4em) puewwor dh, jessonuny dt Pesmanns SP pesee-NVT onnées
+erry Doddns (tw) O16 XINA puspuRs wonngu | sy owes
+‘voneondes ons | etiouwonmeg | resins iva pie -sippeoi envey | weredsuesy | uogereven ewos | sed xinn | xine pemneunsia sn001
+song senes yueng | Year Dal Gomunease Ex) wimshs peweuo
+ede perdAsoug wepunpey, “XWA ‘8808 "89 seueqny 00d sosse2cig “you euunosey vin 29As98-WeI|D, Delgo wey eqeoury
+youeuna ‘Dd yOu er1Aep du jousey eoue
+| sores wonders vn Sense vn ee wm mucitony | atone wut n
+won L wou ayo
+wonseeg -tanByvorey eneprH tueddns TH aoddns am | seraues -eBeuew Hea vonreayununios “sot 461900 curen weshs |
+(6861 Avenuer ‘oweg asjon jo Ayisueniun ‘Bulueouibug
+4eyndwod pue je01,399/3 Jo juawedeg ‘16g podey jeoluysay ‘swaysis pajnqijsig juepoduy
+JO sainjeay pue soyjsuajesey) “|e je “y ‘Iueueg wol4) ‘“suayshg paynquysiq s1wWapecy ‘Ee a1qeL
+
+OS1990S.104 IBM Confidential
+
+May 1991
+
+--- PAGE 3 (ocr) ---
+- t
+
+Mey ob TS) Laine Fron LEM TECH STRATEGY DEU PAGE. OG
+
+Operating Systems Competiveness
+cr re tN NNN
+
+Figure 8. Simplified AIX Genealogy. (from /BM Enterprise Solutions for the 1990s, G320-9929,
+
+p. 10, 1990.)
+AIX Family Tree
+"90 IBM AIX9000 V3
+~
+- "88 IBM ADUS70, AIX Famity Definition
+wOpen I>] ‘87 IBM AIX PS
+—-—— ‘OSF ———$—_——
+
+“06 IBM ADURT
+"8S IGM IX/370, Sertea/t™ X
+"84 IBM PCAX, VIX, Personal Computer XENIX
+
+May 1994 O$1990S.102 IBM Confidential ‘
+
+--- PAGE 4 (ocr) ---
+Operating Systems Competiveness
+
+1965  —CP-40 .
+1966 os
+1967 CP-67 *
+1968
+1969
+1970
+1971
+1972 VM/370
+1973
+1974
+1975
+1976
+1977
+1978
+1979
+1980 = vM/SP————,__
+1981 VM/SP HPO
+1982
+
+1983 VM/XA MA
+1984
+1985 VM/XA SF
+1986
+1987
+1988 VM/XA SP
+1989
+1990 VM/ESA<——_
+Figure 6. Simplified VM Genealogy. (from Fischofer, W. T., “VM/ESA: A single system for
+
+centralized and distributed computing,” /BM Systems Journal, Vol. 30, No. 1, 1991,
+p. 9)
+
+May 1991 0S1990S. 100 IBM Confidential
+
+--- PAGE 5 (ocr) ---
+: Operating Systems Competiveness
+ee
+
+These are journals | have found interesting and useful:
+
+“VM/ESA,” IBM Systems Journal, Vol. 30, No. 1, 1991, G321-0102.
+
+nS
+May 1991 0S1990S.98 . IBM Confidential
+
+--- PAGE 6 (ocr) ---
+Operating Systems Competiveness
+
+May 19914 0S1990S.96 IBM Confidential
+
+--- PAGE 7 (ocr) ---
+Operating Systems Competiveness
+
+May 1991 a
+May 1991 0S19908.94 IBM Confidential
+
+--- PAGE 8 (ocr) ---
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+Operating Systems Competiveness
+
+Rob Pike, Dave Presotto, Ken Thompson, and
+Howard Trickey, “Plan 9 from Bell Labs,” p. 1. AT&T
+Bell Labs, (unknown). 1990. Received in 1990 from
+H. A. Lorin unknown. According to InfoWeek,
+10/29/90 issue, it was published in April 1990.
+
+John P. McPartlin and Martin Garvey, “Beyond
+UNIX:," Information Week, 20, (1990). 24 October
+issue
+
+Back Cover, The Institute of Electrical and Electronics
+Engineers, New York, 1988. ISBN 1-55937-003-3
+
+Norman Weizers, George O. Gardner III, Stuart Lipoff,
+Martyn F. Roetter, and Frederick G. Withington, The
+Arthur D. Little Forecast on Information Technology &
+Productivity: Making the Integrated Enterprise Work,
+chapter:Glossary, pp. 251-261. John Wiley & Sons,
+New York, 1991.
+
+Dean Meyer and Mary Boone, “What's Strategic?,”
+Information Week, 2, (1991). 22 April issue Response
+toa
+
+=> eee
+May 1991 0S1990S.92 - IBM Confidential
+
+--- PAGE 9 (ocr) ---
+10.
+
+11.
+
+12.
+
+Operating Systems Competiveness
+
+Jane E. Goldstein, “Xephon Consultancy Report:
+Downsizing for IBM Users,” pp. 97-111. Xephon
+Technology Transfer Limited, Newbury, England.
+May, 1990.
+
+Systems Security Solutions, IBM Corporation, White
+Plains, NY, 1989. IBM Publication order no.
+G520-6700
+
+R. L. Taylor, “Low—End General Purpose Systems,”
+The IBM Systems Journal, 25, No. 5, 429-440, IBM,
+September (1981).
+
+The Handbook of IBM Terminology — 1990, Xephon
+Technology Transfer Limited, Newbury Berkshire
+England, 1989.
+
+Jane E. Goldstein, “Xephon Consultancy Report:
+AS/400 in the Large Organisation,” pp. 101-110.
+Xephon Technology Transfer Limited, Newbury,
+England. November, 1989.
+
+IBM, Dictionary of Computing. IBM, Poughkeepsie
+(New York), 1987. IBM Publication SC20-1699-07
+
+May 1991 0S19908.90 IBM Confidential
+
+--- PAGE 10 (ocr) ---
+Operating Systems Competiveness
+
+ees
+
+concurrent multiple teleprocessing applications.
+7
+
+Ww
+WAN. Wide Area Network.
+
+Workstation. A computer whose function is to
+Perform work on behalf of one user. Specialized
+workstations have enhanced capabilities, such
+as graphical or database workstations.
+
+xX
+
+X/Open. A group of vendors, originally all
+European but now with some Japanese and US
+members (including IBM) which is setting up
+standards (particularly for Unix); significant
+overlap exists with X/Open’s process model defi-
+nitions and those from IEEE and ISO for POSIX
+(qv). Unlike Unix International Inc. (UII) and OSF,
+X/Open'’s intent is to be non-partisan. 10
+
+X/Windows. Volatile standard for graphical user
+interfaces (GUI). Developed originally at MIT (as
+part of the DEC/IBM/MIT Project Athena) but
+picked up by the wider UNIX community. Has
+been an influence on the Motif GUI being devel-
+Oped by the OSF. IBM is involved in the evolu-
+tion of X/Windows through the MIT X Consortium
+which provides a forum for discussion of the
+standard.1°
+
+XENIX. Microsoft's UNIX product.
+
+X.25. International standard for attachment to
+packet switched networks. SNA host node
+access to X.25 networks is available.
+
+X.400. Series of draft international standards for
+message handling systems.
+
+May 1991
+
+Y
+z
+Special Characters
+
+Numerics
+
+360. The main computer architecture which
+emerged from the Stretch work in the 1960s. It
+unified IBM's architectures to a new standard
+and its basic instruction set can still be found in
+the 3090s today. The pain experienced by cus-
+tomers (and IBM) in moving to the almost totally
+new system caused the maxim “Evolution, not
+revolution” to be adopted. For many years it
+was the standard for commercial computing.
+
+370. The next stage of evolution of the
+System/360 family. It has an expanded instruc-
+tion set.
+
+390. The next stage of evolution of the
+System/360 from the System/370 family.
+
+3090. IBM's high-end processor family sup-
+porting System/370,  System/370-XA, and
+System/370-ESA architecture.
+
+8100. At one time, IBM's principal distributed
+Processing engine, providing local processing
+capability under two incompatible operating
+systems — DPPX and DPCX. Implementation of
+OPPX on the 9370 was announced in 1988. 1°
+
+9000. IBM's full range System/390 architecture
+processor family.
+
+OS1990S,88
+
+IBM Confidential
+
+--- PAGE 11 (ocr) ---
+Operating Systems Competiveness
+
+SS
+
+Reverse Engineering. The process of analyzing
+a subject system to identify the system's compo-
+nents and their interrelationships, and create
+representations of the system in another form or
+at a higher level of abstraction. 13
+
+REXX. The SAA Procedures Language used on
+OS/400, VM, MVS, OS/2.
+
+RISC. Reduced Instruction Set Computer. A
+design philosophy which tries to hone the hard-
+ware architecture to execute a limited set of
+instructions extremely quickly, leaving more
+complicated functions to be performed in soft-
+ware. This reduces the complexity of the archi-
+tecture, and can allow faster execution of
+software that does not require the complicated
+functions very often.
+
+RPC. Remote Procedure Call. A protocol to
+allow synchronous distribution of Processing
+across a network.
+
+RS/6000. Workstation and server hardware
+architecture, which runs AIX
+
+Ss
+
+SAA. System Application Architecture. A set of
+APls and languages which are implemented on
+relevant IBM platforms, so that applications can
+be transported and maintained, even if the
+underlying architecture changes. Many of the
+APIs are defined as CPls, e.g., SQL, CPI-Cl.
+
+SAA-compliant.. Products which can interop-
+erate with SAA applications are SAA-compliant.
+The IBM definition is that an SAA-compliant
+product must: “run in SAA environments;
+conform with CUA; use the CPI; ... be structured
+for cooperative processing.” 7
+
+SAA-conformant.
+built according
+SAA-conformant.
+
+Products whose internals are
+to SAA specifications are
+
+SCP. System Control Program.
+
+Server. A process which does work on behalf of
+a request from another process which is called a
+client. Also, a system that provides a well-
+defined service, such as a remote file access or
+Qateway communications on behalf of one or
+more workstations. 21
+
+SMDS. Switched Multi-Megabit Data Service.
+
+An emerging telephone company-based MAN
+(qv) service using IEEE 802.6 or ATM technology.
+
+May 1991
+
+SMS. System Managed Storage. The storage
+(DASD, tapes, etc) which is controlled by a
+system in an organized way as a set of “storage
+Pools.” The system controls which pool any
+piece of data is in using policy information and
+access history.
+
+SMTP. Simple Mail Transfer Protocol.
+protocol under TCP/IP.
+
+E-mail
+
+SNMP. Simple Network Management Protocol.
+Unix protocol for management of TCP/IP net-
+works.
+
+SNA. Systems Network Architecture. IBM's
+strategic architecture for communication.
+SNADS. SNA Distribution Services. SNADS
+
+(also know as SNA/DS) provides a general, de-
+synchronized (delayed delivery) data distribution
+facility for SNA LU6.2 systems. Originally devel-
+oped for document exchange, but being
+extended to cover data, image, and voice. Con-
+sists of software residing in SNA nodes. 7
+
+SONET. Synchronous Optical NETwork. A
+standard used by telephone companies for fiber
+optic public networks.
+
+SPOOL. Simultaneous Peripheral Operation
+OnLine. Temporary storage and management of
+information between devices; e.g., queuing
+printed output as it is being generated until it is
+ready to be printed.
+
+SQL. Structured Query Language. A high-level
+'BM and ANSI standard API used to access rela-
+tional databases, which has been adopted by the
+majority of the computing industry.
+
+SRC. Digital Equipment Corporation System
+Research Center. Primary research laboratory
+for DEC.
+
+SSCI. Small Computer Systems Interface. A
+non-proprietary interface for microcomputers
+and microcomputer devices. Very fast (multi-
+megabit-per-second) serial interface used for
+hard disks, back-up tapes, etc, 10
+
+SSP. System Support Program. The operating
+system for the System/3, System/32, System/34,
+and System/36.
+
+Strategic Systems. Systems which contribute
+directly to the organization’s mission, profits,
+and competitive position. Although there may
+be situations in which extensions to DP/MIS
+
+OS1990S.86
+
+IBM Confidential
+
+--- PAGE 12 (ocr) ---
+Operating Systems Competiveness
+
+ee
+
+Procedure call (RPC) and yellow pages (yp).
+Users can mount file systems on remote
+machines running NFS for read and write. The
+yellow pages facilities provide a database
+lookup capability for NFS network administration
+(i.e., “directory”).
+
+Oo
+
+Object. A description of a physical or virtual
+entity, using only the external, interesting, prop-
+erties which can be altered or which distinguish
+it from another object. For example, the object
+“eat” could be defined as the object “animal”
+with fur and a purr.
+
+Object-oriented Design. <more to do here>
+
+Object-oriented Programming. A branch of Soft-
+ware Engineering, which defines a system as a
+set of objects (qv) and the methods used to alter
+their external properties. Also referenced as
+
+“Object-oriented Programming Systems
+(OOPS).”
+OLTP. Online Transaction Processing, also
+
+referred to as Enterprise Transaction Manage-
+ment (ETM).
+
+OOD. see Object-oriented Design.
+OOPS. see Object-oriented Programming.
+
+Open Systems. An environment which supports
+a comprehensive and consistent set of interna-
+tional information technology standards and
+functional standards profiles that specify inter-
+faces, services and supporting formats to
+accomplish interoperability and portability of
+applications, data and people. 16
+
+Operating System. The first level of software put
+onto a piece of hardware. Software that controls
+the execution of programs. An operating system
+provides services such as resource allocation,
+scheduling, input/output control, and data man-
+agement. Although operating systems are pre-
+dominantly software, partial or complete
+hardware implementations are possible. 12
+
+Orange Book. A set of requirements for certif-
+ication to different levels of security published by
+the U. S. Government. The name “orange book”
+comes from the color of the cover of the manual
+describing the requirements. The requirements
+are based on non-networked, i.e., isolated,
+systems. These requirements are updated by
+the government as experience is gained in certi-
+
+May 1991
+
+fying real systems. MVS and VM have been cer-
+tified at the C2-level; both are under evaluation
+for B1-level certification at this writing.
+
+OS/2. Operating System/2. The platform that
+runs on IBM's PS/2 hardware platform.
+
+08/400. The platform that runs on the AS/400
+hardware platform. It can be thought of a highly
+closed system in which the user usually never
+sees below the application interface.
+
+Open. Used as with “Open System.” An oper-
+ating system environment which provides appli-
+cations portability across multiple operating
+systems, both portable and proprietary; should
+not be considered as synonymous with UNIX. 17
+
+OSF. Open Software Foundation. IBM is a
+member of OSF, which was set up in response
+to the direction that UNIX International was
+taking open systems. OSF is also taken to
+denote the operating systems and components
+that are produced by the foundation.
+
+OSI. Open Systems Interconnection. Set of
+international standard protocols and services for
+communications systems; partially overlapping
+in function but incompatible with SNA, and still
+under development. Main gaps at present are in
+the areas of network management and virtual
+terminal. IBM has included OSI as a part of
+SAA.10
+
+OSI/CS. OSI Communications Subsystem. SAA
+product providing access to OSI, including high-
+level language APIs, data conversion, session
+layer interface, and network management.14
+
+OSI/FS. OSI File Services. Provides exchange
+and management of files between IBM and
+non-IBM systems using OSI FTAM (qv) protocols.
+Can convert CMS files and MVS sequential data-
+sets into FTAM document types. 7
+
+P
+
+Parallel. A machine made up of many
+Processors which cooperate on problems, or run
+several problems simultaneously.
+
+Paradigm. A method or way of solving a
+problem.
+
+PARC. Xerox Palo Alto Research Center.
+
+Primary research organization for Xerox Corpo-
+ration.
+
+0S1990S.84
+
+IBM Confidential
+
+--- PAGE 13 (ocr) ---
+Operating Systems Competiveness
+
+CC er
+
+File. A named set of records stored or proc-
+essed as a unit. In System/38, a generic term
+for the object that refers to a data base file,
+device file, or set of related records treated as a
+unit.
+
+FTAM. File Transfer, Access and
+Management/Manipulation. OS!-compatible pro-
+tocol for distributed data management. A layer 7
+Application Service Element intended to be used
+for creating, accessing, and moving large struc-
+tured files between heterogeneous systems.
+The FTAM standard considers all data to have a
+generalized “virtual filestore” structure, con-
+sisting of named collections of hierarchically
+organized data. Supported in IBM's OSI/FS
+product. 7
+
+Forward Engineering. The traditional process of
+moving from high-level abstractions and logical,
+implementation-independent design to the phys-
+ical implementation of a system. 13
+
+Fully distributed database. A system where any
+query can be issued by any user at his com-
+puting node, and the result will be transparently
+returned to him, regardless of the distribution of
+the data across the network.
+
+G
+
+Generic Server. A server which makes no
+assumption about the type of request the client
+process will make. The server will run the
+service of the client's choosing.
+
+GOSIP. Government Open Systems Intercon-
+nection Procurement/Profile. Evolving US and
+UK Government standard for communications
+based on OSI and TOP. Will become the US
+Government's “sole mandatory, interoperable
+protocol suite.”14
+
+GUI. Graphical User Interface. A generic
+description of the icon-driven, high-level inter-
+
+face provided to an end-user, usually at a work-
+station. e.g., PM.
+
+H
+
+HP. Hewlett-Packard. A competitive computer
+manufacturer.
+
+May 1991
+
+Icon. A pictorial representation of a function.
+
+EEE. Institute of Electrical, Electronic Engi-
+neers. Usually refers to a standard supported by
+this body.
+
+IMS/DC. Transaction processing monitor avail-
+able under MVS to support applications using
+the IMS database system. 7
+
+Inter-CEC. A process which occurs across two
+or more CECs.
+
+Interoperability. The ability and means by which
+unlike systems, systems software, and/or appli-
+cations can communicate, exchange data, and/or
+share data in a uniform and controlled manner.
+
+Intra-CEC. A process which occurs in one CEC.
+ISDN. Integrated Services Digital Network
+
+1SO. International Standards Organization.
+Body responsible for developing standards. 7
+
+IWS. Intelligent WorkStation. A workstation that
+can be programmed. For example, an IBM PC.
+
+1X/370. Interactive eXecutive for System/370.
+IBM-enhanced Unix V_ implementation for
+
+System/370 machines. Runs as a guest under
+VM; superseded by AIX/370. 14
+
+J
+K
+
+Kerberos. A standard for security in a distrib-
+uted environment.
+
+Kernel. The part of a software platform that
+could continue to provide essential execution
+
+support, when everything else has been
+removed.
+
+L
+
+LAN. Local Area Network. A data network
+
+located on the user's premises in which serial
+transmission is used for direct data communi-
+cation in a non-hierarchical manner. LANs do
+not use store and forward techniques. 12
+
+OS1990S.82
+
+IBM Confidential.
+
+--- PAGE 14 (ocr) ---
+; Operating Systems Competiveness
+eee
+
+c
+
+Cc. A programming language. C originated
+within UNIX, and has been very successful as a
+language for low-level (computer) programming.
+5
+
+C++. C modified to add object orientated Pro-
+gramming style
+
+C2. Department of Defense (DoD) Security
+Level. The US DoD’s Defense Investigative
+Service has established three modes of opera-
+tion for information processing systems in
+support of US government contracts. C2, know
+as “Controlled Access Protection,” is the System
+High mode in which clearances are uniform, but
+need-to-know varies. Separation of users by
+need-to-know is accomplished by control of
+access based on the system manager's dis-
+cretion, using passwords, audit trails and other
+means, &
+
+CAD. Computer Aided Design.
+CAM. Computer Aided Manufacture.
+CASE. Computer Aided Software Engineering.
+
+CCP. Communication Control Program. Pro-
+vided System/3 and System/32 SSP (qv) support
+for on-line networking of terminals with similar
+function to that provided by IBM's other systems
+of the time (ca. 1972) 9.
+
+CEC. Central Electronic Complex. A collection
+of processors which can run one operating
+system copy.
+
+CICS. Customer Information Control System.
+General purpose transaction processing monitor
+for terminal-oriented and inter-system trans-
+action processing. Sits between user application
+programs, teleprocessing access method (e.g.
+VTAM), and database managers. CICS invokes
+user-written application programs in response to
+transactions entered at terminals. Provides
+similar functions to IMS/DC. 7 CICS is the most
+widely used IBM transaction processing system.
+
+CISC. Complex Instruction Set Computer. So
+named to distinguish from RISC (qv).
+
+Client. A process which requests a service from
+another process which is called a client.
+
+Client/server. A subset of distributed processing
+in which the data is held on a server and client
+
+May 1991
+
+machines access it remotely as and when
+needed. This subset can be thought of as func-
+tion shipping.
+
+CLIST. Command List. A procedural language
+used on MVS systems
+
+Cluster. A group of computers which are
+coupled together by the fastest links available
+(busses or non-communication links) to form a
+larger processing unit.
+
+CMIP. Common Management Information Pro-
+tocol. Evolving OSI (qv) standard for network
+management. IBM support via OSI/CS product.
+
+CMIS. Common Management Information
+Service. See CMIP.
+
+CMS. Conversational Monitor System. A com-
+ponent of VM which provides the interactive
+environment.
+
+Convergence. The changing of multiple existing
+software products in order to provide common
+interfaces across operating system environ-
+ments (as used with SYSTEMS SOFTWARE CONVER-
+GENCE).
+
+Cooperative. A subset of distributed, in which
+work is shared between two or more nodes, with
+each node emphasizing its unique abilities
+
+CP. Control Program. A component of VM
+which is responsible for the virtualization and
+hypervisor work.
+
+CPF. Control Program Facility. The operating
+system for the System/38. Highly integrated with
+database and communications facilities all tied
+in to the basic system 19. OS/400 its
+descendant.
+
+CPI. Common Programming Interface. An API
+which is implemented across several platforms.
+
+CPI-OS. Proposed set of interfaces to include
+POSIX (qv) and new open (qv) but IBM proprie-
+tary interfaces into the systems software basic
+services.
+
+CUA. Common User Access. An SAA API
+which specifies the ways in which the user inter-
+face to systems is to be constructed. Includes
+standards for such things as the position of
+items on screens, use of mouse, meanings of
+terms, etc. 7
+
+0S1990S.80
+
+IBM Confidential
+
+--- PAGE 15 (ocr) ---
+Operating Systems Competiveness
+
+Conclusions
+¢ The future is distributed computing
+e The operating systems’ functions will be
+
+* modular
+x distributed
+
+e The key to distributed computing
+..IS systems management
+...which is also the key technical challenge
+
+¢ The future of systems software convergence is
+
+..to evolve to a common programming interface
+(e.g., containing POSIX)
+
+..on which subsystems, languages, and
+applications will be developed
+
+The future of systems software interoperability is
+..Common communications protocols, and
+..Well-defined data interchange interfaces,
+
+.. based upon international standards
+
+..therefore, evolving slowly
+
+eee
+May 1991 OS1990S.78 IBM Confidential
+
+--- PAGE 16 (ocr) ---
+Operating Systems Competiveness
+
+Late-1990s
+¢ Evolution to truly distributed & decentralized
+
+x based on client/server & cooperative processing
+* mainframes will be
+“distributed systems in a box”
+x decentralization will be driven by
+..costs of ownership (primarily), and
+.. cost of operations
+x some mainframes will be replaced by PC LANs
+
+¢ Commercial realization of mid-1990s technologies
+
+x systems management
+x application development tools
+x distributed database management systems
+
+a
+May 1991 : 0S1990S.76 : ‘IBM Confidential
+
+*y
+
+--- PAGE 17 (ocr) ---
+Operating Systems Competiveness
+Early 1990s
+
+¢ No significant movement away from traditional,
+centralized, data processing
+
+e Inhibitors to further evolution:
+
+x lack of systems management tools
+x lack of major client/server applications
+x lack of major cooperative processing applications
+
+¢ 1990s-style applications will begin to appear
+e Result:
+
+traditional developers not externally motivated
+
+sw
+May 1991 OS1990S.74 IBM Confidential
+
+--- PAGE 18 (ocr) ---
+Operating Systems Competiveness
+
+Pressures Opposing Interoperability
+
+Key pressures opposing interoperability:
+¢ Desire to avoid giving the competition a foothold
+¢ Cost of the implementation
+¢ Potential for lowest common denominator
+e Need to differentiate
+
+“G6
+oN ;
+
+May 1991 OS1990S.72
+
+--- PAGE 19 (ocr) ---
+Operating Systems Competiveness
+
+Effect of Cost
+
+From a recent IDC survey,”
+
+the most pronounced mandates are first the control
+
+of hardware costs and second the control of commu-
+nications costs.
+
+Impacts of cost control:
+1. Vendor selection based on cost
+
+¢ corporate systems h/w from multiple vendors Ze
+¢ customer expects them to work together
+e national & international standards will play
+
+2. Special purpose systems
+
+e selection based on cost/performance
+
+* eg. super & mini-super computers, db
+processors :
+
+* Corporate Mandates for MIS: The sound of one hand clapping?, Internatiogal Data Corporation, 4884
+— Volume 1, July 1990.
+
+May 1991 OS1990S.70 \ IBM Confidential
+
+--- PAGE 20 (ocr) ---
+Operating Systems Competiveness
+
+Figure 16. Derivation of the Extended-Left-Symmetric Placement. (from Lee, EK, and Randy '
+H. Katz, “Performance Consequences of Parity Placement in Disk Arrays,” ACM
+ASPLOS-IV Proceedings,, April 8-11, 1991, pp. 190-199)
+
+v
+
+» de
+Fe
+May 1991 x 0$1990S.116 IBM Confidential
+
+Ny, A 7 .at
+
+--- PAGE 21 (ocr) ---
+C :
+e
+
+Nay BS CFh lusds FROM [TBM TECH STRHTEGY DEV PRGE. oo
+
+Operating Systems Competiveness
+
+|
+
+Figure 14. 0 Request Servicing. Each rectangle corresponds to a stripe unit. The lightly
+shaded regions correspond to data that is to be read or written. The dark regions
+correspond to parity. (from Lee, E. K., and Randy H. Katz, “Performance Conse-
+quences of Parity Placement in Disk Arrays,” ACM ASPLOS-IV Proceedings,, April
+8-11, 1991, pp. 190-199)
+
+ne ie
+May 1991 OS1990S.114 IBM Confidential
+
+--- PAGE 22 (ocr) ---
+ae .
+
+; Operating Systems Competiveness
+
+Experimental Results
+
+Edward K. Lee, a doctoral student at UC-Berkeley, under the direction of Prof.
+Randy H. Katz, in his presentation “Performance Consequences of Parity Place-
+ment in Disk Arrays,” made the following key points and assertions, based upon
+both simulator runs* and experimentation:
+
+1. For relatively large homogeneous (i.e., all reads or all writes) request size (200
+kb and more), the choice of parity placement significantly affects performance —
+by as much as 20% to 30%.
+
+2. The,best RAID 5 placement results:
+
+a. highest read performance (flat-left-symmetric) had lowest write performance
+b. highest write performance (left-symmetric) had lowest read performance
+
+3. Future work will concentrate on the heterogeneous environment (intermixed
+reads and writes) and non-constant distributions (of reads and writes).
+
+4. Simulator assumptions:
+
+a. rotationally-synchronized disks
+
+b. random reads or writes of various sizes (with constant distribution)
+
+c. sequential requests not generated since assuming unrelated accesses by
+multiple processors produces random requests*
+
+d. constants were number of processes, request type (i.e, read or write),
+request size
+
+e. variables were number of concurrent processes issuing requests
+
+f. disk model loosely based on an IBM 0661, 3.25 in. SCSI drive
+
+g. only output variable of interest® is throughput in megabytes/second
+
+* There was no assumption of large writes being split into small writes (an assump-
+tion made in many previous studies).
+
+* This may or may not be valid, as there are nearly always “hot spots” in shared
+disks.
+
+* Not necessarily the case in real commercial environments
+
+May 1991 : 0$1990S.112 : IBM Confidential’
+
+--- PAGE 23 (ocr) ---
+a.
+
+Operating Systems Competiveness
+
+RAID level 4 Parity-protected disk array with block-interleaved data. Small reads
+access a single data disk and small writes access a data disk and a
+parity disk. Several reads and a single write per parity disk may be
+serviced concurrently.
+
+RAID level 5 Parity-protected disk array with block-interleaved data and distrib-
+uted parity. Similar to RAID level 4 except that the parity is distrib-
+uted across all disks. Several reads and writes per parity disk may
+be serviced concurrently.
+
+The method of storing the data and the parity across the RAID is called ‘data
+mapping’ and there are several terms associated with data mapping:
+
+Stripe Unit The unit of data interleaving, the amount of data that is placed on a
+given disk before placing data on a different disk.
+
+Parity Stripe The minimal collection of stripe units over which parity is computed.
+
+Row The minimal collection of disks over which a parity stripe can be
+placed.
+Column The collection of disks formed by taking one disk from each row.
+
+Note that a disk may not belong to more than one column.
+
+Several of the infinite ways in which the parity information can be stored have been
+defined:
+
+RAID level 0 Conventional modulo n data striping.
+
+RAID level 4 Derived from RAID level 0 placement by adding a parity disk to each
+row.
+
+Right-Asymmetric Derived from the RAID level 0 placement by pushing out data
+stripe units horizontally as parity stripe units are inserted. For each
+successive parity stripe, the point at which the parity stripe unit is
+rotated one stripe unit towards the right.
+
+Left-Asymmetric Derived from the RAID level 0 placement by pushing the data
+stripe unit out horizontally as the parity stripe unit is inserted. For
+each successive parity stripe, the point at which the parity stripe unit
+is inserted is rotated one stripe unit towards the left.
+
+ee
+
+May 1991 ‘ 0S1990S.110 : IBM Confidential
+
+--- PAGE 24 (ocr) ---
+Operating Systems Competiveness
+
+UNIX System Architecture
+
+Figure 12. Simplified UNIX Structure. (from Andleigh, P. K., UNIX System Architecture,
+Prentice-Hall; Figure 2-1, p. 11, 1990.)
+
+May 1991 OS1990S.108 IBM Confidential

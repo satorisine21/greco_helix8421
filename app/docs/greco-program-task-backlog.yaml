@@ -1,0 +1,93 @@
+version: 0.1
+program: GRECO deterministic geometry-governed stack
+principles:
+  - deterministic
+  - cpu_dominant_first
+  - state_legitimacy_before_commit
+  - gfv_gfh_identity_central
+  - auditable_safety_decisions
+
+tracks:
+  core:
+    - id: CORE-001
+      title: Introduce CommitRecord ledger schema
+      repo: greco-governor-examples
+      deliverable: append-only JSONL ledger writer + reader
+      done_when:
+        - commit records include gfv and gfh
+        - only COMMIT actions are ratified
+    - id: CORE-002
+      title: Governor->ledger integration
+      repo: greco-governor-examples
+      deliverable: all examples write deterministic decision logs
+      done_when:
+        - replay reproduces identical log hashes
+    - id: CORE-003
+      title: Invariance/property tests
+      repo: greco-governor-examples
+      deliverable: test suite for seam, thresholds, transforms
+      done_when:
+        - seam invertibility checks pass
+        - threshold monotonicity checks pass
+
+  adapters:
+    - id: ADAPT-001
+      title: SSM/Mamba drift benchmark
+      repo: greco-governor-examples
+      deliverable: drift scenarios + acceptance metrics
+      done_when:
+        - verdict distribution report generated
+    - id: ADAPT-002
+      title: Vision scan stress matrix
+      repo: greco-governor-examples
+      deliverable: 16/32 wedge stress harness
+      done_when:
+        - damp mask and heat traces exported
+    - id: ADAPT-003
+      title: Robotics track-a stream server mode
+      repo: greco-green-zone-robotics
+      deliverable: long-running stdin/websocket mode
+      done_when:
+        - rolling windows persist across message batches
+
+  product:
+    - id: PROD-001
+      title: Demonstration website
+      repo: app
+      deliverable: interactive pages for equations, governor, adapters
+      done_when:
+        - all demos runnable locally from single entrypoint
+    - id: PROD-002
+      title: PDF presentation generator
+      repo: app
+      deliverable: scripted deck export with charts and evidence links
+      done_when:
+        - versioned PDF generated in CI
+
+  claims:
+    - id: CLAIM-001
+      title: Claim-to-evidence matrix
+      repo: app
+      deliverable: markdown table linking claims to tests/artifacts
+      done_when:
+        - each claim references executable check
+    - id: CLAIM-002
+      title: USPTO support packet scaffold
+      repo: app
+      deliverable: structured sections for novelty, embodiments, evidence
+      done_when:
+        - packet assembled from source docs and test outputs
+
+  bitcoin_security:
+    - id: SEC-001
+      title: Wallet guardrail profile
+      repo: greco-green-zone-robotics
+      deliverable: strict lock templates + reject rules
+      done_when:
+        - unsafe transitions blocked in regression suite
+    - id: SEC-002
+      title: Tamper/adversarial regressions
+      repo: greco-governor-examples
+      deliverable: malicious-case fixture set
+      done_when:
+        - deterministic rejection outcomes verified

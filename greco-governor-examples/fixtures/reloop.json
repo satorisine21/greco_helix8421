@@ -1,0 +1,7 @@
+{
+  "name": "reloop_case",
+  "from_rfa": {"shell": 5, "level": 4, "horn": 1, "wedge_mask": 4095, "orientation": 1, "locks": []},
+  "observed_rfa": {"shell": 5, "level": 4, "horn": 1, "wedge_mask": 4095, "orientation": 1, "locks": []},
+  "metrics": {"seam_error_e": 0.03, "heat_h1": 0.84, "lock_violations": 0, "overlap_ratio": 0.32, "wedge_errors": [0.7,0.65,0.6,0.2,0.1,0.05,0.04,0.03,0.02,0.02,0.01,0.01,0.01,0.01,0.01,0.01]},
+  "expected_verdict": "RELOOP"
+}

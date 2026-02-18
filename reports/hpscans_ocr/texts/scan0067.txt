@@ -1,0 +1,3924 @@
+
+
+--- PAGE 1 (ocr) ---
+Parameters, SNALINK LU6.2 (continued)
+SCRPROT, MODIFY 222
+SUBNET, MODIFY 221, 222
+TRACE, MODIFY 221, 223
+
+Parameters, SNMP
+-d, SNMP agent 499
+-d, SQESERV 499
+-h, SQESERV 499
+-it, SQESERV 499
+-s, SQESERV 499
++t, SQESERV 499
+SMNPRETO, SNMPARMS_ 502
+SNMPMMLL, SNMPARMS_ 502
+SNMPQE, SNMPARMS_ 502
+SNMPQERT, SNMPARMS 502
+SNMPRCNT, SNMPARMS_ 502
+SNMPRITO, SNMPARMS 502
+
+Parameters, TCPIP DEVICE and LINK statements
+0, LINK 93
+1, LINK 89
+802.3, LINK 74, 83
+ALLRINGSBCAST, LINK 85
+CANONICAL, LINK 85
+CDLC, DEVICE 103
+CDLC, LINK 104
+CLAW, DEVICE 88, 92
+CTC, DEVICE 76
+CTC, LINK 76
+ELANS, DEVICE 73
+ETHERNET, LINK 74, 83
+ETHERNor802.3, LINK 74, 84
+FODI, LINK 85
+HCH, DEVICE 79
+HCH, LINK 79
+HIPPI, DEVICE 78
+HIPPI, LINK 78
+HOST, DEVICE 92
+IBMTR, LINK 84
+IP, LINK 93
+IUCV, DEVICE 81
+IUCV, LINK 81, 95, 97, 99
+LCS, DEVICE 83
+LOCALBCAST, LINK 85
+NETMAN, DEVICE 83
+NONCANONICAL, LINK 84
+NONE, DEVICE 88, 92
+OFFLOADAPIBROAD, LINK 89
+OFFLOADAPIOTHER, LINK 89
+OFFLOADAPIPP, LINK 89
+OFFLOADLINK1, LINK 89
+PSCA, DEVICE 92
+SNAIUCV SNALINK, DEVICE 95
+SNAIUCV SNALINK, LINK
+SNALU62, DEVICE 97
+Virtual device, DEVICE 101, 565
+Virtual device, LINK 101, 565
+
+718 TCP/IP v3R2 for MVS: Customization and ‘Admin
+
+Parameters, TCPIP DEVICE and LINK statements (con-
+tinued)
+X25NPSI, DEVICE 99
+XYZZY XYZZY, DEVICE 81
+Parameters, TCPIP general configuration statements
+ABBREV, PKTTRACE 126
+ALWAYSWTO, ASSORTEDPARMS 62
+CLEAR, PKTTRACE 126
+DEBUG, MODIFY 160
+DEFAULTNET, GATEWAY 108
+DELAYACKS, GATEWAY 109
+DELAYACKS, PORT 130
+DESTPORT, PKTTRACE 126
+DMPISAQ, MODIFY 161
+DMPRESET, MODIFY 161
+DUMP, MODIFY 160
+DUMPPVTBL, MODIFY 162
+ETHERNET, TRANSLATE 155
+FALSE, BSDROUTINGPARMS 66
+FDDI, TRANSLATE 155
+FULL, PKTTRACE 127
+HCH, TRANSLATE 155
+IBMPTR, TRANSLATE 155
+IGNOREREDIRECT, ASSORTEDPARMS 62
+INTCLIEN, PORT 132
+INTERVAL, KEEPALIVEOPTIONS 118
+IP, PKTTRACE 127
+LINKNAME, PKTTRACE 127
+LOADEXIT, SMFPARMS 143
+MAXIMUMRETRANSMITTIME, GATEWAY 109
+MESSAGECASE, ASSORTEDPARMS 62
+MINIMUMRETRANSMITTIME, GATEWAY 109
+MIXED, ASSORTEDPARMS 63
+NOACBCUSHION, ASSORTEDPARMS 62
+NOAUTOLOG, PORT 130
+NOFWD, ASSORTEDPARMS 62
+NOUDPQUEUELIMIT, ASSORTEDPARMS,
+PREFIX, TIMESTAMP 151
+PROT, TKTTRACE 127
+ROUNDTRIPGAIN, GATEWAY 109
+SENDGARBAGE, KEEPALIVEOPTIONS 118
+SRCPORT, PKTTRACE 127
+SUBNET, PKTTRACE 127
+TCP, PORT 132
+TCPIPSTATISTICS, ASSORTEDPARMS 63
+TRUE, BSDROUTINGPARMS 66
+UPPER, ASSORTEDPARMS. 63
+VARIANCEGAIN, GATEWAY 109
+VARIANCEMULTIPLIER, GATEWAY 109
+Parameters, TCPIP.DATA client statements
+EUCKANuJI, LOADDBCSTABLES 173
+HANGEUL, LOADDBCSTABLES 173
+JIS78KJ, LOADDBCSTABLES 173
+JIS83KJ, LOADDBCSTABLES 173
+KSC5601, LOADDBCSTABLES 173
+SJISKANJI, LOADDBCSTABLES 174
+
+--- PAGE 2 (ocr) ---
+statements, TCPIP.DATA client configuration (con-
+
+tinued)
+MESSAGECASE 175
+NSINTERADDR 176
+NSPORTADDR 177
+RESOLVERTIMEOUT 179
+RESOLVERUDPRETRIES 180
+RESOLVEVIA 178
+summary of statements
+TCPIPJOBNAME 185
+TRACE RESLOVER 186
+TRACE SOCKET
+statements, Telnet server configuration
+ALLOWAPPL 271
+BEGINVTAM 273
+DEFAULTAPPL 275
+DEFAULTUS 276
+ENDDEFAULTUS 276
+ENDIPGROUP 280
+ENDLUGROUP 283
+ENDVTAM 220, 273
+INTERNALCLIENTPARMS 278
+IPGROUP 280
+LINEMODEAPPL 281
+LU 282
+LUGROUP 283
+LUMAP 285
+LUSESSIONPEND 286
+QUEUESESSION
+RESTRICTAPPL 289
+USER 290
+USSTCP 291
+statements, X.25 NPSI Server configuration
+ALTLINK 239
+BUFFERS 241
+DEST 242
+FAST 243
+LINK 244
+OPTIONS 245
+TIMERS 247
+TRACE 248
+VTAM 250
+STOP command 39
+STOP statement 147
+stopping TCP/IP 39
+STORCLASS statement
+subnet masks 108, 110
+subnets 110
+summary of functions 3
+summary of statements in TCPIP.DATA 164
+SYS1.TCPPARMS data set 12
+SYSCONTACT statement 148
+SYSLOCATION statement 149
+system parameters for clients 163
+
+724 TCP/IP V3R2 for MVS: Customization and Admin
+
+T
+
+TCBPOOLSIZE statement 150
+
+TCP 278
+
+TCP/IP for MVS
+configuring 43
+Starting a TCPIP server 22
+
+TCP/IP, stopping 39
+
+TCPIP configurations statements
+3745/46 channel DLC device DEVICE and
+LINK 103
+ACBPOOLSIZE 59
+ADDRESSTRANSLATIONPOOLSIZE 60
+ARPAGE 61
+ASSORTEDPARMS 62
+AUTOLOG 64
+BSDROUTINPARMS 66
+CCBPOOLSIZE 69
+CETI DEVICE and LINK 73
+channel-to-channel DEVICE and LINK 76
+CTRACE
+DATABUFFERPOOLSIZE 70
+DATASETPREFIX 72
+DEVICE 73—104
+ENDASSORTEDPARMS. 62
+ENDAUTOLOG 64
+ENDINFORM 116
+ENDINTERNALCLIENTPARMS 278
+ENDKEEPALIVEOPTIONS 118
+ENDOBEY 125
+ENDRESTRICT 138
+ENDSMSGAUTHLIST 440
+ENDSYSCONTACT 148
+ENDSYSLOCATION 149
+ENVELOPEPOOLSIZE 105
+FILE 106
+GATEWAY 107
+HIPPI DEVICE and LINK 78
+HOME 114
+HYPERchannel A220 DEVICE and LINK 79
+INFORM 116
+IPROUTEPOOLSIZE 117
+IUCV connection DEVICE and LINK 81
+KEEPALIVEOPTIONS 118
+LAN Channel DEVICE and LINK 83
+LARGEENVELOPEPOOLSIZE 119
+LESSTRACE 121
+LINK 73—104
+MORETRACE 122
+NOSCREEN 123
+NOTRACE 124
+OBEY 125
+Offload host DEVICE and LINK 88
+PKTTRACE 126
+PORT 130, 131
+PORT Telnet 259
+
+--- PAGE 3 (ocr) ---
+procedures, TCP/IP (continued)
+TCPIP (TCPIPROC) 43
+TCPIPL62 (LU62PROC) 212
+TCPIPX25 (X25PROC) 228
+PROCLIB Updates 26
+product codes, TCP/IP messages
+PROFILE.TCPIP, specifying configuration statements
+EZAFTSRV 296
+FTPSERVE
+NAMESRV 451
+NCPROUTE 577
+PORTMAP 599
+RouteD 554
+SMTP 379
+SNALINK 198
+SNMP 496
+TCPIP 46
+X.25 NPSI 227
+Program Directory 21
+PUNCH format 416
+
+Q
+
+QUEUESESSION statement
+
+R
+RACF
+considerations for FTP server 316
+considerations for REXEC server 370
+LPD statement 535
+Raw IP Control Blocks (RCBs) 137
+raw sockets 137
+RCBPOOLSIZE statement 137
+RCPT 432, 661
+RCPTRESPONSEDELAY statement, SMTP 432
+RDW statement
+RECFM statement
+recovery from controller failure 549
+recovery from interface failure 549
+recovery from MVS host failure 550
+recovery from network failure 550
+remote print server
+See LPD
+resolver 450
+RESOLVERRETRYINT statement 433
+RESOLVERTIMEOUT statement 179
+RESOLVERUDPRETRIES statement 180
+RESOLVEVIA statement 178
+resource record format 466
+restart loops 651
+Restartable VMCF 649
+RESTRICT statement 138, 434
+RESTRICTAPPL statement 289
+restricting access to FTP server 309
+
+720 TCP/IP vsR2 tor MVS: Customization and Admin
+
+RETPD statement
+RETRYAGE statement 436
+RETRYINT statement 437
+REWRITE822HEADER statement 438
+REXECD 369
+RIP input/output filters 550, 575
+RISC/System 6000 DEVICE and LINK statements 92
+Route Information Tables 583
+RouteD 547
+configuration examples 562
+configuring the RouteD Server 554
+filters, input/output 550
+gateways data set 558
+specifying virtual devices 564
+understanding RouteD 547
+RouteD configuration statements
+OPTIONS 559
+PRIMARYINTERFACE 548
+PROC 556
+Routing Information Protocol (RIP) 107, 547, 571
+routing table 107, 547, 572
+RPCINFO 600
+
+Ss
+
+sample data sets
+
+See configuration data sets
+sample NCP IP router statements 586
+SBCS translation tables 631
+SCBPOOLSIZE statement 139
+SCREEN statement 140
+SECONDARY statement, FTP.DATA
+SECONDARY statement, name server 484
+SECURE statement 439
+security considerations for TCP/IP
+
+See RACF
+seeid n225000.NCP Connectionless SNA Transport
+server requirements, NCPROUTE 572
+SERVICE statement 535
+SESSLIM parameter, VTAMLST 23
+severity codes, TCP/IP messages 35
+Simple Mail Transfer Protocol
+
+See SMTP
+Simple Network Management Protocol
+
+See SNMP
+site table 189
+SKCBPOOLSIZE statement 141
+small data buffers 142
+small envelopes 105
+SMALLDATABUFFERPOOLSIZE statement 142
+SMF record layout 653
+
+API calls 655
+
+FTP client 655
+
+FTP server 654
+
+Telnet client 656
+
+Telnet server 653
+
+--- PAGE 4 (ocr) ---
+SPOOLPOLLINTERVAL statement, SMTP 441
+SPREAD statement
+SQESERV module 499
+SQL usage
+in Domain Name System 462—490
+in FTP server 312
+inNDB 609
+SQLCOL statement
+STANDARDQUERYCACHE statement 485
+START command 23
+start of authority (SOA) 481
+START statement 47, 146
+starting
+TCP/IP address space 23
+TCP/IP servers 39
+startup procedure for VMCF, TNF 651
+statements in TCPIP.DATA, summary 164
+statements, Domain Name System
+CACHINGONLY 473
+DB2SYSNAME 475
+DOMAINNAMEPORT 476
+HOSTNAMECASE 477
+INTERMEDIARYQUERYCACHE 478
+INVERSEQUERYCACHE 479
+LURUNTIME 480
+NEGATIVECACHING 481
+NORECURSION 482
+PRIMARY 483
+SECONDARY 484
+STANDARDQUERYCACHE 485
+TRACE 486
+UDPONLY 488
+UDPRETRYINTERVAL 489
+statements, FTP configuration
+ANONYMOUS 317
+ASATRANS 318
+AUTOMOUNT 319
+AUTORECALL 320
+AUTOTAPEMOUNT 321
+BLKSIZE 322
+CCXLATE 164, 323
+CHKPINT 324
+CONDDISP 325
+DATACLASS 326
+DB2 327
+DCBDSN 328
+DEST 329
+DIRECTORY 330
+DIRECTORYMODE 331
+EXTRATASKS 332
+FILETYPE 333
+INACTIVE 334
+JESLRECL 335
+JESPUTGETTO 336
+JESRECFM 337
+LRECL 338
+
+722 TCP/IP V3R2 for MVS: Customization and Admin
+
+statements, FTP configuration (continued)
+MGMTCLASS 339
+MIGRATEVOL 340
+MODIFY 366
+NCP
+PORT 341
+PRIMARY 342
+RDW
+RECFM 343
+RETPD 344
+SECONDARY 345
+SMF 346
+SMFAPPE 347
+SMFDEL 348
+SMFEXIT 116, 349
+SMFJES 350
+SMFLOGN 351
+SMFREN 352
+SMFRETR 353
+SMFSQL 354
+SMFSTOR 355
+SPACETYPE 356
+SPREAD 357
+SQLCOL 358
+STORCLASS 359
+TRACE 360
+TRAILINGBLANKS 361
+UNITNAME 362
+VOLUME 363
+WRAPRECORD 364
+XLATE 365
+
+statements, LPD configuration
+DEBUG 533
+OBEY 534
+SERVICE 535
+UNIT 543
+VOLUME 544
+
+statements, RouteD configuration
+OPTIONS 559
+PRIMARYINTERFACE 548
+PROC 556
+
+statements, SMTP configuration
+ALTCPHOSTNAME 403
+ALTNJEDOMAIN 402
+BADSPOOLFILEID 404
+DBCS 405
+DEBUG 408
+ENDSMSGAUTHLIST 440
+FINISHOPEN 409
+GATEWAY 410
+INACTIVE 412
+IPMAILERADDRESS 413
+LISTENONADDRESS 414
+LOCALCLASS 415
+LOCALFORMAT 416
+LOG 417
+
+--- PAGE 5 (ocr) ---
+parameters, FTP configuration statements
+ANY, SQLCOL 358
+BLOCK, SPACETYPE 356
+CYLINDER, SPACETYPE 356
+LABELS, SQLCOL 358
+NAMES, SQLCOL 358
+TRACK, SPACETYPE 356
+parameters, FTP server cataloged procedure
+ANONYMOUS 298
+AUTOMOUNT 299
+AUTORECALL 299
+AUTOTAPEMOUNT
+DATASETMODE 299
+DIRECTORYMODE 299
+DUMP, MODIFY 367
+INACTIVE 299
+JDUMP, MODIFY 367
+JTRACE, MODIFY 367
+NOAUTOMOUNT 299
+NOAUTORECALL 299
+NODUMP, MODIFY 367
+NOJDUMP, MODIFY 367
+NOJTRACE, MODIFY 367
+NOTRACE, MODIFY 367
+NOUTRACE, MODIFY 367
+PORT 299
+TRACE 299
+TRACE, MODIFY 367
+UTRACE, MODIFY 367
+parameters, Kerberos
+ADD_NEW_KEY, KADMIN 520
+CHANGE_ADMIN_PASSWORD, KADMIN 520
+CHANGE_PASSWORD, KADMIN 520
+DUMP, KDB@UTIL 523
+EXIT, KADMIN 520
+GET_ENTRY, KADMIN 520
+HELP, KADMIN 520
+LIST_REQUESTS, KADMIN 520
+LOAD, KDB@UTIL 523
+QUIT, KADMIN 520
+parameters, LPD configuration statements
+CLASS 536, 537
+DEST 537
+DISCARD 538
+END 537
+EXIT 537
+FAILEDJOB 537
+FILTERS 538
+LINESIZE 538
+LOCAL 536
+MAIL 537
+NJE 537
+NLSTRANSLATE 539
+OUTPUT 537
+PAGESIZE 538
+PRINTER 536
+
+716 TCP/IP V3R2 for MVS: Customization and Admin
+
+parameters, LPD configuration statements (continued)
+PRIORITY 536, 537
+PUNCH 536
+RACF 538
+REMOTE 537
+SMTP 538
+START 537
+TRANSLATETABLE 539
+XLATETABLE 539
+parameters, LPD server cataloged procedure
+DIAG 527
+LPDDATA 527
+LPDPRFX 527
+TRACE 527
+TYPE 527
+VERSION 527
+parameters, LPD SMSG interface
+PRINT WORK 545
+TRACE OFF 545
+TRACE ON 545
+parameters, Miscellaneous server
+CHARGEN 628
+DEbug 628
+DISCARD 628
+ECHO 628
+TRACE 628
+parameters, NCPROUTE cataloged procedure
+-dp 581
+-s 581
+-sq 581
++ 581
+tt 582
+-tq 582
+parameters, NCPROUTE gateways data set
+active, gateway 563, 589, 590
+default.router, options 591
+external, gateway 590
+host, gateway 589
+metric, gateway 590
+net, gateway 589
+passive, gateway 590
+supply, options 592
+trace.level, options 592
+parameters, PORTC cataloged procedure
+DB2SSID 615
+HOMEID 615
+NUMSERV 615
+TRACE 615
+USERID 615
+parameters, REXEC server
+ALLCLIENTS 373
+CLIENT 373
+EXIT 373
+LOG 373
+MAXCONN 373
+MSGCLASS
+
+--- PAGE 6 (ocr) ---
+| Cut or Fold
+| Along Line
+
+Help us help you!
+$C31-7134-03
+
+Please do not staple Fold and Tape
+
+| | | | IF MAILED IN THE
+
+BUSINESS REPLY MAIL
+
+FIRST-CLASS MAIL PERMIT NO. 40 ARMONK, NEW YORK
+
+POSTAGE WILL BE PAID BY ADDRESSEE
+
+Information Development
+Department CGMD {
+International Business Machines Corporation
+PO BOX 12195 i
+RESEARCH TRIANGLE PARK NC 27709-9990 H
+
+Fold and Tape Please do not staple Fold and Tape
+
+! Cut or Fold
+$C31-7134-03 ! Along Line
+
+--- PAGE 7 (ocr) ---
+} Cut or Fold
+Help us help you! | Along Line
+
+$C31-7134-03
+
+Fold and Tape Please do not staple Fold and Tape
+
+NO POSTAGE
+NECESSARY
+IF MAILED IN THE
+
+BUSINESS REPLY MAIL
+
+FIRST-CLASS MAIL PERMIT NO. 40 ARMONK, NEW YORK
+
+POSTAGE WILL BE PAID BY ADDRESSEE
+
+Information Development
+
+Department CGMD
+
+International Business Machines Corporation
+
+PO BOX 12195
+
+RESEARCH TRIANGLE PARK NC 27709-9990
+
+lalalballallbbdabbabtabtollatald
+
+Fold and Tape Please do not staple Fold and Tape
+
+Cut or Fold
+$C31-7134-03 | Along Line
+
+--- PAGE 8 (ocr) ---
+Communicating Your Comments to IBM
+
+IBM TCP/IP for MVS
+Customization and Administration
+Guide
+
+Version 3 Release 2
+
+Publication No. SC31-7134-03
+
+If you especially like or dislike anything about this book, please use one of the methods
+listed below to send your comments to IBM. Whichever method you choose, make sure you
+send your name, address, and telephone number if you would like a reply.
+
+Feel free to comment on specific errors or omissions, accuracy, organization, subject matter,
+or completeness of this book. However, the comments you send should pertain to only the
+information in this manual and the way in which the information is presented. To request
+additional publications, or to ask questions or make comments about the functions of IBM
+products or systems, you should talk to your IBM representative or to your IBM authorized
+remarketer.
+
+When you send comments to IBM, you grant IBM a nonexclusive right to use or distribute
+your comments in any way it believes appropriate without incurring any obligation to you.
+
+If you are mailing a readers' comment form (RCF) from a country other than the United
+States, you can give the RCF to the local IBM branch office or IBM representative for
+postage-paid mailing.
+
+* If you prefer to send comments by mail, use the RCF at the back of this book.
+* If you prefer to send comments by FAX, use this number:
+
+United States and Canada: 1-800-227-5088
++ If you prefer to send comments electronically, use this network ID:
+
+— IBM Mail Exchange: USIB2HPD at IBMMAIL
+— IBMLink: CIBMORCF at RALVM13
+— Internet: USIB2HPD@VNET.IBM.COM
+
+Make sure to include the following in your note:
+
+* Title and publication number of this book
+* Page number or topic to which your comment applies.
+
+--- PAGE 9 (ocr) ---
+translation tables (continued)
+loading 173
+SBCS 631
+using 631
+transmission control blocks (TCBs) 150
+
+U
+
+UCBPOOLSIZE statement 157
+
+UDP 62, 130, 133
+
+UDP Control Blocks (UCBs) 157
+
+UDPONLY statement 488
+
+UDPRETRYINTERVAL statement 489
+
+UNIT statement 543
+
+UNITNAME statement
+
+USER statement, following RESTRICTAPPL.
+statement 290
+
+users, overview fornew 3
+
+USS table, mutually exclusive with
+DEFAULTAPPL 270
+
+USSTCP statement 291
+
+Vv
+
+verification
+host name and address 23
+system configuration 23
+X Window System 25
+VIPA (virtual IP address) 564
+See also virtual IP address support (VIPA)
+virtual device
+configuring
+example of BSDROUTINGPARMS definitions 67
+using in RouteD 549
+virtual IP address support (VIPA) 548, 549
+backing up MVS host 551
+configuration example 114, 564
+configuring
+backup MVS host 567
+how to configure 564
+on HOME statement 115
+primary MVS host 568
+definition 48, 549
+description for RouteD
+improving performance
+splitting traffic with 551
+Virtual Machine Communication Facility 649
+VMCF 649
+VOLUME statement
+VTAM APPL definition
+for SNALINK LUO 203
+for SNALINK LU6.2 212
+for Telnet 265
+for X.25 NPS! 234
+VTAM configuration statements
+ALLOWAPPL 271
+
+726 TCP/IP V3R2 for MVS: Customization and Admin
+
+VTAM configuration statements (continued)
+BEGINVTAM 273
+DEFAULTAPPL 275
+DEFAULTLUS 276
+ENDDEFAULTLUS 276
+ENDVTAM 273
+IPGROUP 280
+LINEMODEAPPL 281
+LU 282
+LUGROUP 283
+LUMAP 285
+RESTRICTAPPL 289
+SNA LU6.2 220
+X.25 NPS] 250
+
+VTAM parameters, general update 23
+
+VTAM statement 544
+SNALINK LU 6.2 220
+X.25 250
+
+VTAMLST member 23
+
+WwW
+
+WARNINGAGE statement 444
+well-known procedure names, defining 600
+window size 70
+
+WRAPRECORD statement
+
+X
+
+X Window System verification 25
+X.25 configurations statements
+ALTLINK 239
+BUFFERS 241
+DEST 242
+FAST 243
+LINK 244
+OPTIONS 245
+TIMERS 247
+TRACE 248
+VTAM 250
+X.25 NPSI interface
+configuring 227
+defining to VTAM 234
+DEVICE and LINK statements 99
+operating with the MODIFY command 251
+using the TRANSLATE statement 155
+XLATE statement
+XLATETABLE statement 535
+
+z
+
+zone, name server 448
+
+--- PAGE 10 (ocr) ---
+LINK statements (continued) MAKESITE
+
+X.25 NPSI server 244 batch job 192
+LINK statements, TCPIP TSO command 191
+3745 LAN connections maximum transmission unit (MTU) 66
+3745/46 channel DLC devices 103 maximum window size 70
+CET! 73 MAXMAILBYTES statement, SMTP 423
+channel-to-channel 76 Medium Access Control (MAC) Addresses 84, 85
+Ethernet link support 83 MESSAGECASE parameter for
+FDDI 83, 85 ASSORTEDPARMS 62
+HIPPI 78 MESSAGECASE statement 175
+HYPERchannel A220 79 messages data sets 34
+IUCV connection 81 messages, TCP/IP
+LAN Channel Station 83 format 35
+Offload host 88 message identifiers
+RISC system/6000 92 rules for customizing 36
+SNA LU Type 0 95 severity codes 35
+SNA LU Type 6.2 97 MGMTCLASS statement
+token ring support 83 MIB.DESC.DATA data set 499
+using the START statement 47 middle level qualifiers in TCP/IP 11
+virtual device 101 MIGRATEVOL statement
+with OBEYFILE 158 MISC server
+X.25 NPSI Interface 99 configuring 626
+LIST_REQUESTS subcommand 520 protocols supported 625
+LOADDBCSTABLES statement 173 specifying server parameters 628
+LOCAL statement 535 miscellaneous server
+LOCALCLASS statement, SMTP 415 See MISC server
+LOCALFORMAT statement 416 MODIFY command
+LOG statement 417 FTP server 366
+LOOPBACK address 113, 115 general usage 40
+LPD NCPROUTE address space 596
+configuration 525 Remote Execution server 377
+creating a banner page 530 RouteD server 568
+SMSG Interface 545 SNALINK LUO 206
+LPD configuration statements SNALINK LU6.2 221
+DEBUG 533 TCPIP address space 160
+OBEY 534 Telnet server 292
+SERVICE 535 X.25 NPSI server 251
+UNIT 543 MORETRACE statement 122
+VOLUME 544 MTU 66
+LR (LIST_REQUESTS) 520 multiple copies of TCP/IP 38
+LRECL statement multiple FTP servers 130
+LRUTIME statement 480 MVPMAIN procedure 453
+LU statement MVS Component Trace 22
+following ALLOWAPPL statement 282 MVS host
+following USER statement 282 configuring backup host with VIPA 567
+LUGROUP statement 283 restoring primary host with VIPA 568
+LUMAP statement 285 MVS IPL for VMCF and TNF 651
+LUSESSIONPREND statement 286 MX records 401
+M N
+MAILER statement 418 name serving, understanding 447
+MAILFILEDSPREFIX statement, SMTP 420 Name tables 649
+MAILFILEUNIT statement, SMTP 421 NCP host interface 585
+MAILFILEVOLUME statement, SMTP 422 NCP IP router statements 586
+
+714 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 11 (ocr) ---
+envelopes 105
+environment, NCPROUTE 572
+ETC.SERVICES data set
+Kerberos 509
+NCPROUTE 582
+RouteD 557
+SNMP 497
+Ethernet hosts 155
+
+Ethernet Network LCS LINK statement 83
+
+EXIT statement 537
+explicit data set allocation
+description 8
+example 17
+EXT@SRVT command, Kerberos 518
+external gateway 552, 573
+external route, configuring 552
+NCPROUTE 594
+RouteD 563
+EZAVER procedure 24
+
+F
+
+FAILEDJOB statement 537
+
+FAST statement 243
+
+fault tolerance 115, 549
+
+Fiber Distributed Data Interface (FDDI)
+LCS LINK statement 85
+
+FILE statement 106
+
+File Transfer Protocol
+anonymous logon 298
+
+configuration statements, PROFILE.TCPIP 295
+File Transfer Protocol (FTP) Server 295
+
+FTP.DATA data set 300
+
+limiting access to FTP server,C 309
+RACF considerations 316
+
+security user exits 309
+
+SMF configuration 305
+
+SMF user exit (FTPSMFEX) 307
+
+specifying EZAFTSRV parameters 298
+
+specifying FTPSERVE parameters
+
+updating the FTP cataloged procedure 296
+
+FILETYPE statement
+FILTERS parameter 535
+filters, input/output, for RIP 550, 575
+FINISHOPEN statement, SMTP 409
+FTCHKCMD user exit 310
+FTCHKIP user exit 309
+FTCHKPWD user exit 310
+FTP
+See File Transfer Protocol
+FTP configuration statements
+ANONYMOUS 317
+ASATRANS 318
+AUTOMOUNT 319
+AUTORECALL 320
+AUTOTAPEMOUNT 321
+
+712 TCP/IP V3R2 for MVS: Customization and Admin
+
+FTP configuration statements (continued)
+BLKSIZE 322
+CCXLATE 164, 323
+CHKPINT 324
+CONDDISP 325
+DATACLASS 326
+DB2 327
+DCBDSN 328
+DEST 329
+DIRECTORY 330
+DIRECTORYMODE 331
+EXTRATASKS 332
+FILETYPE 333
+INACTIVE 334
+JESLRECL 335
+JESPUTGETTO 336
+JESRECFM 337
+LRECL 338
+MGMTCLASS 339
+MIGRATEVOL 340
+MODIFY 366
+NCP
+PORT 341
+PRIMARY 342
+RDW
+RECFM 343
+RETPD 344
+SECONDARY 345
+SMF 346
+SMFAPPE 347
+SMFDEL 348
+SMFEXIT 116, 349
+SMFJES 350
+SMFLOGN 351
+SMFREN 352
+SMFRETR 353
+SMFSQL 354
+SMFSTOR 355
+SPACETYPE 356
+SPREAD 357
+SQLCOL 358
+STORCLASS 359
+TRACE 360
+TRAILINGBLANKS 361
+UNITNAME 362
+VOLUME 363
+WRAPRECORD 364
+XLATE 365
+
+FTPSMFEX user exit 307
+
+functions, summary 3
+
+G
+
+gateway
+active 552, 553, 573
+external 552, 573
+
+--- PAGE 12 (ocr) ---
+cataloged procedures (continued)
+PORTC (PORTCPRC) 614
+PORTMAP (PORTPROC) 600
+PORTS (PORTSPRC) 614
+ROUTED (ROUTED) 555
+RXSERVE (RXPROC) 369
+SMTP (SMTPPROC) 380
+SNALINK (SNALPROC) 202
+SNMPD (SNMPDPRC) 505
+SNMPQE (SNMPPROC) 498
+TCPIP (TCPIPROC) 43
+TCPIPL62 (LU62PROC) 212
+TCPIPX25 (X25PROC) 228
+CCBPOOLSIZE statement 69
+CCXLATE statement 323
+CET! LAN adapter DEVICE and LINK statements 73
+CHANGE_ADMIN_PASSWORD subcommand 520
+CHANGE PASSWORD subcommand 520
+Channel Data Link Control (CDLC) 103
+channel-to-channel DEVICE and LINK statements 76
+character set, TCP/IP 646
+checklist, customization 18
+CHKPINT statement
+CLAW protocol 90
+client configuration
+See statements, TCPIP.DATA client configuration
+codefiles 646
+commands
+CONVXLAT (TCP/IP) 642
+HOMETEST (TCP/IP) 23
+MAKESITE (TCP/IP) 191
+MODIFY (MVS)
+FTP server 366
+general usage 40
+NCPROUTE address space 596
+Remote Execution server 377
+RouteD server 568
+SNALINK LUO 206
+SNALINK LU6.2 221
+TCPIP address space 160
+Telnet server 292
+X.25 NPSI server 251
+NETSTAT (TCP/IP)
+IUCV connection status 206, 225
+use of host entries 189
+SMSG (TCP/IP)
+ONS 490
+general usage 41
+LPD 545
+SMTP 445
+START (MVS) 23, 39
+STOP (MVS) 39
+TESTSITE (TCP/IP) 193
+Component Trace 22
+components, tracing
+
+710 TCP/IP V3R2 for MVS: Customization and Admin
+
+configuration data sets
+ADMADD 511
+ADMGET 511
+ADMMOD 511
+DNSDB 461
+DNSTABLE 462
+DNSTCP 461
+ETCRPC 600
+EZADNSCC 457
+EZADNSCP 456
+FTPDATA
+HOSTS 190
+KRBCONF 510
+LPDDATA 529
+LU62CFG 214
+NPSIDATE 231
+NPSIGATE 231
+NSMAINSC 474
+SAMPROF 46, 51
+SMTPCONF 393
+SMTPNOTE 382
+TCPDATA 165
+VTAMLST
+in SNALINK LUO 203
+in SNALINK LU6.2 212
+in Telnet 265
+in X.25 NPSI 234
+sample 265
+X25CONF 229
+control characters, TCP/IP messages 35
+controller failure, recovery from, using RouteD
+conversion characters, TCP/IP messages 35
+converting translation tables to binary 642
+CONVXLAT command 634, 642
+CPW (CHANGE_PASSWORD) 520
+CTRACE keyword 22
+CTRACE statement
+CTRACE, specifying 45
+customization checklist 18
+customizing
+general procedure 21
+SMTP mail headers 383
+TCP/IP messages 34
+
+D
+
+data set names in TCP/IP
+
+dynamic data set allocation
+
+explicit data set allocation 8, 17
+
+high-level qualifiers 10
+
+implicit data set allocation 16
+
+middle level qualifiers 11
+
+naming conventions 8
+
+search sequence 12
+DATABUFFERPOOLSIZE statement 70
+
+--- PAGE 13 (ocr) ---
+708 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 14 (ocr) ---
++ IBM 3172 Interconnect Controller Status Codes,
+GA27-3951.
+
+3270 Information Display System
+Publication
+
+3270 Information Display System: 3270 Data
+Stream Programmer's Reference, GA23-0059.
+
+8232 LAN Channel Station
+
+Publications
+The following list shows books in the IBM 8232 LAN
+Channel Station library.
+
++ IBM LAN Channel Support Program: Version 1.0
+User's Guide, SC30-3458.
+
+« IBM 8232 LAN Channel Station: Installation and
+Testing, GA27-3796.
+
+* IBM 8232 LAN Channel Station: Operating Guide,
+GA27-3785.
+
+9370 Publications
+
+The following list shows books in the 9370 library.
+
+* IBM 9370 Information System: Using the X.25
+Communications Subsystem, SA09-1742.
+
+Comer, Prentice Hall, Englewood Cliffs, New
+Jersey, 1991 SC31-7194.
+
+Interoperability Report, Volume 3, No. 3, March
+1989.
+
+“MIB II Extends SNMP Interoperabil Cc.
+Vanderberg, Data Communications, October 1990.
+
+“Network Management and the Design of SNMP,”
+J.D. Case, J.R. Davin, M.S. Fedor, M.L. Schoffstall.
+
+“Network Management of TCP/IP Networks:
+Present and Future,” A. Ben-Artzi, A. Chandna, V.
+Warrier.
+
+The Simple Book: An Introduction to Management
+of TCP/IP-based Internets, Marshall T Rose,
+Prentice Hall, Englewood Cliffs, New Jersey, 1993.
+
+“Special Issue: Network Management and Network
+Security,” ConneXions-The Interoperability Report,
+Volume 4, No. 8, August 1990.
+
+TCP/IP Illustrated Volume 1, W. Richard Stevens,
+Addison Wesley, 1994. ISBN 0-201-63346-9.
+
+UNIX Programmer's Reference Manual, (4.3
+Berkeley Software Distribution, Virtual VAX-11
+Version). Department of Electrical Engineering and
+Computer Science. University of California,
+Berkeley, 1988.
+
+* IBM 9370 Information System X.25 Communications .
+Subsystem Description, SA09-1743. Hewlett Packard/. ‘Apollo (NCS)
+Publications
+
+* VMESA: Connectivity Planning, Administration, and
+
+Operation Release 1, SC24-5448. The following list shows NCS books.
+
+Other TCP/IP-Related
+Publications
+
+The following sections describe other books associated
+with TCP/IP.
+
+* The Art of Distributed Application: Programming
+Techniques for Remote Procedure Calls, John R.
+Corbin, Springer-Verlog, 1991.
+
+* CAE Specification: X/Open Transport Interface
+(XTI), X/Open Company Ltd., U. K., 1992,
+$C31-8005.
+
+* IEEE Network Magazine, July 1990.
+
+Internetworking with TCP/IP Volume |: Principles,
+Protocols, and Architecture, Douglas E. Comer,
+Prentice Hall, Englewood Cliffs, New Jersey, 1991
+SC31-6144,
+
+Internetworking with TCP/IP Volume Il: Implemen-
+tation and Internals, Douglas E. Comer, Prentice
+Hall, Englewood Cliffs, New Jersey, 1992
+SC31-6145.
+
+* Internetworking with TCP/IP Volume Ill: Client-
+Server Programming and Applications, Douglas E.
+
+706 TCP/IP V3R2 for MVS: Customization and Admin
+
+Managing the NCS Location Broker, Apollo Com-
+puter Inc., 330 Billerica Road, Chelmsford, MA
+01824, 1988. Apollo Order No. 011895-A00.
+
+Network Computing Architecture, Lisa Zahn,
+(Terence H. Dineen, Paul J. Leach, Elizabeth A.
+Martin, Nathaniel W. Mishkin, Joseph N. Pato,
+Geoffrey L. Wyant), Apollo Computer Inc., a subsid-
+iary of Hewlett-Packard Company, Chelmsford,
+Massachusetts, Prentice Hall, Englewood Cliffs,
+New Jersey 07632, 1990.
+
+Network Computing Architecture (NCA) Protocol
+Specifications, Apollo Computer Inc., 330 Billerica
+Road, Chelmsford, MA 01824, (508) 256-6600,
+1989. Apollo Order No. 010201-A00
+
+Network Computing System (NCS) Reference,
+Apollo Computer Inc., 330 Billerica Road,
+Chelmsford, MA 01824, 1987. Apollo Order No.
+010200, Revision 00.
+
+Network Computing System Reference Manual,
+Mike Kong, (Terence H. Dineen, Paul J. Leach,
+Elizabeth A. Martin, Nathaniel W. Mishkin, Joseph
+N. Pato, Geoffrey L. Wyant), Apollo Computer Inc.,
+a subsidiary of Hewlett-Packard Company,
+Chelmsford, Massachusetts, Prentice Hall,
+Englewood Cliffs, New Jersey 07632, 1990.
+
+--- PAGE 15 (ocr) ---
+$C23-0082 (for MVS/ESA Version 4), SC28-1453
+(for MVS/ESA Version 5)
+
+* MVS/ESA JES2 Initialization and Tuning Reference,
+SC23-0083 (for MVS/ESA Version 4), SC28-1454
+(for MVS/ESA Version 5)
+
+JES3
+
+* MVS/ESA JES3 Commands, GC23-0090 (for
+MVS/ESA Version 4).
+
+* MVS/ESA JES3 Initialization and Tuning Guide,
+SC23-0088 (for MVS/ESA Version 4), SC28-1455
+(for MVS/ESA Version 5)
+
+* MVS/ESA JESS Initialization and Tuning Reference,
+SC23-0089 (for MVS/ESA Version 4), SC28-1456
+(for MVS/ESA Version 5)
+
+MVS/DFP Publications
+
+* MVS/DFP Version 3 Release 3: Customizing and
+Operating the Network File System Server,
+SC26-4832.
+
+* MVS/DFP Version 3 Release 3: Macro Instructions
+for Data Sets, S26-4747.
+
+* MVS/DFP Version 3 Release 3: Using Data Sets,
+SC26-4749.
+
+* MVS/DFP Version 3 Release 3: Using the Network
+File System Server, SC26-4732.
+
+Network Control Program (NCP)
+Publications
+
+* ACF/NCP V7A1 IP Router Planning and Installation
+Guide, GG24-3974.
+
++ NCP and EP Reference, LY43-0029.
+
+* NCP, SSP, and EP Generation and Loading Guide,
+SC31-6221.
+
+* NCP, SSP, and EP Resource Definition Guide,
+$C31-6223.
+
+NCP, SSP, and EP Resource Definition Reference,
+SC31-6224.
+
+NetView Publications
+The following list shows books in the NetView Version 3
+library.
+
+* NetView for MVS Administration and Security Refer-
+ence, SC31-8045.
+
+* NetView for MVS Application Programming Guide,
+$C31-8061.
+
+« NetView for MVS Automation Implementation,
+$C31-8050.
+
+* NetView for MVS Bridge Implementation,
+$C31-6131.
+
+704 TCP/P V3R2 for MVS: Customization and Admin
+
+* NetView for MVS Customization Guide, SC31-8052.
+
+* NetView for MVS Customization: Using Assembler,
+$C31-8053.
+
+NetView for MVS Customization: Using PL/I and C,
+$C31-8054.
+
+NetView for MVS Customization: Writing Command
+Lists, SC31-8055.
+
+Managing Your Future: NetView for MVS,
+G325-3530.
+
+NetView for MVS Installation and Administration
+Guide, SC31-8043.
+
+* NetView for MVS Messages, SC31-8046.
+
+* NetView for MVS Command Reference,
+$C31-8047.
+
+NetView for MVS Problem Determination and Diag-
+nosis, LY43-0102.
+
+NetView for MVS Resource Alerts Reference,
+$C31-7097.
+
+* NetView for MVS RODM and GMFHS Programming
+Guide, SC31-8049.
+
+* NetView for MVS User's Guide, SC31-8056.
++ NIAF/2 Guide, SC31-8044.
+
+Networking Systems
+
+Cross-Product Library
+The following list shows books in the Networking
+Systems cross-product library.
+
+* Planning Aids: Pre-Installation Planning Checklist
+for NetView, NCP, and VTAM, SX75-0092.
+
+* Planning for Integrated Networks, SC31-8062.
+* Planning for NetView, NCP, and VTAM, SC31-8063.
+
+OpenEdition MVS Publications
+
+The following list shows selected books in the
+OpenEdition MVS library.
+
+* 05/390 OpenEdition Introduction, GC28-1889
+* 0S/390 OpenEdition Planning, SC28-1890
+
+Programming Publications
+The following list shows books about various program-
+ming applications.
+* IBM C/370 Diagnosis Guide and Reference,
+LY09-1804 (feature 8082).
+
+* IBM C/370 General Information Manual,
+GCO09-1386.
+
+* IBM (7/370 Installation and Customization Guide
+Version 2 Release 1.0, GC09-1387.
+
+--- PAGE 16 (ocr) ---
+* MVS/ESA Application Development Reference: Ser-
+vices for Authorized Assembler Language Pro-
+grams, Volume 1, GC28-1647.
+
+* MVS/ESA Application Development Reference: Ser-
+vices for Authorized Assembler Language Pro-
+grams, Volume 2, GC28-1648.
+
+MVS/ESA Diagnosis: Component Reference,
+LY28-1814.
+
+* MVS/ESA Diagnosis: Procedures, LY28-1667.
+
+* MVS/ESA Diagnosis: System Reference,
+LY28-1820.
+
+* MVS/ESA Diagnosis: Using Dumps and Traces,
+LY28-1813,
+
+* MVS/ESA Initialization and Tuning Guide,
+GC28-1634.
+
+MVS/ESA JCL Reference, GC28-1654.
+MVS/ESA Service Aids, GC28-1669.
+
+MVS/ESA System Messages, Volume 4 (IEC-IFD),
+GC28-1659.
+
+MVS/ESA TSO Programming GC28-1671.
+
+.
+
+MVS/ESA Version 5
+
+* OS/390 MVS Assembler Services Guide,
+GC28-1762.
+
+* 05/390 MVS Auth Assembler Services Guide,
+GC28-1763.
+
+* OS/390 MVS Auth Assembler Services Reference
+ALE-DYN, GC28-1764.
+
+* 0S/390 MVS Auth Assembler Services Reference
+ENF-ITT, GC28-1765.
+
+* 0S/390 MVS Diagnosis: Procedures, LY28-1082.
+* 05/390 MVS Diagnosis: Reference, LY28-1084.
+
+* 0S/390 MVS Diagnosis: Tools and Service Aids,
+LY28-1085.
+
+OS/390 MVS Initialization and Tuning Guide,
+SC28-1751.
+
+* 08/390 MVS IPCS Commands, GC28-1754.
+
+* 0S/390 MVS IPCS User's Guide, GC28-1756.
+
+* OS/390 MVS JCL Reference, GC28-1757.
+
+* 05/390 MVS Sysplex Services Guide, GC28-1771.
+
+* 08/390 MVS Sysplex Services Reference,
+GC28-1772.
+
+* 08/390 MVS System Commands, GC28-1781.
+
+OS/390 MVS System Messages, Vol 4 (IEC-IFD),
+GC28-1787.
+
+* 0S/390 MVS Using the Functional Subsystem Inter-
+face, SC28-1911
+
+.
+
+702 TCP/IP V3R2 for MVS: Customization and Admin
+
+MVS Utilities
+DFSMS/MVS Utilities, SC26-4926.
+RMF User's Guide, GC33-6483.
+
+OS/2 Publications
+
+* IBM OS/2 Warp Server Up and Running!,
+S25H-8004
+
+* IBM Official Guide to Using OS/2 Warp, |SBN
+1-56884-466-2 (Karla Stagray and Linda S. Rogers;
+Foster City, CA: An IBM Press Book published by
+IDG Books Worldwide, Inc., 1995)
+
+© IBM OS/2 Warp Internet Connection: Your Key to
+Cruising the Internet and the World Wide Web,
+ISBN 1-56884-465-4 (Deborah Morrison; Foster
+City, CA: An IBM Press Book published by IDG
+Books Worldwide, Inc., 1995)
+
+0S/390 Publications
+* 08/390 Information Roadmap, GC28-1727
+
+This book describes the documentation for the spe-
+cific elements included in OS/390.
+
+* 08/390 Up and Running!, GC28-1726
+
+This book is intended to help you plan for the instal-
+lation of OS/390. It describes migration, installation,
+hardware and software requirements, and coexist-
+ence considerations.
+
+VM Publications
+
+* VIMWESA CMS Command Reference Summary,
+SX24-5249,
+
+* VM/ESA CP Planning and Administration for 370,
+$C24-5430.
+
+* VMWESA CP Programming Services for 370,
+SC24-5435.
+
+* VMESA Group Control System Reference for 370,
+$C24-5426.
+
+* VMESA: Library Guide and Master Index,
+GC23-0367.
+
+* VMWESA: Master Index for 370, GC24-5436.
+
+* VMESA Service Introduction and Reference,
+SC24-5444,
+
+« VM/SP CMS Command Reference, ST00-1981
+
+* VMSP Group Control System Macro Reference,
+$C24-5250.
+
++ VMSP Installation Guide, SC24-5237.
+
+VM/SP High Performance Option: Library Guide
+and Master Index, GC23-0187.
+
+--- PAGE 17 (ocr) ---
+distributed databases, distributed processing,
+network management, and device sharing.
+
+This book is for people who want to use the sup-
+plied interfaces while writing application programs
+that access TCP/IP for MVS. Familiarity with the
+MVS operating system, TCP/IP protocols, and IBM
+Time Sharing Option (TSO) is recommended.
+
+TCP/IP for MVS: User's Guide, SC31-7136
+
+This book is for people who want to use TCP/IP for
+MVS for data communication. Familiarity with MVS
+operating system and IBM Time Sharing Option
+(TSO) is recommended.
+
+TCP/IP for VM Publications
+
+The following list describes books in the IBM TCP/IP for
+VM library.
+
+IBM TCP/IP Version 2 Release 2 for VM: Mes-
+sages and Codes, SC31-6151.
+
+This book is for system programmers who want to
+diagnose and fix problems identified by TCP/IP for
+VM error messages.
+
+IBM TCP/IP Version 2 Release 2 for VM: Offload of
+TCP/IP Processing, SC31-6176.
+
+This book is for people who want to install and con-
+figure the Offload feature on IBM 3172 Model 3
+Interconnect Controllers. This book is also for
+people who want to use and customize the Offload
+feature for TCP/IP for VM.
+
+IBM TCP/IP Version 2 Release 2 for VM: Planning
+and Customization, SC31-6082.
+
+This book is for system programmers who want to
+plan and customize the TCP/IP for VM environment.
+
+IBM TCP/IP Version 2 Release 2 for VM:
+Programmer's Reference, SC31-6084.
+
+This book is for application and system program-
+mers who want to write application programs that
+use TCP/IP for VM. Application programmers
+should know the VM operating system.
+
+* IBM TCP/IP Version 2 Release 2 for VM: User's
+Guide, SC31-6081.
+
+This book is for people who want to use TCP/IP for
+VM for data communication. Familiarity with VM
+operating system, IBM Command Processor (CP),
+and IBM Conversational Monitor System (CMS) is
+recommended.
+
+700 TCP/IP v3R2 for MVS: Customization and Admin
+
+TCP/IP for OS/2 Publication
+
+* IBM TCP/IP Version 3.0 for OS/2: Programmer's
+Reference, SC31-6077.
+
+This book provides application and system program-
+mers with the information required to write applica-
+tion programs that use TCP/IP for OS/2.
+Programmers should know the OS/2 operating
+system.
+
+TCP/IP for DOS Publications
+
+The following list describes books in the IBM TCP/IP for
+DOS library.
+
+* IBM TCP/IP Version 2.1.1 for DOS: Command Ref-
+erence, SX75-0083.
+
+This book is for people who use a workstation with
+TCP/IP for DOS, such as end users and system
+programmers. The people who use this book
+should be familiar with DOS and the workstation,
+understand DOS operating system concepts, and
+be familiar with the /BM TCP/IP Version 2.1.1 for
+DOS: User's Guide.
+
+* IBM TCPAP Version 2.1.1 for DOS: Installation and
+Administration, SC31-7047.
+
+This book provides system programmers, network
+administrators, and workstation users responsible
+for installing TCP/IP for DOS with the information
+required to plan and implement the installation of
+TCPAP for DOS. The topics include hardware and
+software requirements, pre-installation system per-
+formance considerations, instructions for installing
+TCPIIP for DOS, instructions for customizing the
+TCP/IP for DOS environment, and installation exam-
+ples.
+
+IBM TCP/IP Version 2.1.1 for DOS: Programmer's
+Reference, SC31-7046.
+
+This book is for application and system program-
+mers to aid them in writing application programs
+that use TCP/IP for DOS on a workstation. Applica-
+tion programmers should know the DOS operating
+system and multitasking operating system concepts.
+Application programmers should be knowledgeable
+in the C programming language.
+
++ IBM TCP/IP Version 2.1.1 for DOS: User's Guide,
+$C31-7045.
+
+This book is for people who use a workstation with
+TCP/IP for DOS, such as end users and system
+programmers. The people who use this book
+should be familiar with DOS and the workstation,
+and also understand DOS operating system con-
+cepts.
+
+--- PAGE 18 (ocr) ---
+Scrollbar widget. It is the combination of an Enhanced
+X-Windows window (or subwindow) and its associated
+semantics. A widget implements procedures through its
+widget class structure.
+
+wildcard character. Synonym for pattern-matching
+character.
+
+window. A portion of a display surface in which
+display images pertaining to a particular application can
+be presented. Different applications can be displayed
+simultaneously in different windows. (A)
+
+WinSock application programming interface (API).
+A socket-style transport interface developed for the
+Windows family of operating systems.
+
+working directory. The directory to which an applica-
+tion program will write data if no path is specified.
+
+workstation. (1) A functional unit at which a user
+works. A workstation often has some processing capa-
+bility. (T) (2) One or more programmable or nonpro-
+grammable devices that allow a user to do work. (3) A
+terminal or microcomputer, usually one that is con-
+nected to a mainframe or to a network, at which a user
+can perform applications.
+
+workstation network. A low-cost broadband network
+that allows attached personal computers to communi-
+cate and share resources.
+
+World Wide Web (WWW). A network of servers that
+contain programs and files. Many of the files contain
+hypertext links to other documents available through the
+network.
+
+WWW. World Wide Web.
+
+X
+
+X Client. An application program that uses the X pro-
+tocol to communicate windowing and graphics requests
+to an X Server.
+
+X protocol. The rules for writing programs that interact
+with the X Window System.
+
+X Server. A program that interprets the X protocol and
+controls one or more screens, a pointing device, a key-
+
+698 TCP/IP V3R2 for MVS: Customization and Admin
+
+board, and various resources associated with the X
+Window System, such as graphics contexts, pixmaps,
+and color tables.
+
+X Window System. A software system, developed by
+the Massachusetts Institute of Technology, that allows
+the user of a display to concurrently use multiple appli-
+cation programs through different windows of the
+display. The application programs may execute on dif-
+ferent computers.
+
+X.21. An International Telegraph and Telephone
+Consultative Committee (CCITT) recommendation for a
+general-purpose interface between data terminal equip-
+ment and data circuit-terminating equipment for syn-
+chronous operations on a public data network.
+
+X.25. (1) An International Telegraph and Telephone
+Consultative Committee (CCITT) recommendation for
+the interface between data terminal equipment and
+packet-switched data networks. (2) See also packet
+switching.
+
+X.25 interface. An interface consisting of a data ter-
+minal equipment (DTE) and a data circuit-terminating
+equipment (DCE) in communication over a link using
+the procedures described in the CCITT Recommenda-
+tion X.25.
+
+X.25 NCP Packet Switching Interface (NPSI). An
+|BM licensed program that allows SNA users to commu-
+nicate over packet switching data networks that have
+interfaces complying with CCITT Recommendation
+X.25. It allows SNA programs to communicate with
+SNA or non-SNA equipment over such networks.
+
+XDR. Abbreviation for “eXternal Data Representation.”
+
+XRF. Extended recovery facility.
+
+Z
+
+zombie. In the UNIX operating system, a child process
+that has finished and is inactive, but has not yet been
+killed by its parent process.
+
+zone. In AppleTalk networks, a subset of nodes within
+an internet.
+
+--- PAGE 19 (ocr) ---
+Time Sharing Option (TSO). An operating system
+option; for the System/370 system, the option provides
+interactive time sharing from remote terminals.
+
+time stamp. (1) To apply the current system time.
+(2) The value on an object that is an indication of the
+system time at some critical point in the history of the
+object. (3) In query, the identification of the day and
+time when a query report was created that query auto-
+matically provides on each report.
+
+tn3270. An informally defined protocol for transmitting
+3270 data streams over Telnet.
+
+token. (1) In a local area network, the symbol of
+authority passed successively from one data station to
+another to indicate the station temporarily in control of
+the transmission medium. Each data station has an
+opportunity to acquire and use the token to control the
+medium. A token is a particular message or bit pattern
+that signifies permission to transmit. (T) (2) In LANs,
+a sequence of bits passed from one device to another
+along the transmission medium. When the token has
+data appended to it, it becomes a frame.
+
+token-bus network. A bus network in which a token
+passing procedure is used. (T)
+
+token passing. In a token-ring network, the process
+by which a node captures a token; inserts a message,
+addresses, and control information; changes the bit
+pattern of the token to the bit pattern of a frame; trans-
+mits the frame; removes the frame from the ring when it
+has made a complete circuit; generates another token;
+and transmits the token on the ring where it can be cap-
+tured by the next node that is ready to transmit.
+
+token ring. (1) According to IEEE 802.5, network
+technology that controls media access by passing a
+token (special packet or frame) between media-attached
+stations. (2) A FDDI or IEEE 802.5 network with a ring
+topology that passes tokens from one attaching ring
+station (node) to another. (3) See also /ocal area
+network (LAN).
+
+token-ring network. (1) A ring network that allows
+unidirectional data transmission between data stations,
+by a token passing procedure, such that the transmitted
+data return to the transmitting station. (T) (2) A network
+that uses a ring topology, in which tokens are passed in
+a circuit from node to node. A node that is ready to
+send can capture the token and insert data for trans-
+mission.
+
+transaction. In IMS/VS, a specific set of input data
+that triggers execution of a specific process or job. A
+transaction is a message destined for an application
+program.
+
+transaction code. The first 1 to 8 characters of the
+first segment of a message sent to IMS/VS. The trans-
+
+696 TCP/IP V3R2 for MVS: Customization and Admin
+
+action code identifies the application program for which
+the message is intended.
+
+Transmission Control Protocol (TCP). A communi-
+cations protocol used in the Internet and in any network
+that follows the U.S. Department of Defense standards
+for internetwork protocol. TCP provides a reliable host-
+to-host protocol between hosts in packet-switched com-
+munications networks and in interconnected systems of
+such networks. It uses the Internet Protocol (IP) as the
+underlying protocol.
+
+Transmission Control Protocol/Internet Protocol
+(TCP/IP). A set of communications protocols that
+support peer-to-peer connectivity functions for both local
+and wide area networks.
+
+transport layer. In the Open Systems Interconnection
+reference model, the layer that provides a reliable end-
+to-end data transfer service. There may be relay open
+systems in the path. (T) See also Open Systems Inter-
+connection reference model.
+
+trap. In the Simple Network Management Protocol
+(SNMP), a message sent by a managed node (agent
+function) to a management station to report an excep-
+tion condition.
+
+Trivial File Transfer Protocol (TFTP). In the Internet
+suite of protocols, a protocol for file transfer that
+requires minimal overhead and minimal capability.
+TFTP uses the connectionless datagram delivery ser-
+vices of the User Datagram Protocol (UDP), which
+allows hosts that have no disk storage to implement
+TFTP in read-only memory (ROM) and use it to boot
+themselves.
+
+TRUE. Task-Related User Exit.
+TSO. Time Sharing Option.
+
+TSR program. Terminate-and-stay-resident program.
+
+UDP. User Datagram Protocol.
+
+UID. User number.
+
+uniform resource locator (URL). For HTML docu-
+ments and for the World Wide Web, a sequence of
+characters that represent information resources. This
+sequence of characters includes (a) the abbreviated
+name of the protocol used to access the information
+resource and (b) the information used by the protocol to
+locate the information resource. For example, in the
+context of the Internet, these are abbreviated names of
+some protocols used to access various information
+resources: http, ftp, gopher, te/net, and news; and
+
+--- PAGE 20 (ocr) ---
+application program is usually not aware of the structure
+of the address.
+
+socket interface. A Berkeley Software Distribution
+(BSD) application programming interface (API) that
+allows users to easily write their own communication
+application programs.
+
+source service access point (SSAP). In SNA and
+TCP/IP, a logical address that allows a system to send
+data to a remote device from the appropriate communi-
+cations support. Contrast with destination service
+access point (DSAP).
+
+spin button. A component used to display, in
+sequence, a ring of related but mutually exclusive
+choices. A user can accept the value displayed in the
+entry field or can type a valid choice into the entry field.
+
+spoofing. For data links, a technique in which a pro-
+tocol initiated from an end station is acknowledged and
+processed by an intermediate node on behalf of the
+final destination. In IBM 6611 data link switching, for
+example, SNA frames are encapsulated into TCP/IP
+packets for transport across a non-SNA wide area
+network, unpacked by another IBM 6611, and passed to
+the final destination. A benefit of spoofing is the pre-
+vention of end-to-end session timeouts.
+
+spool. Simultaneous peripheral operation online. See
+also spooling.
+
+spooling. (1) The use of auxiliary storage as buffer
+storage to reduce processing delays when transferring
+data between peripheral equipment and the processors
+of a computer. The term is derived from the expression
+Simultaneous Peripheral Operation On Line. (T) (A)
+(2) Reading and writing input and output streams on an
+intermediate device in a format convenient for later
+processing or output. (3) Performing a peripheral oper-
+ation such as printing while the computer is busy with
+other work.
+
+SQL. Structured Query Language.
+SQUL/DS. Structured Query Language/Data System.
+SSAP. Source service access point.
+
+SSCP. System services control point.
+
+Standard Generalized Markup Language (SGML).
+See SGML.
+
+standard output. The primary destination of data
+coming from a command. Standard output goes to the
+display unless redirection or piping is used, in which
+case standard output can go to a file or to another
+command. In the AIX operating system, abbreviated as
+STDOUT.
+
+694 TCP/IP V3R2 for MVS: Customization and Admin
+
+start-of-authority (SOA) record. In the Domain Name
+System (DNS), the resource record that defines a zone.
+
+static. (1) In programming languages, pertaining to
+properties that can be established before execution of a
+program; for example, the length of a fixed length vari-
+able is static. (I) (2) Pertaining to an operation that
+occurs at a predetermined or fixed time. (3) Contrast
+with dynamic.
+
+STDOUT. In the AIX operating system, standard
+output.
+
+stream. (1) To send data from one device to another.
+(2) See data stream.
+
+Structure of Management Information (SMI). (1) In
+the Simple Network Management Protocol (SNMP), the
+rules used to define the objects that can be accessed
+by means of a network management protocol. (2) In
+OSI, the set of standards relating to management infor-
+mation. The set includes the Management Information
+Model and the Guidelines for the Definition of Managed
+Objects.
+
+Structured Query Language (SQL). An English-like
+programming language used to define, to manipulate, to
+control data in, and to perform queries on, relational
+databases.
+
+Structured Query Language/Data System (SQL/DS).
+An IBM relational database management system.
+
+stub. (1) A program module that transfers remote pro-
+cedure calls (RPCs) and responses between a client
+and a server. Stubs perform marshalling,
+unmarshalling, and data format conversion. Both clients
+and servers have stubs. The Network Interface Defi-
+nition Language (NIDL) compiler generates client and
+server stub code from an interface definition.
+
+(2) Hooking functions used as extensions to the pro-
+tocol to generate protocol requests for the Enhanced
+X-Windows Toolkit. (3) A small module, link-edited into
+application code, that locates and transfers control to a
+larger body of related code.
+
+subagent. In the Simple Network Management Pro-
+tocol (SNMP), something that provides an extension to
+the utility provided by the SNMP agent.
+
+subarea PU. In SNA, a physical unit in a subarea
+node. Contrast with peripheral PU.
+
+subdirectory. A directory contained within another
+directory in a file system hierarchy.
+
+subnet. (1) In TCP/IP, a part of a network that is iden-
+tified by a portion of the IP address. (2) Synonym for
+subnetwork.
+
+--- PAGE 21 (ocr) ---
+request/response unit (RU). A generic term fora
+request unit or a response unit. See request unit (RU)
+and response unit (RU).
+
+requester. Synonym for client.
+
+resolver. In TCP/IP, a program or subroutine that
+obtains information from a domain name server or a
+local table for use by an application program.
+
+Resource Access Control Facility (RACF). An IBM
+licensed program that provides for access control by
+identifying and verifying the users of the system, by
+authorizing access to protected resources, by logging
+the detected unauthorized attempts to enter the system,
+and by logging the detected accesses to protected
+resources.
+
+resource records. In the Internet suite of protocols,
+individual records of data used by the Domain Name
+System (DNS). Examples of resource records include a
+host's Internet Protocol (IP) addresses, preferred mail
+addresses, and aliases.
+
+response unit (RU). A message unit that acknowl-
+edges a request unit. It may contain prefix information
+received in a request unit. If positive, the response unit
+may contain additional information (such as session
+parameters in response to BIND SESSION). If nega-
+tive, the response unit contains sense data defining the
+exception condition.
+
+Restructured Extended Executor (REXX). A general-
+purpose, procedural language for end-user personal
+programming, designed for ease by both casual general
+users and computer professionals. It is also useful for
+application macros. REXX includes the capability of
+issuing commands to the underlying operating system
+from these macros and procedures. Features include
+powerful character-string manipulation, automatic data
+typing, manipulation of objects familiar to people, such
+as words, numbers, and names, and built-in interactive
+debugging.
+
+return code. A value returned to a program to indicate
+the results of an operation requested by that program.
+
+Reverse Address Resolution Protocol (RARP).
+
+(1) In the Internet suite of protocols, the protocol that
+maps a hardware (MAC) address to an IP address.
+RARP can be used to determine a port's IP address.
+(2) See also Address Resolution Protocol (ARP).
+REXEC. Remote Execution Protocol.
+
+REXX. Restructured Extended Executor.
+
+RFC. Request for Comments.
+
+RGB. (1) Color coding in which the brightness of the
+additive primary colors of light, red, green, and blue, are
+
+692 TCP/IP V3R2 for MVS: Customization and Admin
+
+specified as three distinct values of white light. (2) Per-
+taining to a color display that accepts signals repres-
+enting red, green, and blue.
+
+RIP. Routing Information Protocol.
+RISC. Reduced instruction-set computer.
+ROM. Read-only memory. (A)
+
+route. The path that network traffic uses to get from
+source to destination.
+
+router. (1) A computer that determines the path of
+network traffic flow. The path selection is made from
+several paths based on information obtained from spe-
+cific protocols, algorithms that attempt to identify the
+shortest or best path, and other criteria such as metrics
+or protocol-specific destination addresses. (2) An
+attaching device that connects two LAN segments,
+which use similar or different architectures, at the refer-
+ence model network layer. (3) In OSI terminology, a
+function that determines a path by which an entity can
+be reached. (4) In TCP/IP, synonymous with gateway.
+(5) Contrast with bridge.
+
+Routing Information Protocol (RIP). In the Internet
+suite of protocols, an interior gateway protocol used to
+exchange intradomain routing information and to deter-
+mine optimum routes between internet hosts. RIP
+determines optimum routes on the basis of route
+metrics, not link transmission speed.
+
+routing table. A collection of routes used to direct
+datagram forwarding or to establish a connection. The
+information is passed among routers to identify network
+topology and destination feasibility.
+
+RPC. Remote procedure call.
+
+RPCGEN. A tool that generates C code to implement
+a Sun Microsystems, Incorporated, remote procedure
+call (RPC) protocol.
+
+RU. Request/response unit.
+
+iS)
+
+SBCS. Single-byte character set.
+
+scan code. A code that the keyboard generates when
+a key is pressed. Every key on a keyboard has a
+unique scan code associated with it.
+
+SDLC. Synchronous Data Link Control.
+
+secondary window. In Advanced CUA architecture, a
+type of window that can be moved and sized and is
+always associated with a primary window. Help is an
+example of a secondary window.
+
+--- PAGE 22 (ocr) ---
+personal computer (or processor) to a System/370 or
+System/390 parallel channel.
+
+physical layer. In the Open Systems Interconnection
+reference model, the layer that provides the mechanical,
+electrical, functional, and procedural means to establish,
+maintain, and release physical connections over the
+transmission medium. (T)
+
+physical unit (PU). (1) The component that manages
+and monitors the resources (such as attached links and
+adjacent link stations) associated with a node, as
+requested by an SSCP via an SSCP-PU session. An
+SSCP activates a session with the physical unit in order
+to indirectly manage, through the PU, resources of the
+node such as attached links. This term applies to type
+2.0, type 4, and type 5 nodes only. (2) See also
+peripheral PU and subarea PU.
+
+picture element (pel, pixel). (1) In computer
+graphics, the smallest element of a display surface that
+can be independently assigned color and
+
+intensity. (T) (2) The area of the finest detail that can
+be reproduced effectively on the recording medium.
+
+(3) An element of a raster pattern about which a toned
+area on a photoconductor can appear.
+
+PING. Packet internet groper.
+
+ping command. The command that sends an Intemet
+Control Message Protocol (ICMP) echo-request packet
+to a gateway, router, or host with the expectation of
+receiving a reply.
+
+piping. A feature that allows the output of a program
+as it is displayed on the screen to be used as input to
+another program without reentering the data on the key-
+board.
+
+pixel. Picture element.
+
+pixel map. A three-dimensional array of bits. A pixel
+map can be thought of as a two-dimensional array of
+pixels, with each pixel being a value from zero to 2 to
+the power N -1, where N is the depth of the pixel map.
+Synonymous with pixmap.
+
+pixmap. (1) In the AlXwindows Toolkit and the
+Enhanced X-Windows Toolkit, a data type to which
+icons, originally created as bitmaps, are converted.
+After this conversion, the appropriate AlXwindows sub-
+routines can generate pixmaps through references to a
+defaults file, by name, and through an argument list, by
+pixmap. (2) Synonym for pixel map.
+
+PM. Presentation Manager.
+polling. (1) On a multipoint connection or a point-to-
+point connection, the process whereby data stations are
+
+invited, one at a time, to transmit. (I) (2) Interrogation
+of devices for such purposes as to avoid contention, to
+
+690 TCP/IP V3R2 for MVS: Customization and Admin
+
+determine operational status, or to determine readiness
+to send or receive data. (A)
+
+POP. Post Office Protocol.
+
+pop-up window. In Advanced CUA architecture, a
+movable window, fixed in size, in which a user provides
+information required by an application so that it can
+continue to process a user request.
+
+port. (1) An access point for data entry or exit. (2) A
+connector on a device to which cables for other devices
+such as display stations and printers are attached.
+
+(3) The representation of a physical connection to the
+link hardware. A port is sometimes referred to as an
+adapter; however, there can be more than one port on
+an adapter. There may be one or more ports controlled
+by a single DLC process. (4) In the Internet suite of
+protocols, a 16-bit number used to communicate
+between TCP or the User Datagram Protocol (UDP)
+and a higher-level protocol or application. Some proto-
+cols, such as File Transfer Protocol (FTP) and Simple
+Mail Transfer Protocol (SMTP), use the same well-
+known port number in all TCP/IP implementations.
+
+(5) An abstraction used by transport protocols to distin-
+guish among multiple destinations within a host
+machine. (6) Synonymous with socket.
+
+port number. In Internet communications, the identifi-
+cation of an application entity to the transport service.
+
+portmapper. A program that maps client programs to
+the port numbers of server programs. Portmapper is
+used with remote procedure call (RPC) programs.
+
+Post Office Protocol (POP). A protocol used for
+exchanging network mail and accessing mailboxes.
+
+PostScript. A standard specified by Adobe Systems,
+Incorporated, that defines how text and graphics are
+presented on printers and display devices.
+
+presentation layer. In the Open Systems Intercon-
+nection reference model, the layer that provides for the
+selection of a common syntax for representing informa-
+tion and for transformation of application data into or
+from this common syntax. (T)
+
+Presentation Manager (PM). See /BM OS/2 Presenta-
+tion Manager.
+
+Process. (1) A course of the events defined by its
+purpose or by its effect, achieved under given condi-
+tions. (2) Any operation or combination of operations
+on data. (3) A function being performed or waiting to
+be performed.
+
+Professional Office Systems (PROFS). See
+OfficeVision Series. :
+
+PROFS. Professional Office Systems.
+
+--- PAGE 23 (ocr) ---
+NIC. Network Information Center.
+NIDL. Network Interface Definition Language.
+NJE. Network job entry.
+
+node. (1) In a network, a point at which one or more
+functional units connect channels or data circuits. (I)
+(2) Any device, attached to a network, that transmits
+and receives data. (3) An endpoint of a link or a junc-
+tion common to two or more links in a network. Nodes
+can be processors, communication controllers, cluster
+controllers, or terminals. Nodes can vary in routing and
+other functional capabilities.
+
+nonblocking mode. (1) A way of requesting a service
+over an interface so that if the request cannot be com-
+pleted immediately, the requesting process is able to
+continue and is not suspended. (2) Contrast with
+blocking mode.
+
+NPF. Network Print Facility.
+NPSI. X.25 NCP Packet Switching Interface.
+NSF. National Science Foundation.
+
+NSFNET. National Science Foundation Network.
+
+fe)
+
+octal. Pertaining to a selection, choice, or condition
+that has eight possible different values or
+states. (I) (A)
+
+octet. A byte that consists of 8 bits. (T)
+OEM. Original equipment manufacturer.
+
+OfficeVision Series. IBM's family of office application
+programs that can be used for office tasks such as cre-
+ating, sending, receiving, and filing electronic mail.
+
+Offload host. Any device that is handling the TCP/IP
+processing for the host where TCP/IP with the Offload
+feature is installed.
+
+Offload system. The Offload host plus the host where
+TCP/IP with the Offload feature is installed.
+
+Open Shortest Path First (OSPF). In the Internet
+suite of protocols, a function that provides intradomain
+information transfer. An alternative to the Routing Infor-
+mation Protocol (RIP), OSPF allows the lowest-cost
+routing and handles routing in large regional or corpo-
+rate networks.
+
+Open Software Foundation (OSF). A nonprofit
+research and development organization whose goals
+
+688 TCP/IP V3R2 for MVS: Customization and Admin
+
+are (a) to develop specifications and software for use in
+an open software environment and (b) to make the
+specifications and software available to information
+technology vendors under fair and equitable licensing
+terms. For example, OSF developed the Distributed
+Computing Environment (DCE).
+
+open system. A system whose characteristics comply
+with standards made available throughout the industry
+and that therefore can be connected to other systems
+complying with the same standards. (T)
+
+Open Systems Interconnection (OSI). (1) The inter-
+connection of open systems in accordance with stand-
+ards of the Internationa! Organization for
+Standardization (ISO) for the exchange of
+
+information. (T) (A) (2) The use of standardized
+procedures to enable the interconnection of data proc-
+essing systems.
+
+Note: OSI architecture establishes a framework for
+coordinating the development of current and
+future standards for the interconnection of com-
+puter systems. Network functions are divided
+into seven layers. Each layer represents a
+group of related data processing and communi-
+cation functions that can be carried out in a
+standard way to support different applications.
+
+Open Systems Interconnection (OSI) architecture.
+Network architecture that adheres to that particular set
+of ISO standards that relates to Open Systems Inter-
+connection. (T)
+
+Open Systems Interconnection (OSI) reference
+model. A model that describes the general principles
+of the Open Systems Interconnection, as well as the
+purpose and the hierarchical arrangement of its seven
+layers. (T)
+
+original equipment manufacturer (OEM). A manufac-
+turer of equipment that may be marketed by another
+manufacturer.
+
+orphan. In the UNIX operating system, a child process
+
+that runs even though its parent process has been
+killed.
+
+OS/2 operating system. IBM Operating System/2.
+OSF. Open Software Foundation.
+
+OSF/Motif. A graphical interface that contains a toolkit,
+a presentation description language, a window
+manager, and a style guideline.
+
+OSI. Open Systems Interconnection.
+
+OSPF. Open Shortest Path First.
+
+--- PAGE 24 (ocr) ---
+MIB module. In the Simple Network Management Pro-
+tocol (SNMP), a collection of objects relating to a
+common management area. See also Management
+Information Base (MIB) and MIB variable.
+
+MIB object. Synonym for MIB variable.
+
+MIB tree. In the Simple Network Management Protocol
+(SNMP), the structure of the Management Information
+Base (MIB).
+
+MIB variable. In the Simple Network Management
+Protocol (SNMP), a specific instance of data defined in
+a MIB module. Synonymous with MIB object.
+
+MIB view. In the Simple Network Management Pro-
+tocol (SNMP), the collection of managed objects, known
+to the agent, that is visible to a particular community.
+
+MIB walking. In the Simple Network Management Pro-
+tocol (SNMP), a technique of looking for Management
+Information Base (MIB) tree information when it is pre-
+sented in a hierarchical format.
+
+microcode. (1) One or more microinstructions. (2) A
+code, representing the instructions of an instruction set,
+that is implemented in a part of storage that is not
+program-addressable. (3) To design, write, and test
+‘one or more microinstructions.
+
+MILNET. The military network that was originally part
+of ARPANET. It was partitioned from ARPANET in
+1984. MILNET provides a reliable network service for
+military installations.
+
+modem (modulator/demodulator). (1) A functional
+unit that modulates and demodulates signals. One of
+the functions of a modem is to enable digital data to be
+transmitted over analog transmission facilities. (T) (A)
+(2) A device that converts digital data from a computer
+to an analog signal that can be transmitted on a tele-
+communication line, and converts the analog signal
+received to data for the computer.
+
+Motif. See OSF/Motif.
+
+mount. (1) To place a data medium in a position to
+operate. (T) (2) To make recording media accessible.
+
+mouse. A commonly used pointing device, containing
+‘one or more buttons, with which a user can interact with
+a product or the operating environment.
+
+mouse button. A mechanism on a mouse pointing
+device used to select objects or choices, initiate actions,
+or directly manipulate objects; a user presses a mouse
+button to interact with a computer system. The button
+makes a “clicking” sound when pressed and released.
+
+MPP. Message processing program.
+
+686 TCP/IP V3R2 for MVS: Customization and Admin
+
+MSC. Multiple Systems Coupling.
+MTO. Master Terminal Operator.
+
+MTU. (1) Maximum transfer unit. (2) Maximum trans-
+mission unit.
+
+multicast. (1) Transmission of the same data to a
+selected group of destinations. (T) (2) A special form of
+broadcast in which copies of a packet are delivered to
+only a subset of all possible destinations. (3) Contrast
+with broadcast.
+
+multiconnection server. Synonym for concurrent
+server.
+
+multihomed host. In the internet Protocol (IP), a host
+that is connected to more than one network.
+
+Multiple Systems Coupling (MSC). An IMS/VS
+feature that permits geographically dispersed IMS/VS
+systems to communicate with each other.
+
+Multiple Virtual Storage (MVS). See MVS.
+
+multitasking. A mode of operation that provides for
+concurrent performance, or interleaved execution of two
+or more tasks. (I) (A)
+
+MVS. Multiple Virtual Storage. Implies MVS/370 and
+the MVS/ESA product.
+
+N
+
+name server. In the Internet suite of protocols,
+synonym for domain name server.
+
+National Science Foundation (NSF). A United States
+government agency that is a sponsor of the National
+Science Foundation Network (NFSNET).
+
+National Science Foundation Network (NSFNET). A
+collection of local and regional networks in the United
+States that are connected by a high-speed backbone.
+
+NSFNET provides scientists access to a number of
+supercomputers across the country.
+
+NCK. Network Computing Kernel.
+
+NCP. Network Control Program.
+
+NCS. Network Computing System.
+
+NDB. Network Database System.
+
+NDIS. Network driver interface specification.
+
+NetBIOS. Network Basic Input/Output System. A
+standard interface to networks, IBM personal computers
+(PCs), and compatible PCs, that is used on LANs to
+provide message, print-server, and file-server functions.
+
+--- PAGE 25 (ocr) ---
+Line Printer Requester (LPR). A client that allows the
+local host to submit a file for printing on a remote printer
+server.
+
+link-attached. (1) Pertaining to devices that are con-
+nected to a controlling unit by a data link. (2) Contrast
+with channel-attached. (3) Synonymous with remote.
+
+Listener. In the TCP/IP socket interface for CICS, an
+{BM-supplied application program that performs the
+functions of a concurrent server.
+
+little endian. A format for storage or transmission of
+binary data in which the least significant bit (or byte) is
+placed first. Contrast with big endian.
+
+LLB. Local Location Broker.
+
+local, (1) Pertaining to a device accessed directly
+without use of a telecommunication line. (2) Contrast
+with remote. (3) Synonym for channel-attached.
+
+local area network (LAN). (1) A computer network
+located on a user's premises within a limited geograph-
+ical area. Communication within a local area network is
+not subject to external regulations; however, communi-
+cation across the LAN boundary may be subject to
+some form of regulation. (T) (2) A network in which a
+set of devices are connected to one another for commu-
+nication and that can be connected to a larger network.
+(3) See also Ethernet and token ring. (4) Contrast with
+metropolitan area network (MAN) and wide area
+network (WAN).
+
+local host. (1) In TCP/IP, the host on the network at
+which a particular operator is working. (2) In an
+internet, the host to which a user's terminal is con-
+nected without using the internet.
+
+Local Location Broker (LLB). In the AIX Network
+Computing System (NCS) Location Broker, a server that
+maintains information about objects on the local host
+and provides the Location Broker forwarding facility.
+
+local network. In an internet, the portion of a network
+that is physically connected to the local host without
+intermediate gateways or routers. Contrast with foreign
+network.
+
+logical terminal. In IMS/VS, a destination with a name
+related to one or more physical terminals. Abbreviated
+as LTERM.
+
+logical unit (LU). A type of network accessible unit
+that enables users to gain access to network resources
+and communicate with each other.
+
+logon. The procedure by which a user begins a ter-
+minal session.
+
+684 TCP/IP v3R2 for MVS: Customization and Admin
+
+loopback interface. (1) An interface that bypasses
+unnecessary communications functions when the infor-
+mation is addressed to an entity within the same
+system. (2) See also loopback test.
+
+loopback test. A test in which signals from a tester
+are looped at a modem or other network element back
+to the tester for measurements that determine or verify
+the quality of the communications path.
+
+LPD. Line Printer Daemon.
+
+LPR. Line Printer Requester.
+LTERM. In IMS/VS, logical terminal.
+LU. Logical unit.
+
+LU-LU session. A logical connection between two
+logical units (LUs) in an SNA network that typically pro-
+vides communication between two users.
+
+LU type. The classification of an LU in terms of the
+specific subset of SNA protocols and options it supports
+for a given session, namely:
+
+* The mandatory and optional values allowed in the
+session activation request
+
++ The usage of data stream controls, function man-
+agement headers (FMHs), request unit parameters,
+and sense data values
+
+Presentation services protocols such as those asso-
+ciated with FMH usage
+
+LU types 0, 1, 2, 3, 4, 6.1, 6.2, and 7 are defined.
+
+LU 6.2. A type of logical unit that supports general
+communication between programs in a distributed proc-
+essing environment. LU 6.2 is characterized by (a) a
+peer relationship between session partners, (b) efficient
+utilization of a session for multiple transactions, (c) com-
+prehensive end-to-end error processing, and (d) a
+generic application programming interface (API) con-
+sisting of structured verbs that are mapped into a
+product implementation.
+
+LU 6.2 session. A session that is initiated by VTAM
+on behalf of a logical unit (LU) 6.2 application program,
+or a session initiated by a remote LU in which the appli-
+cation program specifies that VTAM is to control the
+session by using the APPCCMD macroinstruction.
+
+MAC. Medium access control.
+
+mail gateway. A machine that connects two or more
+electronic mail systems (often, mail systems on different
+networks) and transfers messages between them.
+
+--- PAGE 26 (ocr) ---
+Internet Control Message Protocol (ICMP). The pro-
+tocol used to handle errors and control messages in the
+Internet Protocol (IP) layer. Reports of problems and
+incorrect datagram destinations are returned to the ori-
+ginal datagram source. ICMP is part of the Internet
+Protocol.
+
+Internet drafts. Proposals, techniques, and mech-
+anisms that document the Internet Engineering Task
+Force (IETF) work in progress and that define protocols
+and their characteristics in an intemet. After the drafts
+are approved, they become Request for Comments
+(RFC) standards.
+
+Internet Engineering Steering Group (IESG). The
+executive committee of the Internet Engineering Task
+Force (IETF).
+
+Internet Engineering Task Force (IETF). The task
+force of the Internet Architecture Board (IAB) that is
+responsible for solving the short-term engineering needs
+of the Internet.
+
+internet layer. In Internet communications, the Internet
+Protocol (IP) layer that provides transparency over the
+physical network (transmission media) and over the
+internet topology. The internet layer is equivalent to the
+network layer in Open Systems Interconnection (OSI)
+architecture.
+
+Internet Protocol (IP). A connectionless protocol that
+routes data through a network or interconnected net-
+works. IP acts as an intermediary between the higher
+protocol layers and the physical network. However, this
+protocol does not provide error recovery and flow
+control and does not guarantee the reliability of the
+physical network.
+
+Internet router. A device that enables an internet host
+to act as a gateway for routing data between separate
+networks that use a specific adapter.
+
+Internet suite of protocols. A set of protocols devel-
+oped for use on the Internet and published as Requests
+for Comments (RFCs).
+
+internetwork. Any wide area network connecting more
+than one network.
+
+Internetwork Packet Exchange (IPX). The network
+protocol used to connect Novell's servers, or any work-
+station or router that implements IPX, with other work-
+stations. Although similar to the Internet Protocol (IP),
+IPX uses different packet formats and terminology.
+
+interoperability. The capability to communicate,
+execute programs, or transfer data among various func-
+tional units in a way that requires the user to have little
+or no knowledge of the unique characteristics of those
+units. (T)
+
+682 TCP/IP V3R2 for MVS: Customization and Admin
+
+interrupt. (1) A suspension of a process, such as exe-
+cution of a computer program caused by an external
+event, and performed in such a way that the process
+can be resumed. (A) (2) To stop a process in such a
+way that it can be resumed.
+
+interrupt number. The identification that is used to
+send a signal from an installed hardware feature to the
+CPU requesting attention. Different hardware features
+use different interrupt numbers.
+
+intersystem communication (ISC). An extension of
+IMS/VS Multiple Systems Coupling that permits the con-
+nection of IMS/VS to another IMS/VS subsystem, to
+CICS/OS/VS, or to a user-written subsystem, provided
+both subsystems use intersystem communication.
+
+intrapartition. In CICS, pertaining to the same CICS
+address space.
+
+intrinsics. In the Enhanced X-Windows Toolkit, a set
+of management mechanisms that provides for con-
+structing and interfacing between composite widgets,
+their children, and other clients. Also, intrinsics provide
+the ability to organize a collection of widgets into an
+application.
+
+IP. Internet Protocol.
+
+IP address. The 32-bit address defined by the Internet
+Protocol, standard 5, Request for Comments (RFC)
+791. Itis usually represented in dotted decimal nota-
+tion.
+
+IP datagram. In the Internet suite of protocols, the fun-
+damental unit of information transmitted through an
+internet. It contains source and destination addresses,
+user data, and contro! information such as the length of
+the datagram, the header checksum, and flags indi-
+cating whether the datagram can be or has been frag-
+mented.
+
+IPL. Initial program load.
+
+IPX. Internetwork Packet Exchange.
+
+ISC. Intersystem communication.
+
+ISDN. Integrated services digital network.
+
+ISO. International Organization for Standardization.
+iterative server. A server that can handle only one
+connection at a time. It can accept a new connection
+request only when it has completed processing the
+transaction started by a previous request. Contrast with
+
+concurrent server,
+
+ITU. International Telecommunication Union.
+
+ITU-T. See ITU-TS.
+
+--- PAGE 27 (ocr) ---
+program used in conjunction with the Presentation
+Graphics Feature (PGF) to generate online graphs in
+the NPM Graphic Subsystem.
+
+graphics context (GC, Gcontext). In the Enhanced
+X-Windows Toolkit, the storage area for various kinds of
+graphics output, such as foreground pixels, background
+pixels, line widths, and clipping regions. A graphics
+context can be used only with drawables that have the
+same root and the same depth as the graphics context.
+
+graphics data file (GDF). A picture definition ina
+coded format used internally by the Graphical Data
+Display Manager (GDDM) that optionally provides the
+user with a lower level program interface than the
+GDDM application program interface (API).
+
+group ID (GID). In the AIX operating system, a
+number that corresponds to a specific group name.
+The group ID can often be substituted in commands
+that take a group name as a value.
+
+H
+
+halfword. A contiguous sequence of bits or characters
+that constitutes half a computer word and can be
+addressed as a unit. (A)
+
+handle. (1) In the Advanced DOS and OS/2 operating
+systems, a binary value created by the system that
+identifies a drive, directory, and file so that the file can
+be found and opened. (2) In the AIX operating system,
+a data structure that is a temporary local identifier for an
+object. Allocating a handle creates it. Binding a handle
+makes it identify an object at a specific location.
+
+hard disk. A rigid magnetic disk such as the internal
+disks used in the system units of personal computers
+and in external hard disk drives. Synonymous with
+fixed disk.
+
+HASP. Houston Automatic Spooling Program.
+HDLC. High-level data link control.
+header file. Synonym for include file.
+
+hexadecimal. (1) Pertaining to a selection, choice, or
+condition that has 16 possible different values or
+states. (I) (2) Pertaining to a fixed-radix numeration
+system, with radix of 16. (I) (3) Pertaining to a system
+of numbers to the base 16; hexadecimal digits range
+from 0 through 9 and A through F, where A represents
+10 and F represents 15.
+
+high-level data link control (HDLC). In data commu-
+nication, the use of a specified series of bits to control
+data links in accordance with the International Stand-
+ards for HDLC: ISO 3309 Frame Structure and ISO
+4335 Elements of Procedures.
+
+680 TCP/IP V3R2 for MVS: Customization and Admin
+
+high-performance file system (HPFS). In the OS/2
+operating system, an installable file system that uses
+high-speed buffer storage, known as a cache, to
+provide fast access to large disk volumes. The file
+system also supports the coexistence of multiple, active
+file systems on a single personal computer, with the
+capability of multiple and different storage devices. File
+names used with the HPFS can have as many as 254
+characters.
+
+hiragana. One of the two common Japanese phonetic
+alphabets (the other is katakana). In hiragana, each
+character is represented by 1 byte. See also kanji.
+
+hop count. (1) A metric or measure of distance
+between two points. (2) In Internet communications,
+the number of routers that a datagram passes through
+on its way to its destination. (3) In SNA, a measure of
+the number of links to be traversed in a path to a desti-
+nation.
+
+host. In the Internet suite of protocols, an end system.
+The end system can be any workstation; it does not
+have to be a mainframe.
+
+host address. See /P address.
+
+host ID. In the Internet suite of protocols, that part of
+the !P address that defines the host system on the
+network. The length of the host ID depends on the type
+of network or network class (A, B, or C).
+
+host name. In the Internet suite of protocols, the name
+given to a machine. Sometimes, “host name” is used to
+mean fully qualified domain name (FQDN); other times,
+it is used to mean the most specific subname of a fully
+qualified domain name. For example, if
+ralvm7.vnet.ibm.com is the fully qualified domain name,
+either of the following may be considered the host
+name:
+
+* ralvm7.vnet.ibm.com
+* ralvm7
+
+hot key. The key combination used to change from
+one session to another on the workstation.
+
+Houston Automatic Spooling Program (HASP). A
+computer program that provides supplementary job
+management, data management, and task management
+functions, such as control of job flow, ordering of tasks,
+and spooling.
+
+HPFS. High-performance file system.
+
+HTML. HyperText Markup Language. A markup lan-
+guage that is specified by an SGML document type
+definition (DTD) and that is understood by all World
+Wide Web servers.
+
+--- PAGE 28 (ocr) ---
+Electronic Industries Association (EIA). An organ-
+ization of electronics manufacturers that advances the
+technological growth of the industry, represents the
+views of its members, and develops industry standards.
+
+encapsulation. (1) In communications, a technique
+used by layered protocols by which a layer adds control
+information to the protocol data unit (PDU) from the
+layer it supports. In this respect, the layer encapsulates
+the data from the supported layer. In the Internet suite
+of protocols, for example, a packet would contain
+control information from the physical layer, followed by
+control information from the network layer, followed by
+the application protocol data. (2) See also data link
+switching. °
+
+encryption. In computer security, the process of trans-
+forming data into an unintelligible form in such a way
+that the original data either cannot be obtained or can
+be obtained only by using a decryption process.
+
+Enhanced X-Windows Toolkit. (1) In the AIX oper-
+ating system, a collection of basic functions for devel-
+oping a variety of application environments. Toolkit
+functions manage Toolkit initialization, widgets, memory,
+events, geometry, input focus, selections, resources,
+translation of events, graphics contexts, pixmaps, and
+errors. (2) See also AlXwindows Toolkit and X Window
+System.
+
+Enterprise Systems Connection (ESCON). A set of
+IBM products and services that provide a dynamically
+connected environment within an enterprise.
+
+entry field. An area into which a user types or places
+text. Its boundaries are usually indicated.
+
+envelope. (1) That part of a message containing infor-
+mation used in the submission, sending, or delivery of
+the message. (T) (2) A storage area used to hold
+packets, datagrams, or fragments during TCP/IP proc-
+essing.
+
+environment variable. A variable that specifies (a)
+how an operating system or another program will run or
+(b) the devices that the operating system will recognize.
+
+ephemeral port number. In some TCP/IP implemen-
+
+tations, a temporary port number assigned to a process
+for the duration of a call. Ephemeral port numbers are
+
+typically assigned to client processes that must provide
+servers with a client port number so that the server can
+respond to the correct process.
+
+ESCON. Enterprise Systems Connection.
+ESCON channel. A channel having an Enterprise
+Systems Connection channel-to-control-unit 1/O inter-
+
+face that uses optical cables as a transmission medium.
+Contrast with parallel channel.
+
+678 TCP/IP V3R2 for MVS: Customization and Admin
+
+Ethernet. A 10-Mbps baseband local area network
+that allows multiple stations to access the transmission
+medium at will without prior coordination, avoids con-
+tention by using carrier sense and deference, and
+resolves contention by using collision detection and
+delayed retransmission. Ethernet uses carrier sense
+multiple access with collision detection (CSMA/CD).
+
+extended character. A character other than a 7-bit
+ASCII character. An extended character can be a
+1-byte code point with the eighth bit set (ordinal 128
+through 255).
+
+extended recovery facility (XRF). A facility that mini-
+mizes the effect of failures in MVS, VTAM, the host
+processor, or high availability applications during ses-
+sions between high availability applications and desig-
+nated terminals. This facility provides an alternate
+subsystem to take over sessions from the failing sub-
+system.
+
+exterior gateway. In Internet communications, a
+gateway on one autonomous system that communicates
+with another autonomous system. Contrast with interior
+gateway.
+
+Exterior Gateway Protocol (EGP). In the internet
+suite of protocols, a protocol, used between domains
+and autonomous systems, that enables network
+reachability information to be advertised and
+exchanged. IP network addresses in one autonomous
+system are advertised to another autonomous system
+by means of EGP-participating routers. Contrast with
+Border Gateway Protocol (BGP).
+
+eXternal Data Representation (XDR). A standard,
+developed by Sun Microsystems, Incorporated, for
+representing data in machine-independent format.
+
+F
+
+FAT. File allocation table.
+FDDI. Fiber Distributed Data Interface.
+
+Fiber Distributed Data Interface (FDDI). An American
+National Standards Institute (ANSI) standard for a
+100-megabit-per-second LAN using optical fiber cables.
+
+fiber optic network. A network based on the tech-
+nology and standards that define data transmission
+using cables of glass or plastic fibers carrying light.
+The advantages of a fiber optic network are higher
+transmission speeds, greater carrying capacity, lower
+error rates, and lighter, more compact cables that are
+less susceptible to electromagnetic interference.
+
+fiber optics. The branch of optical technology con-
+cemed with the transmission of radiant power through
+
+--- PAGE 29 (ocr) ---
+of data fundamental to a system. (A) (4) A collection of
+data fundamental to an enterprise. (A)
+
+database administrator (DBA). A person who is
+responsible for a database system, particularly for
+defining the rules by which data are accessed and
+stored. The database administrator is usually respon-
+sible also for database integrity, security, performance,
+and recovery.
+
+database record. In IMS/VS, a collection of segments
+that contains one occurrence of the root segment type
+and all of its dependents arranged in a hierarchical
+sequence. It may be smaller than, equal to, or larger
+than the access method logical record.
+
+DATABASE 2 (DB2). An IBM relational database
+management system
+
+datagram. (1) In packet switching, a self-contained
+packet, independent of other packets, that carries infor-
+mation sufficient for routing from the originating data ter-
+minal equipment (DTE) to the destination DTE without
+relying on earlier exchanges between the DTEs and the
+network. (1) (2) In TCPAP, the basic unit of information
+passed across the Internet environment. A datagram
+contains a source and destination address along with
+the data. An Internet Protocol (IP) datagram consists of
+an IP header followed by the transport layer data.
+
+(3) See also packet and segment.
+
+DBA. Database administrator.
+DBCS. Double-byte character set.
+DB2. DATABASE 2.
+
+DCE. (1) Data circuit-terminating equipment. (2) Dis-
+tributed Computing Environment.
+
+DDN. Defense Data Network.
+
+decryption. !n computer security, transforming
+encoded text or ciphertext into plaintext.
+
+default. Pertaining to an attribute, condition, value, or
+option that is assumed when none is explicitly
+specified. (I)
+
+Defense Advanced Research Projects Agency
+(DARPA). The United States Department of Defense
+agency responsible for creating ARPANET. This
+agency was formerly called the Advanced Research
+Projects Agency (ARPA).
+
+Defense Data Network (DDN). MILNET and several
+other United States Department of Defense networks.
+
+destination node. The node to which a request or
+data is sent.
+
+676 TCP/IP V3R2 for MVS: Customization and Admin
+
+destination service access point (DSAP). In SNA
+and TCP/IP, a logical address that allows a system to
+route data from a remote device to the appropriate com-
+munications support. Contrast with source service
+access point (SSAP).
+
+dialog box. In Advanced CUA architecture, a movable
+window, fixed in size, containing controls that a user
+uses to provide information required by an application
+so that it can continue to process a user request.
+
+Note: In CUA architecture, this is a programmer term.
+The user term is pop-up window.
+
+direct access storage. A storage device that provides
+direct access to data. (I) (A)
+
+direct access storage device (DASD). A device in
+which access time is effectively independent of the
+location of the data.
+
+directory. A table of identifiers and references to the
+corresponding items of data. (I) (A)
+
+directory service (DS). An application service element
+that translates the symbolic names used by application
+processes into the complete network addresses used in
+an OSI environment. (T)
+
+disk drive. (1) In an IBM personal computer, a
+diskette drive or a hard disk drive. (2) The mechanism
+used to seek, read, and write information on a disk.
+
+disk operating system. An operating system for com-
+puter systems that use disks and diskettes for auxiliary
+storage of programs and data.
+
+diskette. (1) A small magnetic disk enclosed in a
+jacket. (T) (2) A thin, flexible magnetic disk and a
+semi-rigid protective jacket, in which the disk is perma-
+nently enclosed.
+
+display. (1) A visual presentation of data. (I) (A)
+(2) To present data visually. (1) (A)
+
+display station. An input/output device containing a
+display screen and an attached keyboard that allows a
+user to send information to or receive information from
+the system. See also terminal and workstation.
+
+Distributed Computing Environment (DCE). The
+Open Software Foundation (OSF) specification (or a
+product derived from this specification) that assists in
+networking. DCE provides such functions as
+authentication, directory service (DS), and remote pro-
+cedure call (RPC).
+
+distributed processing. Processing that takes place
+across two or more linked systems.
+
+--- PAGE 30 (ocr) ---
+client. (1) A functional unit that receives shared ser-
+vices from a server. (T) (2) Auser. (3) Synonymous
+with requester.
+
+client/server. In communications, the model of inter-
+action in distributed data processing in which a program
+at one site sends a request to a program at another site
+and awaits a response. The requesting program is
+called a client; the answering program is called a
+server.
+
+clipboard. An area of storage provided by the system
+to hold data temporarily.
+
+closed system. A system whose characteristics
+comply with proprietary standards and that therefore
+cannot readily be connected to other systems. (T)
+
+CLPA. Create link pack area.
+CLUT. Color lookup table.
+
+color lookup table (CLUT). Synonym for color map.
+In multimedia, synonym for color palette.
+
+color map. (1) A lookup table in which each index is
+associated with a red, green, and blue value. Synony-
+mous with color lookup table (CLUT) and color table.
+(2) A set of color cells. A pixel value indexes the color
+map to produce RGB-intensities. A color map consists
+of a set of entries defining color values that, when asso-
+ciated with a window, is used to display the contents of
+the window. (3) A lookup table that translates color
+indexes into RGB triplets.
+
+color palette. A set of colors that can be displayed on
+the screen at one time. This can be a standard set
+used for all images or a set that can be customized for
+each image. Synonymous with color lookup table
+(CLUT).
+
+color table. Synonym for color map.
+
+command. A request from a terminal for the perform-
+ance of an operation or the execution of a particular
+program.
+
+command interpreter. In the AIX operating system, a
+program that sends instructions to the kernel.
+
+command name. The first term in a command, usually
+followed by operands.
+
+command operator. |n DOS or OS/2, a special char-
+acter used for conditional processing or grouping, or to
+redirect input or output.
+
+command prompt. A displayed character or string of
+
+characters that indicates that a user may enter a
+command to be processed.
+
+674 TCP/IP V3R2 for MVS: Customization and Admin
+
+Common Link Access to Workstation (CLAW). A
+continuously executing program designed to minimize
+host interrupts while maximizing channel utilization.
+
+communication adapter. (1) A circuit card with asso-
+ciated software that enables a processor, controller, or
+other device to be connected to a network. (2) A
+mechanism that enables communication facilities to be
+attached to host processors.
+
+Communications Manager/2. An IBM licensed
+program that supports the development and use of
+OS/2 applications involving two or more connected
+systems or workstations. Communications Manager/2
+provides multiple concurrent connectivities using dif-
+ferent protocols for IBM 3270 and 5250 emulation ses-
+sions, printer sessions, and file transfers. It supports a
+range of application programming interfaces (APIs),
+which may be called concurrently and are designed for
+a variety of applications. Communications Manager/2
+includes the necessary interfaces for network manage-
+ment.
+
+community. In the Simple Network Management Pro-
+tocol (SNMP), an administrative relationship between
+entities.
+
+community name. In the Simple Network Manage-
+ment Protocol (SNMP), a string of octets identifying a
+community.
+
+compile. (1) To translate all or part of a program
+expressed in a high-level language into a computer
+program expressed in an intermediate language, an
+assembly language, or a machine language. (T)
+
+(2) To prepare a machine language program from a
+computer program written in another programming lan-
+guage by making use of the overall logic structure of
+the program, or generating more than one computer
+instruction for each symbolic statement, or both, as well
+as performing the function of an assembler. (A)
+
+(3) To translate a source program into an executable
+program (an object program). (4) To translate a
+program written in a high-level programming language
+into a machine language program.
+
+compiler. A program that translates a source program
+into an executable program (an object program).
+
+Computer Science Network (CSNET). A large com-
+puter network, mostly in the United States but with inter-
+national connections. CSNET sites include universities,
+research labs, and some commercial companies.
+CSNET has merged with the Because It's Time Network
+(BITNET) to form the Consortium for Research and
+Education Network (CREN).
+
+computer word. A word suitable for processing by a
+given computer, usually treated as a unit. (T) | Synon-
+ymous with fullword.
+
+--- PAGE 31 (ocr) ---
+switched SDLC and BSC lines that was started at the
+City University of New York. The network is primarily
+composed of universities, nonprofit organizations, and
+research centers. BITNET has merged with the Com-
+puter Science Network (CSNET) to form the Consortium
+for Research and Education Network (CREN).
+
+BER. Basic encoding rules.
+
+Berkeley Software Distribution (BSD). Pertaining to
+any of the series of UNIX specifications or implementa-
+tions distributed by the University of California at
+Berkeley. The mnemonic “BSD” is usually followed by
+a number to specify the particular version of UNIX that
+was distributed (for example, BSD 4.3). Many vendors
+use BSD specifications as standards for their UNIX pro-
+ducts.
+
+BGP. Border Gateway Protocol.
+
+big endian. A format for storage or transmission of
+binary data in which the most significant bit (or byte) is
+placed first. Contrast with little endian.
+
+binary synchronous communication (BSC). (1) A
+form of telecommunication line control that uses a
+standard set of transmission control characters and
+control character sequences, for binary synchronous
+transmission of binary-coded data between stations.
+(2) Contrast with Synchronous Data Link Control
+(SDLC).
+
+BIOD. Block input/output daemon.
+
+BIOS. (1) Basic Input/Output System. (2) See also
+NetBIOS.
+
+bit map. (1) A representation of an image by an array
+of bits. (2) A pixmap with a depth of one bit plane.
+
+BITNET. Because It's Time Network.
+
+block. A string of data elements recorded or trans-
+mitted as a unit. The elements may be characters,
+words, or physical records. (T)
+
+block input/output daemon (BIOD). In the Network
+File System (NFS), a daemon that performs parallel
+read/write requests on behalf of an NFS client.
+
+blocking mode. (1) A way of requesting a service
+over an interface so that if the request cannot be com-
+pleted immediately, the requesting process is sus-
+pended until the request is completed. (2) Contrast
+with nonblocking mode.
+
+BMP. Batch message processing.
+
+BNC. Bayonet Neill-Concelman.
+
+672 TCPAP V3R2 for MVS: Customization and Admin
+
+Boolean. (1) Pertaining to the processes used in the
+algebra formulated by George Boole. (A) (2) A value
+of 0 or 1 represented internally in binary notation.
+
+Boolean operation. (1) Any operation in which each
+of the operands and the result take one of two
+values. (I) (A) (2) An operation that follows the
+rules of Boolean algebra. (I) (A)
+
+boot. To prepare a computer system for operation by
+loading an operating system.
+
+Border Gateway Protocol (BGP). An Internet Pro-
+tocol (IP) routing protocol used between domains and
+autonomous systems. Contrast with Exterior Gateway
+Protocol (EGP).
+
+border router. In Internet communications, a router,
+positioned at the edge of an autonomous system, that
+communicates with a router that is positioned at the
+edge of a different autonomous system.
+
+bridge. (1) A functional unit that interconnects two
+local area networks that use the same logical link
+control protocol but may use different medium access
+control protocols. (T) (2) A functional unit that intercon-
+nects multiple LANs (locally or remotely) that use the
+same logical link control protocol but that can use dif-
+ferent medium access control protocols. A bridge for-
+wards a frame to another bridge based on the medium
+access control (MAC) address. (3) In the connection of
+local loops, channels, or rings, the equipment and tech-
+niques used to match circuits and to facilitate accurate
+data transmission. (4) Contrast with gateway and
+router.
+
+broadband. (1) A frequency band broad enough to be
+divided into several narrower bands, each of which can
+be used for different purposes or be made available to
+different users. Synonymous with wideband. (T) (2) A
+frequency band divisible into several narrower bands so
+that different kinds of transmission (such as voice,
+video, and data) can occur at the same time. Synony-
+mous with wideband. See also baseband. (3) Trans-
+mission media and techniques that use a broad
+frequency range, divided into sub-bands of narrower fre-
+quency, so that different kinds of transmission can
+occur at the same time.
+
+broadcast. (1) Transmission of the same data to all
+destinations. (T) (2) Simultaneous transmission of data
+to more than one destination. (3) Contrast with multi-
+cast.
+
+broadcast address. In communications, a station
+address (eight 1's) reserved as an address common to
+all stations on a link. Synonymous with all-stations
+address.
+
+BSC. Binary synchronous communication.
+
+--- PAGE 32 (ocr) ---
+address class. In Internet communications, the cat-
+egorization by the part of an IP address that distin-
+guishes the network address from the host address.
+Class A addresses allocate 7 bits to the network ID and
+24 bits to the host ID. Class B addresses allocate 14
+bits to the network ID and 16 bits to the host ID. Class
+C addresses allocate 21 bits to the network ID and 8
+bits to the host ID. Class D addresses contain 1110 in
+the first 4 bits and identify the address as a multicast.
+The remaining 28 bits in the class D address specify a
+particular multicast group.
+
+address mask. For internet subnetworking, a 32-bit
+mask used to identify the subnetwork address bits in
+the host portion of an IP address. Synonymous with
+subnet mask and subnetwork mask.
+
+address resolution. A method for mapping network-
+layer addresses to media-specific addresses.
+
+Address Resolution Protocol (ARP). (1) In the
+Internet suite of protocols, the protocol that dynamically
+maps an IP address to an address used by a sup-
+porting metropolitan or local area network such as
+Ethernet or token-ring. (2) See also Reverse Address
+Resolution Protocol (RARP).
+
+addressing. In data communication, the way in which
+a station selects the station to which it is to send data.
+
+Administrative Domain. A collection of hosts and
+routers, and the interconnecting networks, managed by
+a single administrative authority.
+
+advanced program-to-program communication
+(APPC). (1) The general facility characterizing the LU
+6.2 architecture and its various implementations in pro-
+ducts. (2) Sometimes used to refer to the LU 6.2 archi-
+tecture and its product implementations as a whole, or
+to an LU 6.2 product feature in particular, such as an
+APPC application programming interface.
+
+Advanced Research Projects Agency (ARPA). The
+United States Department of Defense agency respon-
+sible for creating ARPANET. This agency is now called
+the Defense Advanced Research Projects Agency
+(DARPA).
+
+agent. (1) In systems management, a user that, for a
+particular interaction, has assumed an agent role.
+
+(2) An entity that represents one or more managed
+objects by (a) emitting notifications regarding the
+objects and (b) handling requests from managers for
+management operations to modify or query the objects.
+(3) A system that assumes an agent role.
+
+AIX. Advanced Interactive Executive.
+
+AIX operating system. IBM's implementation of the
+UNIX operating system. The RISC System/6000
+system, among others, runs the AIX operating system.
+
+670 TCP/IP V3R2 for MVS: Customization and Admin
+
+all-stations address. in communications, synonym for
+broadcast address.
+
+American National Standards Institute (ANSI). An
+organization consisting of producers, consumers, and
+general interest groups, that establishes the procedures
+by which accredited organizations create and maintain
+voluntary industry standards in the United States. (A)
+
+AND operation. Synonym for conjunction.
+
+ANSI. American National Standards Institute.
+
+API. Application programming interface.
+
+APPC. Advanced program-to-program communication.
+
+application. A collection of software components used
+to perform specific types of user-oriented work on a
+computer.
+
+application layer. In the Open Systems Intercon-
+nection (OSI) reference model, the layer that provides
+means for application processes residing in open
+systems to exchange information and that contains the
+application-oriented protocols by which these processes
+communicate. (T) See Open Systems Interconnection
+(OSI) reference model.
+
+application program. (1) A program written for or by
+a user that applies to the user's work, such as a
+program that does inventory control or payroll. (2) A
+program used to connect and communicate with
+stations in a network, enabling users to perform
+application-oriented activities.
+
+application program interface. See application pro-
+gramming interface (API).
+
+application programming interface (API). (1) The
+set of programming language constructs or statements
+that can be coded in an application program to obtain
+the specific functions and services provided by an
+underlying operating system or service program. (2) In
+VTAM, the language structure used in control blocks so
+that application programs can reference them and be
+identified to VTAM.
+
+argument. A parameter passed between a calling
+program and a called program.
+
+ARP. Address Resolution Protocol.
+
+ARPA. Advanced Research Projects Agency.
+ARPANET. A network established by the United
+States Department of Defense Advanced Research
+
+Projects Agency (now the Defense Advanced Research
+Projects Agency).
+
+--- PAGE 33 (ocr) ---
+668 TCP/IP vane for MVS: Customization and Admin
+
+--- PAGE 34 (ocr) ---
+ACF/VTAM
+AD/Cycle
+
+AIX
+
+AIX/ESA
+BookManager
+C/370
+
+CICS
+
+DB2
+
+DFSMS
+DFSMS/MVS
+ESCON
+
+Es/9000
+EtherStreamer
+Extended Services
+GDDM
+
+Hardware Configuration Definition
+IBM
+
+The following terms are trademarks of other companies:
+
+LANStreamer
+Library Reader
+MVS/ESA
+MVS/SP
+MVS/XA
+NetView
+OpenEdition
+os/2
+
+OS/390
+
+Ps/2
+
+RACF
+
+RISC System/6000
+RS/6000
+
+SAA
+System/370
+System/390
+VTAM
+
+3090
+
+UNIX is a registered trademark in the United States and other countries licensed exclusively through
+
+X/Open Company Limited.
+
+Microsoft, Windows, and the Windows 95 logo are trademarks or registered trademarks of Microsoft Cor-
+
+poration.
+
+Other company, product, and service names, which may be denoted by a double asterisk (**), may be
+
+trademarks or service marks of others.
+
+666 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 35 (ocr) ---
+664 TCP/IP v3R2 tor MVS: Customization and Admin
+
+--- PAGE 36 (ocr) ---
+>— Second Line } ~<
+
+Required operands: Required operands and values appear on the main path line.
+
+»>>—REQUIRED_OPERAND- ><
+
+You must code required operands and values.
+
+Choose one required item from a stack: If there is more than one mutually exclusive required operand
+or value to choose from, they are stacked vertically in alphanumeric order.
+
+pe -REQUIRED_OPERAND_OR_VALUE_1— inl
+REQUIRED_OPERAND_OR_VALUE_2-
+
+Optional values: Optional operands and values appear below the main path line.
+
+‘-OPERAND~
+
+You can choose not to code optional operands and values.
+
+Choose one optional operand from a stack: If there is more than one mutually exclusive optional
+operand or value to choose from, they are stacked vertically in alphanumeric order below the main path
+line.
+
+{-OPERAND_OR_VALUE_1
+‘-OPERAND_OR_VALUE_2-
+
+Repeating an operand: An arrow returning to the left above an operand or value on the main path line
+means that the operand or value can be repeated. The comma means that each operand or value must
+be separated from the next by a comma.
+
+>» —tRéPEATABLE_OPERAND 4
+
+Selecting more than one operand: An arrow returning to the left above a group of operands or values
+means more than one can be selected, or a single one can be repeated.
+
+oe o<
+| pepearsaLe opeena oa VALE
+r-REPEATABLE_OPERAND_OR_VALUE_2—
+f-REPEATABLE_OPER_OR_VALUE_1——J
+‘-REPEATABLE_OPER_OR_VALUE_2——
+
+662 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 37 (ocr) ---
+RFC:RFC- INDEX. TXT
+RFC:RFCnnnn. PS
+
+Where:
+
+nnnn is the RFC number
+
+TXT requests text format
+
+PS requests PostScript format
+
+You can also request RFCs through electronic mail, from the automated NIC mail server, by sending a
+message to mailserv@ds.internic.net. In the body of the message, put the command:
+
+send rfcxxxx.txt
+
+or
+
+send rfcxxxx.ps
+
+Replace the xxxx with the number of the RFC you want. The file extension should be txt for text format or
+Ps for PostScript format. For example, to request the text of RFC 812, you would put the text:
+
+send rfc812.txt
+
+in the body of your note.
+
+To request a copy of the RFC index, send a message with this command in the body of the note:
+send rfc-index.txt
+
+To request printed RFCs, either individually or by subscription, write to this address:
+
+Government Systems, Inc.
+
+Attn: Network Information Center (NIC)
+14200 Park Meadow Drive
+
+Suite 200
+
+Chantilly, VA 22021
+
+For more information, contact mailserv@ds. internic.net.
+
+660 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 38 (ocr) ---
+1027
+1032
+1033
+1034
+1035
+1042
+1044
+
+1055
+1057
+1058
+1091
+1094
+1118
+1122
+1123
+1155
+
+1156
+
+1157
+1179
+1180
+1183
+
+1187
+1188
+1198
+1207
+
+1208
+1213
+
+1215
+1228
+
+1229
+1230
+1231
+
+658
+
+Using ARP to Implement Transparent Subnet Gateways, S. Carl-Mitchell, J.S. Quarterman
+
+Domain Administrators Guide, M.K. Stahl
+
+Domain Administrators Operations Guide, M. Lottor
+
+Domain Names—Concepts and Facilities, P.V. Mockapetris
+
+Domain Names—implementation and Specification, PV. Mockapetris
+
+Standard for the Transmission of IP Datagrams over IEEE 802 Networks, J.B. Postel, J.K. Reynolds
+
+Internet Protocol on Network System's HYPERchannel: Protocol Specification, K. Hardwick, J.
+Lekashman
+
+Nonstandard for Transmission of IP Datagrams over Serial Lines: SLIP, J.L. Romkey
+
+RPC: Remote Procedure Call Protocol Version 2 Specification, Sun Microsystems Incorporated
+Routing Information Protocol, C.L. Hedrick
+
+Teinet Terminal-Type Option, J. VanBokkelen
+
+NFS: Network File System Protocol Specification, Sun Microsystems Incorporated
+
+Hitchhikers Guide to the Internet, E. Krol
+
+Requirements for Internet Hosts—Communication Layers, R.T. Braden
+
+Requirements for Internet Hosts—Application and Support, R.T. Braden
+
+Structure and Identification of Management Information for TCP/IP-Based Internets, M.T. Rose, K.
+McCloghrie
+
+Management Information Base for Network Management of TCP/IP-based Internets, K. McCloghrie,
+M.T. Rose
+
+Simple Network Management Protocol (SNMP), J.D. Case, M. Fedor, M.L. Schoffstall, C. Davin
+Line Printer Daemon Protocol, The Wollongong Group, L. McLaughlin Il
+TCP/IP Tutorial, T.J. Socolofsky, C.J. Kale
+
+New DNS RR Definitions, C.F. Everhart, L.A. Mamakos, R. Ullmann, P.V. Mockapetris, (Updates
+RFC 1034, RFC 1035)
+
+Bulk Table Retrieval with the SNMP, M.T. Rose, K. McCloghrie, J.R. Davin
+Proposed Standard for the Transmission of IP Datagrams over FDDI Networks, D. Katz
+FYI on the X Window System, R.W. Scheifler
+
+FYI on Questions and Answers: Answers to Commonly Asked “Experienced Internet User”
+Questions, G.S. Malkin, A.N. Marine, J.K. Reynolds
+
+Glossary of Networking Terms, O.J. Jacobsen, D.C. Lynch
+
+Management Information Base for Network Management of TCP/IP-Based Internets: MIB-II, K.
+McCloghrie, M.T. Rose
+
+Convention for Defining Traps for Use with the SNMP, M.T. Rose
+
+SNMP-DPI Simple Network Management Protocol Distributed Program Interface, G.C. Carpenter, B.
+Wijnen
+
+Extensions to the Generic-Interface MIB, K. McCloghrie
+
+JEEE 802.4 Token Bus MIB IEEE 802 4 Token Bus MIB, K. McCloghrie, R. Fox
+
+IEEE 802.5 Token Ring MIB IEEE 802.5 Token Ring MIB, K. McCloghrie, R. Fox, E. Decker
+
+TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 39 (ocr) ---
+Table 36. FTP Client SMF Record Format
+
+Byte Description
+
+0-23 Standard SMF header with subtypes
+
+24-27 FTP subcommand (RETR, STOR, APPE, REN, MDIR, DELE)
+28-31 Value of the reply to the FTP command
+
+32-35 Local IP address
+
+36-39 Foreign IP address
+
+40-41 Local port
+
+42-43 Foreign port
+
+44-47 Reserved
+
+48-55 Remote userid
+
+56 Data format, A indicates ASCII, and E indicates EBCDIC
+
+57 Transfer, S indicates stream data, and B indicates block data.
+58 Reserved
+
+59 P if a PDS or blank if a sequential data set
+
+60-63 Start time of transmission, if applicable, in hundredths of seconds
+64-67 End time of transmission
+
+68-71 Byte count if applicable
+
+72 ID, this will be a C for client
+
+76-119 Local data set name
+
+136-179 Local directory, except for REN, where it is the TO argument
+188-195 User ID of the user of FTP
+
+196-203 Host ID
+
+SMF Record Layout for Telnet Client Calls
+
+The SMF record written by Telnet client calls has the following format:
+
+Table 37. Telnet Client SMF Record Format
+
+Byte Description
+
+0-23 Standard SMF header with subtypes
+24-27 LGON or LGOF
+
+44-45 Remote port address
+
+46-47 Local port address
+
+48-51 Remote IP address
+
+52-55 Local IP address
+
+56-63 Started task qualifier name
+
+64-71 8-character NJE node name
+
+656 TCP/IP VaR2 for MVS: Customization and Admin
+
+--- PAGE 40 (ocr) ---
+FTP Server SMF Record Layout
+
+The SMF record written by the FTP server has the following format:
+
+Table 34. FTP Server SMF Record Format
+Byte Subfield (offset) Description
+0-23 Standard SMF header
+SMFXFLG (4) A system indicator. If the first bit is ON, record subtypes are
+valid.
+SMFxRTY (5) A record type that is set to 118 (X'76') for all TCPAP records
+SMFxSTY (22) The record subtype obtained from the SMF statements in the
+FTP.DATA data set. The subtype value is in the range X'0' —
+X'FF!,
+24-27 4-byte FTP subcommand (for example, STOR, REN, DELE)
+28-31 4-byte FTP file type (SEQ, JES, SQL)
+32-35 Fullword remote IP address
+36-39 Fullword local IP address
+40-47 Reserved
+48-55 Local user ID
+56 Data format (A—ASCII, E—EBCDIC, and so on)
+57 Mode (S—stream , B—block, C—compressed)
+58 Structure (F—file)
+59 Data set type (P—partitioned, blank—sequential)
+60-63 Start time of transmission
+64-67 End time of transmission
+68-71 Byte count of transmission
+72 FTP ID (S—server)
+73-75 Last reply sent to this client (FTP server)
+76-119 For LOGIN records, this is the user ID of the failed login attempt,
+otherwise, this is the data set name
+120-127 Member name for PDS
+128-135 Reserved for abnormal end information
+136-179 Second data set name, if needed (for example, Rename)
+180-187 Second member name, if needed (for example, Rename)
+188-195 Started task qualifier
+196-203 TCP/IP host name
+204-205 Remote port number
+206-207 Local port number
+
+654 —TCP/P v3R2 for MVS: Customization and Admin
+
+--- PAGE 41 (ocr) ---
+652 TCP/IP V3R2 for MVS: Customization and Admin

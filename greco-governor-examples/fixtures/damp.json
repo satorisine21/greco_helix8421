@@ -1,0 +1,7 @@
+{
+  "name": "damp_case",
+  "from_rfa": {"shell": 5, "level": 4, "horn": 2, "wedge_mask": 65535, "orientation": 1, "locks": []},
+  "observed_rfa": {"shell": 5, "level": 4, "horn": 2, "wedge_mask": 65535, "orientation": 1, "locks": []},
+  "metrics": {"seam_error_e": 0.08, "heat_h1": 0.28, "lock_violations": 0, "overlap_ratio": 0.21, "wedge_errors": [0.01,0.02,0.03,0.4,0.45,0.5,0.55,0.52,0.2,0.1,0.03,0.02,0.02,0.03,0.04,0.05]},
+  "expected_verdict": "DAMP"
+}

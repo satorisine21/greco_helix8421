@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-02-17T18:47:32",
+  "metrics": {
+    "finishup_rows": 240,
+    "commit": 21,
+    "reloop": 219,
+    "reject": 0,
+    "ibm_archive_rows": 2448,
+    "canonical_rows": 1105
+  },
+  "latest_material_changes": [
+    {
+      "path": "docs/greco-finishup-intake.md",
+      "modified_at": "2026-02-17T18:47:31",
+      "bytes": "15659"
+    },
+    {
+      "path": "docs/greco-next-step-loop.md",
+      "modified_at": "2026-02-17T18:47:31",
+      "bytes": "6129"
+    },
+    {
+      "path": "archive_roundups/consolidated/greco_finishup_intake.csv",
+      "modified_at": "2026-02-17T18:47:31",
+      "bytes": "75257"
+    },
+    {
+      "path": "docs/greco-finalization-brief.md",
+      "modified_at": "2026-02-17T18:47:30",
+      "bytes": "5347"
+    },
+    {
+      "path": "docs/reference-material-index.md",
+      "modified_at": "2026-02-17T18:47:30",
+      "bytes": "23074"
+    },
+    {
+      "path": "archive_roundups/consolidated/canonical_reference_map.csv",
+      "modified_at": "2026-02-17T18:47:30",
+      "bytes": "317681"
+    },
+    {
+      "path": "docs/ibm-archive-consolidation-brief.md",
+      "modified_at": "2026-02-17T18:47:28",
+      "bytes": "5287"
+    },
+    {
+      "path": "archive_roundups/consolidated/assur_ibm_inventory.csv",
+      "modified_at": "2026-02-17T18:47:28",
+      "bytes": "470657"
+    },
+    {
+      "path": "archive_roundups/consolidated/ibm_archive_master.csv",
+      "modified_at": "2026-02-17T18:47:28",
+      "bytes": "897452"
+    },
+    {
+      "path": "docs/greco-master-brief.md",
+      "modified_at": "2026-02-17T15:00:16",
+      "bytes": "1141"
+    },
+    {
+      "path": "app/docs/recent_repo_summary.md",
+      "modified_at": "2026-02-17T15:00:15",
+      "bytes": "2937"
+    },
+    {
+      "path": "archive_roundups/consolidated/out/canonical_reference_map.csv.sha256.txt",
+      "modified_at": "2026-02-15T19:27:22",
+      "bytes": "94"
+    },
+    {
+      "path": "archive_roundups/consolidated/out/ibm_archive_master.csv.sha256.txt",
+      "modified_at": "2026-02-15T19:27:22",
+      "bytes": "89"
+    },
+    {
+      "path": "archive_roundups/consolidated/out/canonical_reference_map.csv",
+      "modified_at": "2026-02-15T19:27:08",
+      "bytes": "317681"
+    },
+    {
+      "path": "archive_roundups/consolidated/out/ibm_archive_master.csv",
+      "modified_at": "2026-02-15T19:27:08",
+      "bytes": "897452"
+    },
+    {
+      "path": "archive_roundups/consolidated/out/SHA256SUMS.txt",
+      "modified_at": "2026-02-15T19:27:08",
+      "bytes": "251"
+    },
+    {
+      "path": "docs/references/archive-summary.md",
+      "modified_at": "2026-02-15T09:05:04",
+      "bytes": "22447"
+    },
+    {
+      "path": "docs/references/gpt_assets-summary.md",
+      "modified_at": "2026-02-15T09:05:04",
+      "bytes": "9554"
+    },
+    {
+      "path": "docs/references/scans-summary.md",
+      "modified_at": "2026-02-15T09:05:04",
+      "bytes": "24164"
+    },
+    {
+      "path": "archive_roundups/consolidated/pdf_text_cache.csv",
+      "modified_at": "2026-02-15T09:05:04",
+      "bytes": "22049"
+    },
+    {
+      "path": "docs/references/patent-summary.md",
+      "modified_at": "2026-02-14T23:46:26",
+      "bytes": "5398"
+    },
+    {
+      "path": "docs/greco-verify.md",
+      "modified_at": "2026-02-14T23:15:48",
+      "bytes": "4794"
+    },
+    {
+      "path": "docs/reverse-radius-ibm-brief.md",
+      "modified_at": "2026-02-14T19:41:00",
+      "bytes": "8690"
+    },
+    {
+      "path": "docs/references/equations-summary.md",
+      "modified_at": "2026-02-14T19:11:16",
+      "bytes": "4570"
+    }
+  ]
+}

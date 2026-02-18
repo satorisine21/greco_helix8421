@@ -1,0 +1,504 @@
+
+
+--- PAGE 1 (ocr) ---
+Operating Systems Competiveness
+
+Information
+Programs
+
+Management
+
+Network
+
+Cooperative AX
+Manage— Processing
+oe "Unix"!
+
+Exchange
+
+Portabilty
+
+Figure 5. System Interoperability. Key: Data Exchange & Connectivity
+
+a"
+May 1991 0S1990S.68 IBM Confidential
+
+\
+
+--- PAGE 2 (ocr) ---
+Operating Systems Competiveness
+
+eee
+May 1991 0S1990S.66 IBM Confidential
+
+--- PAGE 3 (ocr) ---
+Operating Systems Competiveness
+
+US Government is mandating Ada
+
+Systems Programming Languages Futures
+
+C & PL/x overshadowed by object oriented languages
+C++ or Objective C
+
+Reductions in hardware-dependent code essential
+
+CASE, SmallTalk, Very HLLs", non-procedural languages
+
+* Very High Level Languages
+
+May 1991 0S19908.64 IBM Confidential
+
+--- PAGE 4 (ocr) ---
+Operating Systems Competiveness
+
+Portability
+
+Most applications today written in COBOL, FORTRAN, C
+
+complier implementations & proprietary interfaces
+
+Popular choice varies with systems size & function:
+¢ C tends to be used on small systems
+
+* PC-DOS-based systems provide object portability
+x UNIX-based systems provide source portability
+x Portability often sacrificed for function
+
+¢ COBOL tends to be used on large systems
+x Object portability provided in family line
+€.g., System/360/370/390, AS/400 (S/36, $/38)
+
+« Source portability provided across families
+x Portability often sacrificed for function
+
+¢ FORTRAN tends to be used in the scientific world
+Portability nearly always sacrificed
+
+May 1991 0$1990S.62 IBM Confidential
+
+--- PAGE 5 (ocr) ---
+Operating Systems Competiveness
+
+An optimal ‘CPI-OS’:
+
+e based on standards
+
+e minimal (lean)
+
+e an effective base for subsystems development
+If mapped by a translator, could be provided both
+
+..by the operating system, using a call interface, and
+
+...by environments using their own facilities"
+
+Summary
+
+Not clear whether any net savings from this level
+
+SAS, Inc., has implemented as their platform
+...not clear if applicable to operating systems
+
+Good performance may require special optimizations
+
+*e.g., CICS, CMS
+
+May 1991 0S1990S.60 IBM Confidential
+
+--- PAGE 6 (ocr) ---
+Operating Systems Competiveness
+
+Assumes UNIX underlying system characteristics
+..including breaking programs into code & data sections
+..the UNIX process model
+
+...the UNIX FORK process invocation
+
+Child process inherits access to parent's files and data
+but child works with a copy of the data
+
+Parent/Child synchronization mechanisms provided
+
+Model does not allow for “threading”
+...but an IEEE committee is pursuing
+
+“ the sharing of an address space by multiple execution units
+
+Mange SS SS
+May 1991 0S19908.58 IBM Confidential
+
+--- PAGE 7 (ocr) ---
+Operating Systems Competiveness
+Exploration of Level 2 (CPI) Convergence
+
+Examples at this level include:
+
+* compilers
+
+* communications
+
+e database
+
+e file services
+
+¢ system management services, including
+
+* change services
+
+* recoverability services (general transactions)
+x high availability services
+
+x time services
+
+* Name and directory services
+
+Almaden Research experiments — complete 1992/1993
+
+Example targets for IBM: POSIX, ‘CIP-OS’
+
+May 1991 OS1990S.56 IBM Confidential
+
+--- PAGE 8 (ocr) ---
+Operating Systems Competiveness
+Level 3 (Transformer)
+
+Transformers:
+
+convert primitive operating system function requests
+from one operating system model
+...into instructions at the kernel interface
+
+Example: OS/400 transformers
+execute S/36 & S/38 code on AS/400
+
+Transformers could be replicated across operating
+systems
+
+Level 2 (CPI)
+
+Common Programming Interfaces for subsystems
+€.g., POSIX or a ‘CPI-OS’
+
+These interfaces could be provided portable code
+
+..by being written to Transformer (Level 3) interfaces
+
+eee
+May 1991 0$19908.54 IBM Confidential *
+
+--- PAGE 9 (ocr) ---
+Operating Systems Competiveness
+
+Convergence
+Level 1 - 1998
+
+Subsystem
+Level 2 - 1995/b
+
+Level 3 - 2000
+[transformers |" | | Level 4
+
+Operations
+Commands
+Sys Mgt
+
+Figure 4. Target Levels for System Software Convergence. This figure illustrates the potential
+target levels for systems software convergence.
+
+May 1991 0S1990S,52 IBM Confidential
+
+--- PAGE 10 (ocr) ---
+Operating Systems Competiveness
+
+Pressures Promoting Convergence
+e Reuse of design and code
+e Reduced development and maintenance costs
+e Ease of design
+standards limit choices & make decisions easier
+¢ Improved portability of applications
+e¢ Promise of design and code longevity
+
+Pressures Opposing Convergence
+e Diversity of applications
+e Diversity of performance requirements
+e Compatibility with previous investments
+e Business risk
+
+i.e., putting all one’s eggs in one basket
+
+May 1991 0S1990S.50 IBM Confidential
+
+--- PAGE 11 (ocr) ---
+Operating Systems Competiveness
+Convergence Definitions
+
+Systems Software
+the software delivered to a customer on which appli-
+cations can then be directly developed
+Systems Software Convergence
+the reduction of the number of unique interfaces
+across operating system environments
+Interoperability
+
+the ability and means by which unlike systems,
+systems software, and/or applications can communi-
+cate, exchange, and/or share data.
+
+Proprietary System
+
+a system with functions made available to program-
+mers & users which exploit hardware facilities not
+generally available on other vendors’ hardware and
+not subject to “standardization” by outside forces.
+
+Proprietary = Closed = “bad”
+
+¥.
+
+$e’
+May 1991 0S1990S.48 IBM Confidential
+
+--- PAGE 12 (ocr) ---
+Operating Systems Competiveness
+
+3. Other Software Engineering Methods
+e CASE tools (e.g., AD/Cycle, AIX/CASE)
+¢ Development of distributed applications
+¢ Development Environments
+
+x Cooperative processing
+x Evolution to distributed
+
+Non-Programmable Terminals (NPTs)
+
+1980s view:
+NPT (aka MFI) is dead; the future is IWSs
+
+1990s view:
+
+NPTs will replace IWSs
+when IWSs are cheaper than NPTs
+
+Significant inventories of NPTs through the 1990s
+
+May 1991 OS1990S.46 IBM Confidential
+
+--- PAGE 13 (ocr) ---
+Operating Systems Competiveness
+
+Message Styles
+e Conversational
+
+x synchronous exchange with full integrity
+x setup costs spread over many messages
+
+e Datagram
+asynchronous with no guarantee of delivery
+e Additional Datagram “Options”
+
+x Guaranteed delivery
+
+x Broadcast — messaging to all nodes
+
+x Order of receipt — arrival in order sent
+Dynamically controlled networking topology
+
+Gateway nodes with backbone network
+
+Starting Processes
+
+‘Process Start’ messages will be treated as the norm
+
+Today’s systems treat them as exceptions,
+.. hence long path lengths
+
+*
+May 1991 0S19908.44 IBM Confidential
+
+--- PAGE 14 (ocr) ---
+Operating Systems Competiveness
+
+Systems Connection
+e Affordable, high-speed, connections to LANs
+e Very high speed WANs/MANSs for data transfer
+
+via dedicated hardware inside mainframe
+..With operating system support
+
+e Wireless, Optical, and existing
+
+¢ Movement to OSI will be slower than predicted
+From IDC,"
+
+Installed base of backbones on OSI 36% by 1994.
+Reasons:
+
+x TCP/IP & SNA fulfilling customers’ current needs
+x OSI standards not complete
+
+“ OSI & SNA Integration: The long road to synergy, International Data Corporation, 4706 — Volume %;
+March 1990.
+
+ee. S
+May 1991 ; OS1990S.42 IBM Confidential
+
+--- PAGE 15 (ocr) ---
+Operating Systems Competiveness
+E-Mail
+¢ Most mail exchange today proprietary
+¢ Gateways used to bridge the formats
+..which leads to high fragility
+¢ OSI X.400 likely to become the standard
+
+Security
+DoD Networking Security Guidelines (“Red Book”)
+
+Standards (Kerberos?)
+
+Ta OT
+May 1991 0S1990S.40 IBM Confidential
+
+--- PAGE 16 (ocr) ---
+Operating Systems Competiveness
+
+e Process Management (Late-1990s)
+x Decided by the system
+
+x Transaction distributed based on
+.. Knowledge of data
+...knowledge of computer resource
+...with dynamic run-time plan binding
+
+7-7 ero ree
+May 1991 0S1990S.38 IBM Confidential
+
+--- PAGE 17 (ocr) ---
+Operating Systems Competiveness
+Database
+
+Relational databases will predominate
+
+Delivery
+
+e Should be delivered as part of the platform
+..system can assume use for system information
+..applications can assume use
+
+e SQL will be the primary user interface to data
+..assuming performance is improved
+
+Organization
+e Access will be via
+
+x remote access through a remote call from one
+database manager against another ,
+
+x distributed database through issuing any SQL
+statement locally and have it act transparently on
+distributed and replicated data
+
+e Distributed databases are the direction for the 1990s
+
+a
+May 1991 0S1990S.36 IBM Confidential
+
+--- PAGE 18 (ocr) ---
+Operating Systems Competiveness
+Implications for System Structure
+¢ All operations in a SoA" system will be atomic:
+
+i.e., can be recovered or committed.
+
+Coordinated Resource Recovery
+
+‘Heterogeneous’ will be the norm
+
+Recovery control integrated into the system
+Recovery control used by the system
+Recovery control available to all subsystems
+
+*«
+*
+*
+*
+e Transaction managers evolve to thin-layer APIs
+like CICS/OS2, today
+e Many basic system algorithms redesign required
+
+e Performance very important
+
+Distributed Model
+
+Distributed as the fundamental concept
+
+..not just built on centralized base
+
+* State of the Art
+
+a
+
+May 1991 0S19908.34 IBM Confidential
+
+--- PAGE 19 (ocr) ---
+Operating Systems Competiveness
+
+Distributed System Management
+e Will be key in customer choice of systems
+e More difficult than for centralized systems
+e Mainframes, Servers, Workstations
+e Remote and Automatic (data & program)
+¢ Opportunity for leadership in establishing standards
+
+Architecture
+
+e Exchanging system management data across diverse
+systems
+
+e.g., database performance information from
+server to “system management” node
+
+e.g., backup policy from management node to
+server
+
+e Must allow for self-defining data and extensibility
+
+...perhaps via an object-oriented repository
+
+ne TRETET
+
+May 1991 0S 1990S.32 IBM Confidential
+
+--- PAGE 20 (ocr) ---
+Operating Systems Competiveness
+
+Systems Management Disciplines
+e Change Control
+add, remove, change any element
+e Problem Control
+identify, isolate, track, resolve
+e Service Availability Management
+
+ensure critical services across failures or outages
+
+¢ Performance Management
+
+optimal use, long-term capacity planning data
+
+e Security Control
+user & process authorization
+e Operations Management
+chosen point(s) of control
+e Accounting
+
+business management
+
+May 1991 0S1990S.30
+
+IBM Confidential
+
+--- PAGE 21 (ocr) ---
+Operating Systems Competiveness
+
+a __
+May 1991 0S1990S.28 IBM Confidential

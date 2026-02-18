@@ -1,0 +1,7 @@
+{
+  "name": "reject_case",
+  "from_rfa": {"shell": 5, "level": 4, "horn": 3, "wedge_mask": 255, "orientation": -1, "locks": ["restricted_zone"]},
+  "observed_rfa": {"shell": 5, "level": 4, "horn": 3, "wedge_mask": 255, "orientation": -1, "locks": ["restricted_zone"]},
+  "metrics": {"seam_error_e": 0.16, "heat_h1": 0.2, "lock_violations": 1, "overlap_ratio": 0.11, "wedge_errors": []},
+  "expected_verdict": "REJECT"
+}

@@ -1,0 +1,1832 @@
+
+
+--- PAGE 1 (ocr) ---
+IBM CONFIDENTIAL
+2Z28-7060-1
+
+Reader's Comment Form 4
+
+Fold and tape Please do not staple Cut along line->[
+
+IBM CONFIDENTIAL IBM INTERNAL MAIL
+
+IBM Corporation 1
+PL/AS Development I
+Department A31, Building 35-3 I
+740 New Circle Road I
+
+I
+
+Lexington, Kentucky 40511
+
+|
+
+l
+
+Fold and tape Please do not staple Cut along line->|
+1
+
+i]
+
+IBM Corporation
+
+PL7AS Development I
+Department A31, Building 35-3
+
+740 New Circle Road |
+Lexington, Kentucky 40511
+
+--- PAGE 2 (ocr) ---
+2228-7060-1
+
+BI
+
+Reader's Comment Form
+
+Fold and tape
+
+IBM CONFIDENTIAL
+
+Fold and tape
+
+IBM Corp
+PLZAS De
+Departme
+740 New
+
+Lexingto:
+
+IBM Corporation
+
+PL/AS Devel
+Department
+
+opment
+A31, Building 35-3
+
+740 New Circle Road
+
+Lexington,
+
+Kentucky 40511
+
+iM CONFIDENTIAL
+
+!
+Please do not staple Cut along line->|
+!
+
+|
+IBM INTERNAL MAIL
+
+oration |
+velopment I
+nt A31, Building 35-3 !
+Circle Road 1
+in, Kentucky 40511
+
+Please do not staple Cut along line->|
+
+|
+|
+|
+
+RH whe
+
+--- PAGE 3 (ocr) ---
+syntax 4-4
+
+X-4 PL/AS Transition Guide
+
+CG]
+
+XA (MVS) publication
+
+iv
+
+IBM Confidential
+
+72
+
+--- PAGE 4 (ocr) ---
+combining 4-6
+description 4-4
+Exclusive OR (&&) operator 2-7
+EXIT TO statement
+migrating 5-2
+expression optimization
+description 2-11
+migrating 5-4
+
+Ce]
+
+FIXED built-in function 2-2, 5-3
+FOREVER keyword 2-1, 5-3
+FOREVER option
+
+on DO statement 5-2
+
+Ce]
+
+GOTO statement
+migrating 5-2
+
+ID procedure option 2-10
+IF statement A-7
+IKEPLS variable 3-1
+indeterminate
+definition 2-9
+introduction to PL7AS 1-1
+ITERATE keyword
+migrating 5-15
+ITERATE macro definition statement 3-1
+
+[x]
+
+keywords
+description 2-1
+migrating 5-3
+
+Cc]
+
+LABEL attribute
+migrating 5-2
+labels
+optimization across 2-11
+unreferenced 5-4
+language
+built-in functions 2-2
+enhancements in PL“AS 2-1
+keywords 2-1
+reserved keywords 2-1
+unreserved keywords 2-1
+LEAVE keyword
+migrating 5-15
+LEAVE macro definition statement 3-1
+LENGTH built-in function
+
+X-2 PL/AS Transition Guide
+
+IBM Confidential
+
+description 2-9
+migrating 5-2
+LIKE attribute
+on DECLARE statement 5-2
+LIKE keyword 2-1, 5-3
+
+[x]
+
+MACHINE compiler option
+description 4-4
+migrating 5-17
+
+MACRO compiler option
+description 4-2 5
+migrating 5-16
+
+macro facility
+enhancements in PL“AS 3-1
+migrating 5-15
+
+messages
+diagnostic 4-2, 4-3
+
+migrating to PL7AS 5-1
+
+MIGRATION compiler option 5-1
+
+MVS level
+on ENVIRONMENT option
+
+description 4-4, 4-6, 4-7, 4-8
+syntax 4-4
+MVS/XA Yovel
+on ENVIRONMENT option
+description 4-4, 4-6
+syntax 4-4
+MVS/XA publication iv
+
+[]
+
+name scoping
+description 2-3
+examples 2-3, 2-4, 2-5, 2-6
+migrating 5-6
+nested arrays 5-2
+NODATAREG procedure option
+migrating 5-2
+NOENTREG procedure option
+description 2-10
+migrating 2-10, 5-13, 5-14
+NOSTATREG keyword 2-1, 5-3
+null source operand 2-8
+
+[e]
+
+OFFSET built-in function
+description 2-2, 2-9
+migrating 5-3 ry
+operands of different length
+detailed description A-1
+migrating 5-9, 5-10
+rules for 2-7
+optimization across labels
+description 2-11
+migrating 5-4
+OR (|) operator 2-7
+OS/VS1 control program (see VS level)
+OS/VS2 control program (see VS level)
+
+AG
+
+--- PAGE 5 (ocr) ---
+A-12  PLZAS Transition Guide
+
+IBM Confidential
+
+Ps
+
+@
+
+--- PAGE 6 (ocr) ---
+IBM Confidential
+Comparison - IF Statement Li
+
+In L1, the first I bytes of string variable A are ANDed with the
+first J bytes of string variable B, and the result is compared
+to the first 50 bytes of string variable C.
+
+The operation is done this way:
+
+1. Two temporary areas of 50 bytes, the maximum length of
+os, sgyparison, are cleared to 50 bytes of hex zeros
+"00'X).
+
+2. The first I bytes of A are copied to the first area,
+giving a 50-byte value, padded on the right with hex
+zeros.
+
+3. Next, the first J bytes of B are copied to the second
+area, giving a 50-byte value, padded on the right with
+hex zeros.
+
+4. Then the second area is ANDed with the first area,
+giving a result of 50 bytes.
+
+5. Finally, the first 50 bytes of C are compared to the 50
+bytes of the first temporary area.
+
+Comparison - IF Statement L2
+
+In L2, the first 20 bytes of string variable A are ANDed with
+the first J bytes of string variable B, and the result is
+compared to the first K bytes of string variable C.
+
+The operation is done this way:
+
+1. Two temporary areas of 60 bytes, the maximum length of
+the comparison, are cleared to 60 bytes of hex zeros
+c'oorx).
+
+2. The first J bytes of B are copied to the first area,
+giving a 60-byte value, padded on the right with hex
+zeros.
+
+3. Next, the first 20 bytes of A are ANDed with the first
+area. Because this is an AND operation, the last 40
+bytes of the area are cleared to hex zeros, giving a
+60-byte value.
+
+4. The first K bytes of C are copied to the second area,
+giving a 60-byte value.
+
+5. Finally, the two 60-byte temporary areas are compared.
+Comparison - IF Statement L3
+
+In L3, the first I bytes of string variable A are ANDed with the
+first J bytes of string variable B, and the result is compared
+to the first K bytes of string variable C
+
+The operation is done this way:
+
+1. Two temporary areas of 60 bytes, the maximum length of
+the comparison, are cleared to 60 bytes of hex zeros
+
+2. The first I bytes of A are copied to the first area,
+giving a 60-byte value, padded on the right with hex
+zeros.
+
+3. Then, the first J bytes of B are copied to the second
+area, giving a 50-byte value, padded on the right with
+hex zeros.
+
+4. Then, the second area is ANDed with the first area,
+giving a result of 60 bytes.
+
+A-10  PL/AS Transition Guide
+
+--- PAGE 7 (ocr) ---
+IBM Confidential
+Comparison - IF Statement L3
+In L3, the 30 bytes of string variable A are ANDed with the 40
+bytes of string variable B, and the result is compared to the 60
+bytes of string variable C.
+The operation is done this way:
+
+1. A temporary area of 60 bytes, the maximum length of the
+comparison, is cleared to hex zeros ('00'X).
+
+2. The 30 bytes of A are copied to this area, giving a
+60-byte value, padded on the right with hex zeros.
+
+3. Next, the 40 bytes of B are ANDed with this area, giving
+a result of 60 bytes.
+
+4. Finally, the 60 bytes of C are compared to the 60 bytes
+of the temporary area.
+
+Mixed Fixed Length and Variable Length Operands
+
+This case occurs with code such as:
+
+DECLARE
+I FIXED,
+J FIXED,
+K FIXED,
+A CHAR(30),
+B CHAR(40),
+c CHAR(60);
+Ll: IF CC1:40) = CACL:1) & BC1:40)) ... 7% comparison of
+40 bytes */
+L2: IF CC1:60) = CAC1:20) & BC1:J)) ... 7% comparison of
+60 bytes */
+L3: IF CC1:K) = CAC1:20) & BC1:35)) ... 7% comparison of
+60 bytes */
+
+Comparison - IF Statement L1
+
+In Ll, the first I bytes of string variable A are ANDed with the
+first 40 bytes of string variable B, and the result is compared
+to the first 40 bytes of string variable C.
+
+The operation is done this way:
+
+1. A temporary area of 40 bytes, the maximum length of the
+comparison, is cleared to hex zeros ('00'X).
+
+2. The first I bytes of A are copied to this area, giving a
+40-byte value, padded on the right with hex zeros.
+
+3. Next, the first 40 bytes of B are ANDed with this area,
+giving a result of 40 bytes.
+
+4. Finally, the first 40 bytes of C are compared to the 40
+bytes of the temporary area.
+
+Comparison - IF Statement L2
+
+In L2, the first 20 bytes of string variable A are ANDed with
+the first J bytes of string variable B, and the result is
+compared to the 60 bytes of string variable C
+
+The operation is done this way:
+
+A-8 PL/AS Transition Guide
+
+--- PAGE 8 (ocr) ---
+IBM Confidential
+
+4. Next, because this is an AND operation, the last 40
+bytes of the area are cleared to hex zeros. The result
+in the temporary area is 60 bytes, padded on the right
+with hex zeros.
+
+5. Finally, this value in the temporary area is assigned to
+the first K bytes of C.
+
+Assignment Statement L3
+
+In L3, the first I bytes of string variable A are ANDed with the
+first J bytes of string variable B, and the result is assigned
+to the first K bytes of string variable C
+
+The operation is done this way:
+
+1. Two temporary areas of 60 bytes, the maximum needed for
+C, are cleared to hex zeros ('00'X).
+
+2. The first I bytes of A are copied to the first area.
+The value of I does not exceed 30 bytes, because the
+compiler assumes that all substring references are
+within the bounds of the string variable. This results
+in a 60-byte value, padded on the right with hex zeros.
+
+3. Next, the first J bytes of A are copied to the second
+area. The value of J does not exceed 40 bytes, because
+the compiler assumes that all substring references are
+within the bounds of the string variable. This results
+in a 60-byte value, padded on the right with hex zeros.
+
+4. Then, the second area is ANDed with the first area,
+giving a result of 60 bytes.
+
+5. Finally, this value in the temporary area is assigned to
+the first K bytes of C.
+
+Assignment Statement L4&
+
+In L4, the first I bytes of string variable A are assigned to
+the first K bytes of the string variable C. (Note that this is
+a subset of example L3.)
+
+The operation is done this way:
+
+1. A temporary area of 60 bytes, the maximum needed for C,
+is cleared to EBCDIC blank characters (" ').
+
+2. The first I bytes of A are copied to the area, The
+value of I does not exceed 30 bytes, because the
+compiler assumes that all substring references are
+within the bounds of the string variable.
+
+3. Then, the result is assigned to the first K bytes of C.
+
+Assignment Statement L5
+
+In L5, a null string is assigned to the first K bytes of string
+variable C. (Note that this is a subset of example 14.)
+
+The operation is done this way:
+
+1. A temporary area of 60 bytes, the maximum needed for C,
+is cleared to EBCDIC blank characters (' ").
+
+2. Because the source operand is a null string, no string
+is moved into this area.
+
+3. The first K bytes of the temporary area, which is a
+
+string of EBCDIC blank characters, are assigned to the
+first K bytes of the string variable C
+
+A-6 PL/AS Transition Guide
+
+--- PAGE 9 (ocr) ---
+IBM Confidential
+
+Assignment Statement L2
+
+In L2, the first 20 bytes of string variable A are ANDed with
+the first J bytes of string variable B, and the result is
+assigned to the first 60 bytes of string variable C
+
+The operation is done this way:
+
+1.
+
+5.
+
+6.
+
+A temporary area of 40 bytes, the maximum needed to
+contain the longest possible operand, B, is cleared to
+hex zeros ('00'X).
+
+The first J bytes of B are copied to this area. The
+value of J does not exceed 40 bytes because the compiler
+assumes that all substring references are within the
+bounds of the string variable. The result is an operand
+of 40 bytes, padded on the right with hex zeros.
+
+Next, this 40-byte value for B is ANDed with the first
+20 bytes of A.
+
+Then, the last 20 bytes of the temporary area is cleared
+to hex zeros ('00'X), resulting in 40 bytes.
+
+Note: This clearing is done because the operation is a
+an AND operation; clearing is not done for OR or
+Exclusive OR operations. The clearing is necessary
+because the shorter operand was not previously extended
+to the full length and hence does not have the extra
+bytes of hex zeros to clear the result directly as part
+of the AND operation.
+
+Next, this 40-byte value is assigned to the first 40
+bytes of C.
+
+Finally, the last 20 bytes of C are cleared to hex
+zeros.
+
+Assignment Statement L3
+
+In L3, the first 20 bytes of string variable A are ANDed with
+the first 35 bytes of string variable B, and the result is
+assigned to the first K bytes of the string variable C.
+
+The operation is done this way:
+
+1.
+
+A-4@ PL/AS Transition Guide
+
+A temporary area of 60 bytes, the maximum needed for C,
+is cleared to hex zeros ('00'X), The area is required
+for the longest value to be assigned because the
+assignment involves a variable length, and the result is
+moved directly from the temporary area to the receiver
+
+The first 20 bytes of A are copied to this area, giving
+an operand of 60 bytes, padded on the right with hex
+zeros ('00'X).
+
+Next, the first 35 bytes of B are ANDed into this area,
+giving a value of 60 bytes.
+
+Finally, the first K bytes of the temporary area are
+assigned to C.
+
+--- PAGE 10 (ocr) ---
+ASSIGNMENT OPERATIONS
+
+IBM Confidential
+
+The following examples show how operands with different lengths
+are processed using assignment statements.
+
+Case 1A - Fixed Length Operands of Different Lengths
+
+This case occurs with code such as:
+
+DECLARE
+A CHAR(30),
+B CHAR(40),
+c CHAR(60);
+
+Ll: C€1:40) = AC1:20) & B(1:30); 7% assignment of 40 bytes */
+
+L2: CCl
+L3: C
+
+160) = AC1:30) & B(1:30); 7% assignment of 60 bytes */
+
+= A&B: /* assignment of 60 bytes */
+
+Assignment Statement L1
+
+In Ll, the first 20 bytes of string variable A are ANDed with
+the first 30 bytes of string variable B, and the result is
+assigned to the first 40 bytes of string variable C.
+
+The operation is done this way:
+
+1.
+
+2.
+
+A temporary area of 30 bytes, the maximum needed for the
+longest operand, B, is cleared to hex zeros ('00'X).
+
+The first 20 bytes of A are moved into this area, giving
+an operand of 30 bytes, padded on the right with 10
+bytes of hex zeros.
+
+Next, this 30-byte value for A is ANDed with the first
+30 bytes of B, giving a value of 30 bytes.
+
+Then, this 30-byte value is assigned to the first 30
+bytes of C.
+
+Finally, the last 10 bytes of C are cleared to hex
+zeros.
+
+Assignment Statement L2
+
+In L2, the first 30 bytes of string variable A are ANDed with
+the first 30 bytes of string variable B and the result is
+assigned to the first 60 bytes of string variable C.
+
+The operation is done this way:
+
+1.
+
+2.
+
+A-2 PL/AS Transition Guide
+
+A temporary area of 30 bytes, the maximum needed for the
+operation, is allocated.
+
+The 30 bytes of A are moved into this area, giving an
+operand of 30 bytes.
+
+Next, this 30-byte value for A is ANDed with the first
+30 bytes of B, giving a value of 30 bytes.
+
+Then, this 30-byte value is assigned to the first 30
+bytes of C
+
+Finally, the last 30 bytes of C are cleared to hex
+zeros.
+
+--- PAGE 11 (ocr) ---
+IBM Confidential
+
+5-18 PL/AS Transition Guide
+
+--- PAGE 12 (ocr) ---
+IBM Confidential
+OF LZ Ss
+
+The PL7AS compiler options COMPILE and MACRO specify the error
+level above which the compilation stops. These options are
+described in Chapter 4.
+
+For PL/S programs that are converted to PL/AS, this change has
+the following effect:
+
+1. PL/S programs that cause the macro facility to produce
+messages other than warning or informational will probably
+not be compiled.
+
+If a macro environment statement or an executed macro
+definition contains error (level 8) or severe error (level
+12) messages, the PL/AS compiler terminates the compilation
+after macro facility processing. The compile stage is not
+executed,
+
+2. If the program contains syntax or semantic errors, the
+compiler terminates the compilation without optimizing the
+Program and without producing any assembler code.
+
+For a successful compilation, all errors noted by the compiler
+must be fixed.
+
+Then, if you still have uncorrectable errors (that might occur
+when you use macro definitions that belong to other
+Programmers), you can change the levels at which the compiler
+terminates the compilation.
+
+To raise the level of errors accepted by the macro facility,
+
+specify a different value for the MACRO compiler option. To
+
+cause error (level 8) conditions to be accepted specify:
+MACROCE)
+
+and to cause severe error (level 12) conditions to be accepted
+specify:
+
+MACRO(S)
+Also, you can change the level of syntax and semantic errors
+accepted by the compile stage by specifying a different value
+for the COMPILE compiler option.
+To cause error (level 8) conditions to be accepted specify:
+COMPILECE)
+
+and to cause severe error (level 12) conditions to be accepted
+specify:
+
+COMPILE(S)
+
+You should be aware, however, that changing these levels can
+hide errors in the program.
+
+Final compilations should not be made with values above W
+because errors might go unnoticed.
+
+5-16 PL/AS Transition Guide
+
+--- PAGE 13 (ocr) ---
+IBM Confidential
+Modules That Reference The SPSTART Compiler Prologue Label
+
+Another class of modules can also have a problem with the change
+to the ENTREG support in PL/AS; those that branch to the aPSTART
+compiler-generated prologue label.
+
+In PL/AS and PL/S, aPSTART is placed in the compiler-generated
+prologue to identify the first addressable instruction in the
+program. This instruction is the first one that the procedure's
+code addressability registers (base registers) can address.
+
+The label is not branched to by compiler-generated code. The
+label is used when you need to know where the addressability to
+the module starts in order to reestablish the module's base _
+registers in the module (as is sometimes necessary for certain
+types of error recovery routines).
+
+In PL/S, the compiler-generated prologue establishes
+addressability to the code using a BALR instruction (as
+discussed previously). The label aPSTART immediately follows.
+this BALR. In other words, the address in the base register is
+
+the address of the PSTART label.
+
+However, it is possible in PL/S to branch to the @PSTART label
+to resume execution from the start of the module. Because the
+base register is established before the @PSTART label occurred
+in the prologue, this branch is not done again. Execution
+continues with the remaining prologue functions.
+
+In PL/AS, this works differently.
+
+In the PL/AS compiler-generated prologue, the base register is
+set from the entry register (register 15, by default). As such,
+the first addressable instruction in the module is the first
+instruction. Therefore, to maintain the proper orientation of
+the OPSTART label (whose purpose is to identify where the code
+addressability occurs), the label is generated at the beginning
+of the module, before the first executable instruction, This
+means that any branch in the prologue (such as around the ID
+string), as well as the LR instruction that established the
+first code addressability register, occurs after the APSTART
+abel.
+
+This can be a potential problem.
+
+Any code that branches to the 3PSTART label must ensure that
+register 15 correctly contains the entry address to the module,
+because the addressability of the module is re-established when
+execution reaches the @PSTART label.
+
+To determine if you have a module with this problem:
+
+1. Check to see if the module references the OPSTART label
+outside the compiler-generated prologue by using the
+assembler cross-reference listing. If there are no
+references outside the prologue, then the module should not
+have a problem with the ENTREG change.
+
+2. If there are references outside the prologue, each has to be
+examined to ensure that they all use the label only for
+locating the address to be placed into the module's base
+register. These uses are acceptable and should not have any
+problem. But for any other reference, such as a branch
+target, the reference might be a problem. Each of these has
+to be examined and changed, as required, to convert the code
+to the PL7AS environment.
+
+3. If you can't determine all of the uses or are not sure what
+each does, then you can specify the NOENTREG option.
+NOENTREG prevents the compiler from establishing
+addressability by a LR instruction, and instead uses the
+BALR instruction sequence.
+
+5-14 PL/AS Transition Guide
+
+--- PAGE 14 (ocr) ---
+IBM Confidential
+
+In PL/AS, the RESPECIFY statement maintains a "use count" of the
+number of times a register variable is restricted. If the count
+is 1 or more, the register is restricted and not available to
+the compiler.
+
+In PL/S, the RESPECIFY statement operates like a switch setting;
+the RESTRICTED option sets the switch on and the UNRESTRICTED
+option sets the switch off. As a result, there can be any
+number of RESPECIFY statements in a PL/S program that specify a
+register RESTRICTED, but the first RESPECIFY statement that
+specifies the register UNRESTRICTED cancels all of the previous
+RESTRICTED specifications.
+
+When converting to PL/AS, check that all RESPECIFY statements
+that specify RESTRICTED for a register have a corresponding
+RESPECIFY statement that specifies UNRESTRICTED. Otherwise, the
+register remains in restricted status until the end of the
+procedure where the register is declared. In this case, the
+compiler might run out of registers when compiling the
+procedure.
+
+In PL/AS, you can use the cross-reference listing to identify
+where a register variable has been named in a RESPECIFY
+statement. In the cross-reference entry for the variable, R is
+prefixed to the line number each time the variable occurs ina
+
+RESPECIFY statement.
+
+By using this listing, you can check that each occurrence of the
+register name in a RESPECIFY statement that restricts the
+register is paired with a RESPECIFY statement that unrestricts
+the register.
+
+Then, as required, you can add any RESPECIFY statements to
+unrestrict the register where they are needed in the program.
+
+If a program needs a register restricted until the end of the
+procedure where the register is declared, you do not need to put
+a RESPECIFY statement at the end of the procedure to unrestrict
+the register. The compiler unrestricts all registers that are
+declared in a procedure at the end of the procedure.
+
+5-12 PL/AS Transition Guide
+
+--- PAGE 15 (ocr) ---
+IBM Confidential
+String Operations With Different Length Operands
+
+In PLZAS, the effect of using string operators with operands of
+different lengths is:
+
+1. The PL/AS compiler might produce additional code to perform
+the operation involved.
+
+2. This code can require more temporary string space in the
+dynamic storage area.
+
+Consider an example of an assignment statement with a source
+value with a different length than the receiver variable:
+
+DECLARE
+A CHAR(30),
+B CHAR(100);
+
+BO1:1) = ACL:J)5
+
+The assignment statement assigns the first J bytes of variable A
+to the first I bytes of variable B
+
+If J is greater than I, then A is truncated when assigned to B.
+If J is less than I, the value placed in B is padded to I bytes.
+
+However, the PL/S rules are not well defined when using
+different length operands. In PL/S, the assignment statement
+moved the first I bytes of A to B. This would be correct only
+if J is greater than or equal to I; if J is less than I, the
+result is wrong.
+
+In PL/AS, the variable A is first moved to a temporary area and
+extended to the maximum length that must be placed in B. is
+extended by padding without affecting the value of A and without
+special processing to handle different values of I (for example,
+the processing required if I is 1).
+
+PL/AS uses the maximum length involved in the assignment, and
+compares this value to the maximum length of the source
+expression. In the example, the maximum length of the
+assignment statement is 100 (the maximum length of B), and the
+maximum Length of the source expression is 30 (the maximum
+length of A).
+
+This means that a maximum of 30 bytes from A are placed ina
+maximum of 100 bytes of B. Because the length of the source
+expression is less than the maximum length of the receiver, a
+temporary area of 100 bytes is needed. This area is padded with
+blanks before the value of A is copied to the area.
+
+After padding, the first J bytes of A are copied into this area.
+Then the first I bytes are copied from this area to B
+
+Now consider the code sequence:
+
+DECLARE
+A CHAR(100),
+B CHAR(100);
+
+I = 103
+ved;
+BOL:1) = ACL#J)5
+The assignment statement specifies two string variables with
+
+different lengths (as viewed by the compiler, although they both
+have the same value in the example and cover the same 10 bytes).
+
+5-10 PL/AS Transition Guide
+
+--- PAGE 16 (ocr) ---
+IBM Confidential
+Summary
+
+In summary:
+
+1. Scope violations that exist in PL/S programs, even though
+detected and allowed by PL/S, do not work in PL/AS and have
+to be corrected, and
+
+2. Implicit variables should not be permitted in a PL/AS
+
+program. Using the NOIMPLICIT compiler option ensures that
+these problems are detected.
+
+5-8 PL/AS Transition Guide
+
+--- PAGE 17 (ocr) ---
+IBM Confidential
+EXPANDED NAME SCOPING
+
+"Name Scoping" in Chapter 2 describes the expanded PLZAS rules
+for recognizing variable names.
+
+This does not affect PL/S programs converted to PL/AS unless the
+PL’S programs do not follow the PL/S scope rules.
+
+Programs that violate the PL/’S scope rules do not have the same
+results under PL/AS, even though the PL/S-3 compiler detected
+and allowed the violation.
+
+To understand the impact of the expanded name scoping rules,
+consider a PL/S program converted to PL/AS that references a
+variable outside the scope of the variable.
+
+For example:
+
+A: PROCEDURE;
+CALL B;
+CALL Cs
+
+B: PROCEDURE;
+DECLARE.
+X FIXED INITIAL(O); 7% X is local to the procedure
+block B and can only be used
+within this block
+
+X= X41; 7* each time B is called X is
+incremented by 1
+
+END B;
+C: PROCEDURE;
+
+LTEST: IF X < 10 THEN... 7* this reference to X is
+outside of its scope
+
+END C3
+END A;
+
+This example has the following block structure:
+A: PROCEDURE;
+
+a B: PROCEDURE;
+END B;
+
+[_ C: PROCEDURE;
+END C;
+
+END A;
+
+5-6 PL/AS Transition Guide
+
+E74
+
+--- PAGE 18 (ocr) ---
+UNREFERENCED LABELS
+
+IBM Confidential
+
+PL/AS carries expression optimization across labels that: (1)
+are not referenced in the program, and (2) do not have the
+ABNORMAL attribute.
+
+This can affect PL/S programs that are converted to PL/AS if the
+programs have labels inserted in them to prevent the PL/S
+compiler from carrying expression information from one statement
+to the next. (See "Optimization Across Unreferenced Labels" in
+Chapter 2 for a complete description of this change.)
+
+When you convert PL/S programs to PL/AS, consider this change to
+ensure that the PL/AS compiler correctly optimizes the programs.
+
+To understand the effect of this change, you need to know how
+these labels were handled by the PL/S compiler.
+
+If a PL/S program contained a label that was not referenced, the
+compiler did not maintain expression information in registers
+across the label. The PL/AS compiler does maintain this
+information.
+
+This means that you should locate and examine every one of these
+abels.
+
+If the label is used to prevent the compiler from carrying the
+expression information across the label to the next statement,
+then the label must be declared with the ABNORMAL attribute or
+the label must be referenced.
+
+Locating Unreferenced Labels
+
+To determine if the label is not referenced: (1) examine the
+cross-reference and attribute listing the PL’S compiler
+produces, or (2) compile the program under PL/AS and check for
+the AKE040071 message that the PL/AS compiler produces to
+identify each unreferenced label.
+
+You must then examine the purpose of the label.
+
+Examining Unreferenced Labels
+
+If the unreferenced label is for documentation purposes only,
+then you need do nothing.
+
+But if the label is used to block the compiler's optimization of
+information in registers, you must declare the label with the
+ABNORMAL attribute.
+
+To determine if the label is intended to block optimization is
+not easy. Usually, these labels are on statements that follow
+CALL statements to routines that do not preserve the calling
+module's registers.
+
+At other times, these labels are the points in the program where
+some type of recovery for program or environment errors can
+occur.
+
+If the label follows a CALL statement, the chances are good that
+the situation of the called routine not saving registers is
+correct. In this case it is a safe assumption that the label
+should be declared as ABNORMAL.
+
+The other case (representing the recovery address) is harder to
+identify. It involves a knowledge of the program itself.
+
+Usually, the label is already referenced in the program, or is
+declared EXTERNAL. If the label is already used in the program,
+there is no problem because it is not an unreferenced label. If
+the label is declared EXTERNAL, the EXTERNAL attribute causes
+
+5-4 PL/AS Transition Guide
+
+--- PAGE 19 (ocr) ---
+ll.
+
+12.
+13.
+14.
+
+15.
+
+16.
+
+17.
+
+IBM Confidential
+
+Also, the source expression in an assignment statement
+cannot specify a null string when the receiver specifies
+a variable length.
+
+Does not allow the CODEREG and CODENUM options on the
+PROCEDURE statement for internal procedures. These options
+can only be used for the first (main) procedure.
+
+Does not use the ENTREG procedure option to set the first
+code addressability register (CODEREG) from the entry
+register. The prologue for the external procedure uses a
+BALR instruction, rather than a LR instruction, to establish
+addressability for the module.
+
+Does not allow the FOREVER option on the DO statement.
+
+Does not allow the RETCODE option on the CALL statement.
+Does not use the RESPECIFY statement to maintain a use count
+of the number of times a register variable is restricted. A
+RESPECIFY statement that specifies the UNRESTRICTED option
+immediately releases the register to the compiler
+
+regardless of the number of times previous RESPECIFY
+statements specified the RESTRICTED option.
+
+Does not allow duplicate variable names. Each name in a
+program must be unique.
+
+Does not allow the LIKE attribute on the DECLARE statement.
+
+Does not allow nested arrays (arrays of arrays).
+
+. Does not process structure items having an unknown size
+
+(items that specify CHARACTER(%), BIT(*), or _* for the
+dimension) as if they had an unknown size. The PL/S
+language rule applies, and the value returned by the LENGTH
+function might not return the correct size of the structure.
+
+Does not allow variable names with more than 8 characters or
+with an underscore (_) character.
+
+Does not allow BEGIN blocks, including the BEGIN statement.
+Does not allow the EXIT TO statement.
+
+Does not require the VALUERANGE attribute for a BASED LABEL
+or BASED ENTRY variable.
+
+Does not require the target for the GOTO statement to have
+the LABEL attribute.
+
+Does not require the target for the CALL statement to have
+the ENTRY attribute.
+
+Allows the PL/S-3 procedure option NODATAREG. The
+compiler-produced prologue follows the PL“S-3 format.
+
+5-2 PLZAS Transition Guide
+
+©
+
+--- PAGE 20 (ocr) ---
+IBM Confidential
+
+ENVIRONMENT (MVS,CMS,DOS) Option
+Code compiled under the ENVIRONMENT(MVS,CMS,DOS) compiler option
+follows the same rules and restrictions as specified for the
+ENVIRONMENTCMVS, DOS) option.
+
+ENVIRONMENT(MVS,VS,CMS,DOS) Option
+Code compiled under the ENVIRONMENT(MVS,VS,CMS,DOS) compiler
+option follows the same rules and restrictions as specified for
+the ENVIRONMENT(MVS,DOS) option.
+
+ENVIRONMENT(VS,CMS) Option
+Code compiled under the ENVIRONMENTCVS,CMS) compiler option
+follows the same rules and restrictions as specified for the
+ENVIRONMENT(MVS,CMS) option.
+
+ENVIRONMENT(VS,DOS) Option
+Code compiled under the ENVIRONMENT(VS,DOS) compiler option
+follows the same rules and restrictions as specified for the
+ENVIRONMENT(MVS,DOS) option.
+
+ENVIRONMENT(VS,CMS,DOS) Option
+Code compiled under the ENVIRONMENT(VS,CMS,DOS) compiler option
+follows the same rules and restrictions as specified for the
+ENVIRONMENT(MVS,DOS) option.
+
+ENVIRONMENT(CMS,DOS) Option
+Code compiled under the ENVIRONMENT(CMS,DOS) compiler option
+
+follows the same rules and restrictions as specified for the
+ENVIRONMENT(MVS, DOS) option.
+
+4-8 PL/AS Transition Guide
+
+--- PAGE 21 (ocr) ---
+IBM Confidential
+
+COMBINING ENVIRONMENT LEVELS
+
+On the ENVIRONMENT compiler option, you can specify combinations
+of system control program environments. When you specify
+multiple environments, the compiler generates assembler code
+that can operate in the specified environments.
+
+In certain cases, the compiler might prevent certain language
+functions from being used, or require that additional procedure
+options be specified. This requirement is necessary for the
+compiler to generate proper code.
+
+This table shows the levels allowed for ENVIRONMENT:
+
+MVS/7XA MVS VS CMS  VM/CP ° DOS
+
+MVS/XA = Y N N N N
+MVS Y = Y Y N Y
+VS N Y - Y N Y
+cMS N Y Y - N Y
+
+vM/CP N N N N - N
+Dos N Y Y Y N -
+
+Y - the combination is permitted.
+N - the combination is not permitted.
+
+The valid combinations of environment levels, which are
+described in the following topics, are:
+
+«©  ENVIRONMENTCMVS, MVS/XA)
+e ENVIRONMENTCMVS,VS)
+
+¢ — ENVIRONMENTCMVS,CMS)
+
+. ENVIRONMENT (MVS, DOS)
+
+e  ENVIRONMENTC(MVS,VS,CMS)
+¢ — ENVIRONMENTCMVS,VS, DOS)
+© — ENVIRONMENT(MVS,CMS, DOS)
+¢ — ENVIRONMENTCMVS,VS,CMS, DOS)
+e — ENVIRONMENTCVS,CMS)
+
+¢  ENVIRONMENTCVS, DOS)
+
+. ENVIRONMENT(VS, CMS, DOS)
+¢ — ENVIRONMENT(CMS, DOS)
+
+ENVIRONMENT(MVS,MVS/XA} Option
+
+4-6
+
+Code compiled under the ENVIRONMENTCMVS,MVS/XA) compiler option
+can execute under either the MVS/370 or MVS/XA control programs.
+The compiled code operates in 24-bit addressing mode under
+MVS/370, and, by default, in 24-bit addressing mode under
+MVS/XA.. Operation in 31-bit mode under MVS/XA can be obtained
+by specifying the AMODE override capability to the MVS7XA
+linkage editor.
+
+For programs with ENVIRONMENTCMVS,MVS/XA) and the REENTRANT
+procedure option specified, the compiler produces an SVC 120
+RU-format GETMAIN macro in the compiler-generated prologue code
+for acquiring the automatic storage area, and an SVC 120
+RU-format FREEMAIN macro in the compiler-generated epilogue code
+for releasing this storage.
+
+The PLAS addressing mode (AMODE), residency mode CRMODE), and
+read-only CSECT language options for MVS/XA CRSECT) cannot be
+specified for this environment.
+
+PL/AS Transition Guide
+
+--- PAGE 22 (ocr) ---
+IBM Confidential
+
+ENVIRONMENT COMPILER OPTION
+
+The ENVIRONMENT option defines the target system control program
+environment(s) under which the code compiled for the PL7AS
+program can execute.
+
+The PL7AS ENVIRONMENT compiler option replaces the PL/S-3
+MACHINE compiler option and the DOS procedure option.
+
+SYNTAX OF ENVIRONMENT
+
+ENVIRONMENT (MVS7XA)
+
+The syntax is:
+ENVIRONMENT ( level [ ,level ... 1)
+Default: ENVIRONMENT(VS)
+
+level
+the system control program environment(s) under which the
+generated assembler code can execute.
+
+The levels that can be specified are:
+
+. MVS/XA - the MVS control program operating under the
+System/370-Extended Architecture.
+
+° MVS - the MVS control program operating under the System/370
+architecture.
+
+. VS - the OS/VS1 or OS/VS2 (SVS or MVS) control program
+operating under the System/370 architecture.
+
+° CMS - the VM/CMS control program operating under the
+System/370 architecture.
+
+. vMz7cP - the VM7370-CP or VM/SP-CP control program operating
+under the System/370 architecture.
+
+° DOS - the DOS/VSE control program operating under the
+System/370-Virtual Storage Extended architecture.
+
+The ENVIRONMENT levels and combinations of levels are described
+in the following topics.
+
+Option
+
+Code compiled under the ENVIRONMENT (MVS/XA) compiler option can
+execute only under the MVS/XA control program.
+
+For programs with ENVIRONMENT(MVS/XA) and the REENTRANT
+procedure option specified, the compiler produces an SVC 120
+RU-format GETMAIN macro in the compiler-generated prologue code
+for acquiring the automatic storage area, and an SVC 120
+
+RU format FREEMAIN macro in the compiler-generated epilogue code
+for releasing this storage.
+
+Also, only those PL/AS built-in machine instructions that are
+part of the instruction set defined by the System/370-Extended
+Architecture can be used as built-in instructions.
+
+ENVIRONMENT(MVS) Option
+
+Code compiled under the ENVIRONMENT(MVS) compiler option can
+execute under MVS/370 or MVS/XA Cin 24-bit addressing mode).
+
+For programs with ENVIRONMENT(MVS) and the REENTRANT procedure
+option specified, the compiler produces an SVC 10 R-format
+GETMAIN macro in the compiler-generated prologue code for
+acquiring the automatic storage area, and an SVC 10 R-format
+FREEMAIN macro in the compiler-generated epilogue code for
+releasing this storage.
+
+4-4 PL/AS Transition Guide
+
+--- PAGE 23 (ocr) ---
+IBM Confidential
+
+MACRO COMPT 101
+
+The MACRO compiler option controls whether the macro facility
+processes the source program and also identifies the level of
+diagnostic messages that are acceptable in macro processing.
+
+Diagnostic messages with a higher level than the level specified
+for the MACRO compiler option cause the compiler to bypass the
+compile stage processing.
+
+The syntax of the MACRO compiler option is:
+
+MACRO C ¢
+
+where: I is informational
+Wis warning
+E is error
+S is severe error
+
+Default: MACROCW)
+
+For the default MACRO(W), if any error or severe error
+diagnostic messages are issued by the macro facility, the
+compile stage is not executed. If the compile stage is not
+executed, any formatting requested by the FORMAT(COMPILE) option
+
+is not done.
+
+4-2 PL/AS Transition Guide
+
+--- PAGE 24 (ocr) ---
+IBM Confidential
+
+In PL/AS, the macro facility also defines IKEPLS with a value of
+2 Which indicates that the language is at or above the PL/S-2
+evel.
+
+This allows all included code to continue testing this symbol
+and to work without change from the way it worked under PL/S.
+
+PL/AS does not provide any special symbol to identify that the
+language is at the PLAS level.
+
+Because of the differences in the data definition area in PL/AS,
+creating dual-level data declarations that exploit the PL/AS
+language (but which could be changed to operate correctly under
+PL/S by testing a special symbol) requires more effort than
+creating two separate copies of the data declarations, one
+oriented to PL/AS and the other to PL/S.
+
+3-2 PL/AS Transition Guide
+
+--- PAGE 25 (ocr) ---
+IBM Confidential
+
+ENHANCEMENTS TO THE RESPECIFY STATEMENT
+
+In PL/AS, the RESPECIFY statement maintains a "use count" of the
+number of times a register variable has been restricted. If the
+count is greater than 0, the register is considered restricted
+and not available to the compiler.
+
+Every RESPECIFY statement that specifies the RESTRICTED option
+for a register must have a corresponding RESPECIFY statement
+that specifies the UNRESTRICTED option. Otherwise, the register
+nengins restricted until the end of the procedure in which it is
+jeclared.
+
+The DECLARE statement RESTRICTED option for a register’ has the
+same effect (adds 1 to the use count) as the RESPECIFY statement
+with the RESTRICTED option appearing at the beginning of the
+procedure.
+
+For example:
+X: PROCEDURE;
+
+DECLARE
+REGO REGISTER(O);
+
+RESPECIFY
+REGO RESTRICTED;
+
+DO I= 1 TO 10;
+
+RESPECIFY
+REGO RESTRICTED;
+
+RESPECIFY
+REGO UNRESTRICTED;
+
+END;
+
+END X;
+
+In the example, the third RESPECIFY statement does not release
+the register to the compiler. Because two RESPECIFY statements
+restrict the register (setting the use count to 2) and precede
+the third RESPECIFY statement, the use count is only reduced by
+1 to 1. Therefore, the register remains restricted until the
+end of procedure X
+
+To ensure that the register is correctly released, another
+RESPECIFY statement is required. Where the RESPECIFY statement
+is placed depends on the requirements of the program. Most
+likely, it would be placed after the END statement that matches
+the DO statement.
+
+2-12 PL/ZAS Transition Guide
+
+--- PAGE 26 (ocr) ---
+IBM Confidential
+
+CHANGES TO PROCEDURE DEFAULT OPTIONS
+
+In PL/AS, the PROCEDURE statement options ENTREG and ID are the
+default options. Programs that _do not specify these options or
+their counter-options have the ENTREG and ID options forced.
+
+However, with this change there is a class of programs that
+might have a problem.
+
+These are programs that: (1) have one entry point, (2) are
+entered without having register 15 set to the address of the
+module, and (3) do not specify the NOENTREG option.
+
+These programs might not operate correctly because the compiler:
+(1) generates a branch at the beginning of the module using the
+address in register 15, or (2) loads the code base register from
+register 15, which gives incorrect addressability to the module.
+
+If a PL/AS-compiled module receives control because the caller
+branched to the module's entry point without setting register 15
+correctly, the module must specify the NOENTREG procedure
+option.
+
+Failure to set register 15 correctly can lead to a number of
+problems on entry to the module, for example:
+
+1. The module branches on register 15 on entry Cor soon
+thereafter), and branches to the wrong place.
+
+2. The module sets its first code base register from register
+15, and when it references storage, it fails due to a
+storage access violation.
+
+3. The module issues a GETMAIN macro with an invalid constant
+obtained from its static storage area, and having obtained a
+bad value, gets an ABEND or other storage allocation error.
+
+These are not all of the possible problems, only the most
+likely. Almost any error can occur, depending on how long the
+module executes before it uses the original value in register 15
+for a base register address.
+
+In summary, if a module is entered because its caller performed
+a branch to it but did not follow the standard linkage
+convention of placing the target address into register 15, the
+module is most likely going to fail. These modules must specify
+the NOENTREG option.
+
+2-10 PL/AS Transition Guide
+
+--- PAGE 27 (ocr) ---
+IBM Confidential
+
+Comparing Strings of Different Lengths
+
+In PL/7AS, a relational expression (one that involves a
+comparison operator <, >, =, <=, >=, or -=) can compare two
+strings of different lengths.
+
+In a comparison of different length operands, one or both of the
+operands are extended to the maximum length of the operation
+before the operation is performed.
+
+These rules are the same for the string operations (&, |, and
+&&) that have different length operands.
+
+However, there is another consideration.
+
+If one operand in a comparison is a simple string variable or
+value and the other operand involves a complex string operation,
+the comparison is made as if the values are bit items.
+Therefore, if padding of the simple operand is required, the
+padding is done with hex zeros ('00'X), not EBCDIC blanks.
+
+Consider the following example:
+
+DECLARE
+A CHAR(10),
+B CHAR(30),
+c CHAR(15);
+
+IF C€1:15) = CAC1:1I) & BC1:30)) THEN ...
+
+In this comparison, variable A is ANDed with variable B, and the
+result is compared to variable C. Because one of the operands
+uses _a string operator (&), the data type of the operand is bit
+Creflecting a Boolean result of the operation). The comparison,
+therefore, becomes a bit comparison. The second operand is
+evaluated using the bit representation of each character in each
+byte of the variable, and any padding required is done with hex
+zeros.
+
+Assignments With a Null Source Operand
+
+In PL/“AS, you can assign a null string value to a
+variable-length receiver.
+
+For example:
+DECLARE
+c CHAR(80);
+Ccl:I) = "8;
+
+The assignment statement in this example assigns a string of
+EBCDIC blank characters to the first I bytes of variable C.
+
+PL/AS Transition Guide
+
+--- PAGE 28 (ocr) ---
+IBM Confidential
+
+In this example, procedure B attempts to reference variable Y,
+which is defined in procedure C:
+
+A: PROCEDURE;
+
+DECLARE
+X FIXEDC31);
+
+B: PROCEDURE;
+
+END B;
+C: PROCEDURE;
+X= 15
+
+DECLARE
+Y FIXEDC31)3
+
+D: PROCEDURE;
+
+X= 2
+Y = 05
+
+E: PROCEDURE;
+
+x
+Y
+
+END E;
+END D;
+END C;
+END A;
+
+The reference in B to Y is a violation of the scope of Y. But
+because variable names can be duplicated, the reference in B to
+Y creates an implicit variable named Y.
+
+The implicit variable Y created in B causes:
+
+1. The compiler to recognize Y and terminate the compilation if
+the NOIMPLICIT compiler option is used, or
+
+2. Unpredictable results during the execution of the program
+Cif NOIMPLICIT is not used) because the variable Y is not
+Properly used.
+
+Avoid using variable names outside their defining contexts.
+
+Otherwise, implicit variables are created and result in
+unpredictable resilts.
+
+PL/AS Transition Guide
+
+--- PAGE 29 (ocr) ---
+IBM Confidential
+Therefore, if procedure A declared a variable X, X is defined in
+all of the procedures B, C, D, and E, and all of them can
+reference X as shown:
+A: PROCEDURE;
+DEI
+
+X FIXED(31);
+
+B: PROCEDURE;
+| xX = 0;
+END Bs
+
+C: PROCEDURE;
+xe 1s
+
+D: PROCEDURE;
+
+xX = 23
+
+E: PROCEDURE;
+[ x33
+END E;
+END Ds
+
+END C;
+END A;
+
+2-4 PL/AS Transition Guide
+
+--- PAGE 30 (ocr) ---
+Built-In Functions
+
+IBM Confidential
+
+PL/AS provides several new built-in functions:
+
+SYSPARM - obtains the character string specified on the
+compiler option SYSPARM
+
+SYSTIME - obtains the time-of-day of the compilation
+SYSDATE ~- obtains the Julian date of the compilation
+OFFSET - obtains the offset of an item in a structure
+AUTOSIZE - obtains the size of the dynamic area
+
+FIXED - processes an item as FIXED
+
+CHAR - processes an item as CHARACTER
+
+These built-in function names are not language keywords (except
+for FIXED and CHAR, which are also keywords on the DECLARE
+statement). These names are recognized as the corresponding
+built-in function except when the name is used:
+
+As a name on a PROCEDURE or ENTRY statement
+As a statement label
+In the DEFS option of the GENERATE statement
+
+As a name in the parameter list of a PROCEDURE or ENTRY
+statement
+
+In a DECLARE statement, except with the BUILTIN attribute.
+
+To avoid confusion and to provide for the possible future use of
+the built-in function, you should refrain from using any of
+these names as the name of a program variable.
+
+2-2 PLAS Transition Guide
+
+ce
+
+--- PAGE 31 (ocr) ---
+1-2 PL/AS Transition Guide
+
+IBM Confidential
+
+oo
+
+--- PAGE 32 (ocr) ---
+IBM Confidential
+
+Modules That Reference The OPSTART Compiler Prologue
+Label 5-14
+Macro Facility Considerations 5-15
+Use of LEAVE and ITERATE as Macro
+Use of DO as Macro Environment Var:
+Early Termination of the PL“AS Compilation Process 5-16
+Specifying the Target System Control Program 5-17
+
+Appendix A. Processing of String Operations With Different
+Length Operands A-1
+Assignment Operations A-2
+Case 1A - Fixed Length Operands of Different Lengths A-2
+Case 2A - Mixed Fixed Length and Variable Length
+Operands A-3
+Case 3A - Multiple Variable Length Operands A-5
+Comparison Operations A-7
+Case 1C - Fixed Length Operands of Different Lengths A-7
+Case 2C - Mixed Fixed Length and Variable Length
+Operands A-8
+Case 3C - Multiple Variable Length Operands A-9
+
+Index X-1
+
+x PL/AS Transition Guide
+
+--- PAGE 33 (ocr) ---
+IBM Confidential
+
+viii PL/AS Transition Guide
+
+--- PAGE 34 (ocr) ---
+vi
+
+PL/AS Transition Guide
+
+IBM Confidential
+
+ra
+
+--- PAGE 35 (ocr) ---
+IBM Confidential
+
+General
+Information
+
+2228-7050
+
+Transition
+Guide
+
+2228-7060
+Primer
+
+2228-7051
+
+Language
+Reference
+
+2Z28-7052
+
+Macro Facility
+Reference
+
+2228-7053
+
+Programmer's Messages Programming
+Guide Techniques
+
+2228-7054 2228-7055 2228-7056
+
+Figure 1-1. PL/AS Publications Library
+
+MVS/XA_PL/AS Publication
+
+The following publication contains MVS/XA information for PL/AS.
+
+*  PLZAS Support for MVS/Extended Architecture, 2228-7057 -
+describes the support provided in PL7AS for the MVS/Extended
+Architecture (MVS/XA) environment. This support allows
+PL/AS programs to operate under control of the MVS/XA
+control program in either 24- or 31-bit addressing mode.
+
+iv PL/AS Transition Guide
+
+--- PAGE 36 (ocr) ---
+This document contains proprietary information. All information
+contained herein shall be kept in confidence. None of this
+information shall be divulged to other than IBM employees
+authorized by the nature of their work to receive it, or
+individuals of organizations so authorized by IBM Corporation in
+accordance with existing policy regarding release of company
+information.
+
+Second Edition (January, 1987)
+
+This is a major revision of, and obsoletes, ZZ28-7056-0. See
+the Summary of Amendments following the Preface for a summary of
+the changes made to this manual. Technical changes or additions
+to the text and illustrations are indicated by a vertical line
+to the left of the change.
+
+This edition applies to Version 1 Release 2.0 of Programming
+Language/Advanced Systems (PL/AS).
+
+Changes are periodically made to the specifications herein; any
+changes will be reported in subsequent revisions or Technical
+Newsletters.
+
+A form for reader's comments is provided at the back of this
+publication. If the form has been removed, comments may be
+addressed to IBM Corporation, PL“AS Development, Department A31,
+Building 35-3, 740 New Circle Road, Lexington, Kentucky 40511.
+IBM may use or distribute whatever information you supply in any
+way it believes appropriate without incurring any obligation to
+you.
+
+(c) Copyright International Business Machines Corporation
+1983,1987
+
+IBM Confidential
+
+--- PAGE 37 (ocr) ---
+This document contains proprietary information. All information
+contained herein shall be kept in confidence. None of this
+information shall be divulged to other than IBM employees
+authorized by the nature of their work to receive it, or
+individuals of organizations so authorized by IBM Corporation in
+accordance with existing policy regarding release of company
+anformation.
+
+Second Edition (January, 1987)
+
+This is a major revision of, and obsoletes, ZZ28-7060-0. See
+the Summary of Amendments following the Preface for a summary of
+the changes made to this manual. Technical changes or additions
+to the text and illustrations are indicated by a vertical line
+to the left of the change.
+
+This edition applies to Version 1 Release 2.0 of Programming
+Language/Advanced Systems (PL/AS).
+
+Changes are periodically made to the specifications herein; any
+changes will be reported in subsequent revisions or Technical
+Newsletters.
+
+A form for reader's comments is provided at the back of this
+publication. If the form has been removed, comments may be
+addressed to IBM Corporation, PL/AS Development, Department A31,
+Building 35-3, 740 New Circle Road, Lexington, Kentucky 40511.
+IBM may use or distribute whatever information you supply in any
+way it believes appropriate without incurring any obligation to
+you.
+
+(ce) Copyright International Business Machines Corporation
+1983,1987
+
+IBM Confidential
+
+a

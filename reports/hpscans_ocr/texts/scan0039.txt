@@ -1,0 +1,345 @@
+
+
+--- PAGE 1 (ocr) ---
+6861 ‘SZ J9QUISAON
+I-SCO/EEB
+suoneiedQ $70
+
+b ANIT GHL NO DNISSIANSNVUL YOST CaNANONG SI HOTHAN
+BH.LIM SANNILNOD DNISSAQOUd ANI GNV ‘'TdH YO agound AdHLId
+A INIT JHL NO GALINSNVULL ONIAE ATLNAYINO SI HOIHM AWA AHL
+Re INVH Ad OL DNISSAOOUd ATA SASAVD GNVWIOO HSN'1d SHL HSATA
+
+“(NALSAS SHL WOUd GIAOWAY FG OL SI ANIT AHL YOA
+‘GQ. dnand FYLINA IHL LVL Saldloads "V1V) TIV Z00dSI Nd LAN WS CWA
+© 9pse GIdO UNd LAN WS CWA
+AI100dS GIANIT UAd LAN WS EWA
+
+‘WALSAS SH.L WOUd GAAOWSA Fa OL
+HL YOd AMA UVINOLLAVd FHL SaldIOadS) GITOOdS GIANT %UNd LAN WS TWA
+
+;; “MINIT AHL NO
+"@aSsdoOud AUV ATHL TNO WALSAS AHL WOW GAAOWAY 3d OL ANIT UVINOLILAVd
+
+V YOd SAMA AALLOWNI GaldIOdds SASNVO ANVWINOO dound AHL ADA
+(LNIUd SASSVIO TTV LAT THM + SSVT9 ) «ID GldO VLS LAN WS CWA
+Vv 19 ZO0dSI VLS LAN WS €WA
+X SSV1D GINNIT VLS LAN WS XWA
+(XINO SSHUCAV TYA.LUIA ANID) SHO ANIT LOTADSI V.LS LAN WS TWA
+XXXX NIT GDINIT UVLS LAN WS XWA
+“SASSVIO AO LAS GaldIOddS V dO SATA ONISSIOOUd NIOFA
+OL YNIT TALLOV UVINOLLUVd V ASAVD OL aso dd OSTV NVO LI ‘GaLVALLOV
+dd OL ANIT SALLOWNI CaldIOddS V ASAVD NVD CANVWIWOD LUV.LS SHL Lav.s
+Z00dSI Xd LAN WS EWA,
+GIANIT Xd LAN WS XWA
+ISMOTIO SV SI GNVWWOD SdxXd FHL JO LVWYOd aHL
+
+“WSIC WALSAS LAN AHL NO asd SW V NIBLIA GANIV.LNOD FUV
+HOIHM SANVINWOO LAN dO AONANOAS V SALNOTXA (NVNNOD OaXd FHL OAXA
+
+‘QTd AHL YOU WALLNAGI Ad OPYAWAN AHL SI artoods
+
+OVWdAdOO INVNGTE
+dldO (AIA NVX@) - WAILNACI ANIT YALOVAVHO LHDId OL ANO SI GDINIT
+
+SONVIAINOD LAN SAXOLVAAdO
+
+AdOD LAVACIA TINO ASN TVNAFLNI WAL
+
+--- PAGE 2 (ocr) ---
+IBM INTERNAL USE CNLY|DRAFT COPY
+
+VM 3705 LOAD PROCEDURES
+
+If a 3705 malfunctions and must be loaded while both systems are up, the following must be
+
+done.
+3705A
+
+«VMI FORCE NET,PYM (enter)
+M3 FORCE NET,PVM (enter)
+BLDVMI - Load 3705A -
+M1 NETWORK LOAD A03 AP3705 (enter)
+or (BUT NOT BOTH)
+BLDVM3 - Load 3705A
+M3 NETWORK LOAD A03 AP3705 (enter)
+AUTOLOG NET AND PVM on BLDVMI and BLDVM3
+VMI AUTOLOG NET (enter)
+VMI AUTOLOG PVM (enter)
+YM3 AUTOLOG NET (enter)
+M3 AUTOLOG PVM (enter)
+ENABLE TP LINES - ;
+VMI TPSTART (enter) Fs
+M2 TPSTART (enter)
+
+3705D
+
+VMI FORCE NET,PVM (enter)
+YM3 FORCE NET,PVM (enter)
+BLDVMI - Load 370SD -
+YM1 NETWORK LOAD 004 DP3705 (enter)
+or (BUT NOT BOTH)
+M3 NETWORK LOAD 004 DP3705 (enter)
+
+AUTOLOG NET AND PVM BLDVMI AND BLDVM3
+VM1 AUTOLOG NET (enter)
+VMI AUTOLOG PVM (enter)
+VM3 AUTOLOG NET (enter)
+VM3 AUTOLOG PVM (enter)
+
+ENABLE TP LINES -
+
+M1 TPSTART (enter)
+YM2 TPSTART (enter)
+
+vil FORCE NET,PVM (enter)
+3 FORCE NET,PYM (enter)
+- Load 3705H -
+KETWORK LOAD 002 HP3705 (enter)
+BUT NOT BOTH)
+KwORK LOAD 002 HP3705 (enter)
+NET AND PVM BLDVMI AND BLDVM3
+L0G NET (enter)
+DG PVM (enter)
+DG NET (enter)
+GP
+
+page 96
+
+ae
+
+--- PAGE 3 (ocr) ---
+IBM INTERNAL USE ONLY|DRAFT COPY
+
+STARTNG A READER
+sta 6le
+
+Press the END OF FILE key before you read the cards in. For other operator commands see
+manual : IBM VIRTUAL MACHINE FACILITY/370 OPERATORS GUIDE.
+
+page 94
+
+eee seenas
+
+--- PAGE 4 (ocr) ---
+IBM INTERNAL USE ONLY|DRAFT COPY
+
+VM PRINT
+
+NOTE: There is one 3203 printer in the Print Pool, address 6ll.
+
+PRINTER BUFFER LOAD
+
+3203 PRINTERS
+
+TN TRAIN 611
+
+LOADBUF 611 UCS TN v
+LOADBUF 611 FCB FCB8
+
+S A 3203 LOCATED IN BLG 911 ADDRR'
+D ENTER --- VM2 STARTPRT
+
+EES BFF. TO LOAD AND
+
+ON VM2 THERE I
+START THE PRINTE
+
+Printer 611 is on 2914A.
+
+--- PAGE 5 (ocr) ---
+IBM INTERNAL USE ONLY|DRAFT COPY
+
+VMx SPTAPE LOAD ADO RDR JOEUSER ALL SYSHOLD USERHOLD NOHOLD
+RUN
+
+Note: When the DUMP or LOAD operation
+
+is complete, be sure to
+
+vary the tape drive offline to the system and back online to BLDTAPE.
+vMn VARY OFF ADx
+VMn SM BLDTAPE VARY ADx ON
+
+When a user’s spool file(s) have been dumped from the system, it is
+important that the user be informed.
+
+é
+
+Page 90
+
+--- PAGE 6 (ocr) ---
+IBM INTERNAL USE ONLY|/DRAFT COPY
+
+that they have caused
+
+rtant that the user be made aware
+'s reoccurrence.
+
+It is impo!
+ake steps to prevent it’
+
+a problem so that they can ti
+
+page 88
+
+--- PAGE 7 (ocr) ---
+IBM INTERNAL USE ONLY|DRAFT COPY
+
+SPOOL M
+
+LS
+
+THE SYSTEM WILL SEND A MESSAGE TO THE, OPERATOR WHEN THE SPOOL
+FILES IS OVER 8000 FILES. (LIMIT IS 9900)
+
+IT WILL APPEAR ON THE SCREEN AS:
+From BLDVMX(SAFE) : *TIME TIME TIME SAFE263W: ***** SPOOL
+ALARM ****** (numder of files) *******
+
+IF YOU GET A SPOOL ALARM RUN A SPOOLCHK ON THE SYSTEM YOU GOT
+
+THE MESSAGE FROM...
+
+BROWSE THE FILE: SPOOL FILES TO SEE WHAT USER HAS THE MOST FILES.
+
+THE OPERATOR SHOULD ATTEMPT TO CONTACT ‘THE USERS WITH THE MOST FILES.
+THE USERS CAN EITHER PURGE THE FILES OR RECEIVE THE FILES.
+
+IF THERE ARE MANY USERS WHO HAVE LESS THAN 200 HUNDRED FILES THE
+OPERATOR SHOULD SEND A MESSAGE TO ALL USERS.
+
+SEE MESSAGE BELOW:
+
+VMx M ALL ** SPOOL ALARM ** BLDVMX HAS MORE THAN 8000 FILES. PLEASE
+PROCESS YOUR FILES.
+
+page 86
+
+--- PAGE 8 (ocr) ---
+IBM INTERNAL USE ONLY|DRAFT COPY
+
+SPT DUMP xxx RDR ALL SYSHOLD USERHOLD NOHOLD MODE 6250 PURGE
+
+h) Ona new tape, dump the print files. Enter the command:
+SPT DUMP xxx PRT ALL SYSHOLD USERHOLD NOHOLD MODE 6250 PURGE
+
+i) On the same tape used in step h,
+dump the punch files. Enter the command:
+
+SPT DUMP xxx PUN ALL SYSHOLD USERHOLD NOHOLD MODE 6250 PURGE
+
+j) Now dump your console log.
+
+Enter the command SP CONS CLOSE.
+
+To get this console file to tape, use
+
+the same tape that was used in step g and enter the command:
+
+SPT DUMP xxx RDR ALL SYSHOLD USERHOLD NOHOLD MODE 6250 PURGE
+
+NOTE: If at any time the message TAPE CAPACITY EXCEEDED is displayed,
+then the files dumped to that tape are not purged. First clear out some
+
+individual files and then try to dump
+
+those files again on a different tape.
+
+page. 84
+
+--- PAGE 9 (ocr) ---
+IBM INTERNAL USE ONLY|DRAFT COPY
+
+Try to contact the USER with the most records. See what the USER
+wants to do with the files. Receive or Purge or what?
+
+If you can’t contact the user, you can dump the files on tape.
+
+You can dump the Reader File on tape by the SPOOLID or CLASS.
+
+If the USER has many reader files instead of dumping by SPOOLID
+you dump by CLASS.
+
+To list the Reader File for a USER and get the CLASS -
+KEY Q R USERID AND ENTER
+
+QROPRI
+
+ORIGINID FILE CLASS RECORDS CPY HOLD
+RUSSELL 0900 A 0014301 002 NONE
+
+DAVE 1786 A 0854211 001 USER
+PATRICIA 3030 A 0076578 001 NONE
+
+You can change the CLASS on USER Reader Files to a CLASS that
+is already in the SYSTEM.
+QRCLY, this will list READER FILE in CLASS Y. If no CLASS Y
+ot READER FILES are in the SYSTEM, YOU CAN CHANGE the USER READER
+FILES to CLASS Y, If CLASS Y is in the SYSTEM try another CLASS.
+
+CHange USERID Reader CLass cl CLass c2
+CH opri rclacly
+
+If you read the USER FILES back in, after they are read
+in, change the READER FILES back to the original class.
+
+EE THE NEXT PAGES FOR HOW TO DUMP THE SPOOL FILES
+
+page 82
+
+--- PAGE 10 (ocr) ---
+IBM INTERNAL USE ONLY|DRAFT COPY
+
+If the problem is found to be a user with a large OPEN file (in excess
+of 1 million lines), the operator may have to force that userid, then
+purge that file.
+
+Be aware that any file over | million records may not fit on tape. First
+attempt to contact the user, then, unless that user has notified
+operations that they are expecting a file greater than | million records,
+PURGE the file in question. Document in turnover the userid, system,
+number of records in the file and time purged.
+
+page 80
+
+--- PAGE 11 (ocr) ---
+IBM INTERNAL USE ONLY|DRAFT COPY
+
+© Number of files
+
+© VM system dumped
+
+log will be available for all operators to
+
+reference. The operator must verify that the proper tape is loaded
+back onto the system. The tapes are used on a rotating basis, it
+may be possible for a user to request a tape number that no longer
+contains his files. Files would then be returned to the system.
+unnecessarily.
+
+Retention
+
+The tape(s) of reader files will be kept for a period of 15 days.
+
+After that time the tapes may be scratched, or after the files are
+
+dumped back into the system. The log must be updated and any labels on
+the tapes must be changed when a tape is overwritten.
+
+page 78
+
+vor
+
+--- PAGE 12 (ocr) ---
+IBM INTERNAL USE ONLY/DRAFT COPY
+
+log will be available for all operators to
+
+reference. The operator must verify that the proper tape is loaded
+back onto the system. The tapes are used on a rotating basis, it
+may be possible for a user to request a tape number that no longer
+contains his files. Files would then be returned to the system
+unnecessarily.
+
+page 76

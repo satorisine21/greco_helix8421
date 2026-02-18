@@ -1,0 +1,392 @@
+
+
+--- PAGE 1 (ocr) ---
+Operating Systems Competiveness
+
+SSS
+
+Distributed Systems Impact
+
+Ss. t
+Avallability Management
+Support
+
+Hardware Decentralized
+
+Production
+Decentralize :
+
+QBEr8)
+
+: AN
+Inetell = LAN® Tatereonnections
+
+af
+1992 1993 1994 1995 1996 1997 1998 1999
+Viable Fortune 1000 companies will have implemented by
+
+Figure 1. Computing in the 1990s. This figure represents and summarizes predictions for the
+evolution of computing environments in the 1990s.
+
+May 1991
+May 1991 OS1990S,22 : IBM Confidential .
+
+--- PAGE 2 (ocr) ---
+Operating Systems Competiveness
+
+From the Yankee Group,
+
+In a cost-constrained environment coupled with a
+cooler economy, non-technical management is
+tempted to be lured by vendors’ promises of cost
+savings associated with UNIX and RISC. However,
+there is no perfect solution. Before leaping, users
+must be sure to understand the degree of difficulty
+involved in moving both the data and the application
+from one platform and environment to another plat-
+form and environment. As the old philosopher said,
+‘If it sounds too good to be true, it probably is.’
+
+” YankeeWatch Computer Systems, UNIX Market Momentum: The Drive Toward Parity, 4:18, The
+Yankee Group, 20 October 1989.
+
+a
+May, 1991 08 19908.20 IBM Confidential .
+
+--- PAGE 3 (ocr) ---
+Operating Systems Competiveness
+
+Scenario for Systems Software in the 1990s
+
+Early-1990s
+
+No significant movement away
+..from traditional, centralized computing
+
+Mid-1990s
+
+Shift to decentralized network
+..when heterogeneous networking matures
+
+Open Systems & Portability will influence
+...but not be the primary driving factor
+
+May 1991 OS1990S.18
+
+IBM Confidential
+
+--- PAGE 4 (ocr) ---
+Operating Systems Competiveness
+Expectations for Systems Software in the 1990s
+
+Applications programmers will expect:
+¢ access to large portable common libraries containing
+
+* sophisticated CASE tools
+x reusable code
+
+¢ portability of their code
+* optional services (security, atomicity, recovery)
+¢ network topology insensitive applications
+
+¢ tools to make network management transparent
+
+Users will expect:
+¢ tailored portable environments which travel
+* consistent user interfaces which roll with technology
+e diverse, location transparent, remote services
+
+¢ continuous availability & integrity of all services
+..local and remote
+
+eee
+May 1991 0S1990S.16 . IBM Confidential
+
+--- PAGE 5 (ocr) ---
+Operating Systems Competiveness
+
+Decentralization
+
+Location and control of applications user-controlled
+
+Motivators include:
+
+¢ cost of centralized data processing staffs
+¢ complexity of large, centralized computers
+e systems reflecting organizational structure
+
+Movement from ‘glass house’ to
+Workstation — LAN — Centralized Data Server
+
+Distribution
+
+Specialized and general purpose computing nodes
+
+¢ communicating over high-speed busses
+® packaged in a single box
+¢ providing a single system image
+
+sw Se
+May 1991 OS1990S.14 IBM Confidential
+
+--- PAGE 6 (ocr) ---
+Operating Systems Competiveness
+
+Context for Systems Software in the 1990s
+
+Hardware Technology
+
+Continuation of current trends:
+e high-speed, high-bandwidth communication
+..through fiber optics & wireless networks
+
+e inexpensive memory and parallel execution
+
+May 1991 0S1990S.12 IBM Confidential
+
+--- PAGE 7 (ocr) ---
+Operating Systems Competiveness
+
+And, in 1989, still another academician wrote:
+
+The 1990s will be the decade of distributed systems.
+In distributed system, the user makes no distinction
+between local and remote operations. Programs do
+not necessarily execute on the workstation where the
+command to run them was given. There is one file
+system shared by all the users. Peripherals can: be
+shared. Processors can be allocated dynamically
+where the resource is needed most.’
+
+* S. J. Mullender, Introduction, chapter 1, pp. 4-5, in Sape J. Mullender, Distributed Systems, ACM
+Press & Addison-Wesley Publishing Company, 1989.
+
+“May 1991 0S1990S.10 IBM Confidential
+
+--- PAGE 8 (ocr) ---
+Operating Systems Competiveness
+
+Systems Software Environment
+
+In 1971, one academician wrote:
+
+The operating system is becoming a most important
+part of the software complex that accompanies a
+computer system, and the development of operating
+systems is a major investment on the part of the
+computer manufacturers. Amongst those not directly
+involved, the writing of operating systems is widely
+regarded as a black art and although papers on the
+subject are beginning to appear in the journals, they
+are mostly written for initiates. Much of the
+know-how exists as a verbal sub-culture in the pro-
+gramming world, and many of the techniques have
+probably been developed independently by several
+groups.’ *
+
+' D. W. Barron, Computer Operating Systems, p. vii, John Wiley & Sons, 1971.
+
+2 The author goes on to say “Lamport was once heard to say: ‘A distributed system is one that stops
+you from getting any work done when a machine you've never heard of crashes.”
+
+May 1991 OS1990S.8 IBM Confidential
+
+--- PAGE 9 (ocr) ---
+Operating Systems Competiveness
+————eeeeeeeeeeeesesesesesoeaeaenN
+
++777 ore
+May 1991 0S1990S.6 IBM Confidential
+
+--- PAGE 10 (ocr) ---
+Operating Systems Competiveness
+Definitions
+
+Systems Software
+the software delivered to a customer on which appli-
+cations can then be directly developed
+Systems Software Convergence
+the reduction of the number of unique interfaces
+across operating system environments
+Interoperability
+
+the ability and means by which unlike systems,
+systems software, and/or applications can communi-
+cate, exchange, and/or share data.
+
+Proprietary System
+
+a system with functions made available to program-
+mers & users which exploit hardware facilities not
+generally available on other vendors’ hardware and
+not subject to “standardization” by outside forces.
+
+Proprietary = Closed = “bad”
+
+eee
+May 1991 0S1990S.4 IBM Confidential
+
+--- PAGE 11 (ocr) ---
+Operating Systems Competiveness
+
+hh —_—_——_- Oss sos
+
+.
+May 1991 0S1990S.2 IBM Confidential
+
+--- PAGE 12 (ocr) ---
+tial
+
+\
+
+Operating Systems Competiveness
+
+OS1990S. xii
+
+IBM Confidential
+
+a
+
+--- PAGE 13 (ocr) ---
+Operating Systems Competiveness
+
+May 1991 OS1990S.x ‘JEM Confidential
+ba i 6
+
+--- PAGE 14 (ocr) ---
+Operating Systems Competiveness
+
+May 1991 0S1990S. viii IBM Confidential
+
+--- PAGE 15 (ocr) ---
+Operating Systems Competiveness
+
+oo OOoOoOmmvhnwrr——
+
+eee
+May 1991 0$1990S.vi IBM Confidential
+
+--- PAGE 16 (ocr) ---
+; Operating Systems Competiveness
+——
+
+Remote access sharing . 39
+E-Mail ..... 2.0... ee, . 40
+Security ......... . 40
+Communications 41
+
+Systems Connection : . 42
+
+Exchanging meaningful data ......... . B
+
+Starting Processes ..... tee 44
+Programming Methods . Lee eee e eben bebe eben 45
+Non-Programmable Terminals (NPTs). ce eee i . 46
+
+Systems Software Convergence
+
+Overview .................4..
+
+Convergence Definitions .......
+
+Pressures Promoting Convergence
+
+Pressures Opposing Convergence
+
+Alternative Levels as Targets for Convergence .....
+Levels 4 & 5 (Kernels & Hardware)
+Level 3 (Transformer)
+Level2(CPI) .........
+Level 1 (Subsystem) .
+Level 0 (Language & Environment) ............
+
+Exploration of Level 2 (CPI) Convergence
+POSIX ................
+‘CPI-OS’ Be eee eee
+Summary ..........0... 0. ....0.00...
+
+Exploration of Level 0 (Language & Environment) Convergence
+Portability 22 cece eee
+Systems Programming Languages Se eee ee
+Systems Programming Languages Futures
+
+Conclusion and Summary See
+
+Systems Software Interoperability
+
+Overview
+
+Pressures Promoting Interoperability
+Effect of Cost
+Industry Standards
+
+Pressures Opposing Interoperability
+
+Summary & Conclusions ©60|. ccceeet eet eeeeeee 73
+Summary . . 73
+Early 1990s . 74
+Mid-1990s . 15
+Late-1990s .... 76
+Through the 1990s ....... Se ee eee ee ee ee ene e ete teneees .... W7
+Conclusions ©... tenet ete tebe ees 78
+
+eee
+May 1991 0S1990S.iv IBM Confidential
+
+--- PAGE 17 (ocr) ---
+Operating Systems Competiveness
+
+oe
+May 1991 0S1990S. ii IBM Confidential
+
+--- PAGE 18 (ocr) ---
+Operating Systems Competiveness
+
+The SAA Design Council/SAA Structure Task Force:"
+
+..the changes that have taken place have relegated
+
+the general model of central computing to a thing of
+the past.
+
+The major question for the future is what the
+evolving distributed computing model will look like.
+
+Distributed computing is considerably more complex
+than central computing and the guiding principles
+and enabling structure upon which it is built are all
+that more important as a result.
+
+* 18M System Application Architecture System Structure, p. 3, IBM SAA Design Council / SAA Structure
+Task Force, April 1990.
+
+May 1991
+May 1991 0S1990S.26 IBM Confidential
+
+--- PAGE 19 (ocr) ---
+Operating Systems Competiveness
+
+Late-1990s
+
+Continuation of trends from mid-1990s
+
+Fully-distributed database, with
+¢ widely distributed autonomous sites,
+¢ any SQL query against the entire database
+
+Batch processing will continue on mainframes
+
+InfoCorp predictions are shown in Figure 3 on page 25.’
+
+¢ Total world wide computer vendor revenue
+doubles from 1990 to 1999
+
+e Large Systems’ share declines:
+
+38% (1990) + 34% (1994) + 29% (1999)
+e Midrange Systems’ share also declines
+¢ Microcomputers share increases
+
+* InfoCorp Large Systems Service, Vol. 1, Appendix D, 11 May 1990.
+
+May 1991 OS1990S.24 IBM Confidential

@@ -1,0 +1,5 @@
+ALGO Demo
+VAR risk = 3
+EVENT shock = 1
+BAR a -> b : 2
+BAR b -> c : 1.5

@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-02-14T10:32:18.644Z",
+  "profile": "archive_ibm_2026-02-14",
+  "roots": [
+    "C:\\Users\\Sator\\OneDrive\\Imports\\assuranceairmt@gmail.com - Google Drive",
+    "C:\\Users\\Sator\\OneDrive\\Pictures",
+    "D:\\",
+    "E:\" --profile archive_ibm_scanner_usb"
+  ],
+  "scannedFiles": 10189,
+  "writtenRows": 250,
+  "scannerPdf": 250,
+  "androidPhoto": 0,
+  "mediaOther": 0,
+  "hashedRows": 250,
+  "mode": "scanner",
+  "hashEnabled": true,
+  "csvPath": "C:\\Users\\Sator\\macro-maestro\\greco_helix8421\\archive_roundups\\archive_ibm_2026-02-14_2026-02-14T10-32-14.099Z.csv",
+  "duplicateHashGroups": 57,
+  "duplicateFiles": 132,
+  "duplicatesCsvPath": "C:\\Users\\Sator\\macro-maestro\\greco_helix8421\\archive_roundups\\archive_ibm_2026-02-14_2026-02-14T10-32-14.099Z.duplicates.csv"
+}

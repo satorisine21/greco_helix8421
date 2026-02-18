@@ -1,0 +1,14 @@
+[
+  {
+    "workflow": "Dry run",
+    "command": "act -n",
+    "success": true,
+    "timestamp": "2026-02-18T08:49:34.484Z"
+  },
+  {
+    "workflow": "greco-verify.yml",
+    "command": "act push -W .github\\workflows\\greco-verify.yml",
+    "success": true,
+    "timestamp": "2026-02-18T08:31:22.732Z"
+  }
+]

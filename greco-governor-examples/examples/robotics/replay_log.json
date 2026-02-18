@@ -1,0 +1,8 @@
+{
+  "proposal": "forward_step",
+  "verdict": "REJECT",
+  "reasons": [
+    "lock_violation_gate"
+  ],
+  "safe_action": "stop"
+}

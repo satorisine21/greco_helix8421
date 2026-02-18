@@ -1,0 +1,1869 @@
+
+
+--- PAGE 1 (ocr) ---
+30e
+
+488 0S/VS2 Debugging Handbook Volume 2
+
+Tae
+
+oresers
+
+163
+
+166
+
+168
+
+am
+
+174
+175
+
+TPE
+
+‘LENGTH
+
+(43) BITSTRINS = 1
+
+8)
+
+ae
+(FD
+
+SIGNED
+
+SIGNED
+
+‘A-ADDRESS
+
+CHARACTER
+
+Hex
+HEX
+
+NAHE
+
+JFCBFLG
+
+Fc a0:
+
+JFCBEXP
+
+sFceRvoz
+JFcoRvos
+JcoRVOG
+SFCBRVOS
+JFCBRVOS
+
+JFcBRVOT
+
+JFCBRVOS
+JFCBABST
+
+JFCBSENH
+
+JFCBORLH
+
+JrcavucT
+JFCBSPTN
+
+DESCRIPTION
+
+SPLIT (0S/VS1)
+FLAG BYTE
+(os/vs2)
+
+x°60" REQUEST
+DEQUEUE OF
+TAPE VOLUNE
+WHEN DEMOUNTED
+x40"
+EXPIRATION
+DATE SPECIFIED
+X'20"s 40K"
+RESERVED
+
+X10" 90°X"
+RESERVED
+
+X°00"» scx"
+RESERVED
+X°04"» CX"
+RESERVED
+
+X02" 4,01"
+RESERVED
+X°01"»9C°X*
+RESERVED
+
+RESERVED
+(os/vs2)
+PELATIVE
+ADDRESS OF
+FIRST TRACK TO
+BE ALLOCATED
+
+MAIN STORAGE
+ADORESS OF THE
+Fc FROM
+WHICH SPACE IS
+To BE
+SUBALLOCATED
+AVERAGE DATA
+BLOCK LENSTH
+VouUrte COUNT
+NUNBER OF
+TRACKS PER
+CYLINDER To BE
+USED BY THIS
+DATA SET KHEN
+epi ty ey) runes.
+
+--- PAGE 2 (ocr) ---
+@ rere AODT DD MATION
+Ho
+we pREvER
+TAINTAING ie
+fysure TO THE
+PROPER RESTS
+ferzont of 21S
+queue OF
+8}
+Teg npnoveet
+43 108
+
+erent CHAIN OF
+aay pea
+* THIS
+
+yer
+
+Tam) A-ADORESS
+
+1pIB
+
+OF FIRST JFCB
+EXTENSION
+BLOCK FOR
+VOLUME SERTAL
+NUMBERS OR TTR
+OF JFCB
+EXTENSION
+BLOCK FOR 3800
+
+152 (98) CHARACTER —3_-JFCBPOTY Pernary
+QUANTITY OF
+DIRECT ACCESS
+STORAGE
+
+REQUIRED
+
+152 (98) CHARACTER
+
+3 JFCRUNIT UNIT TYPE
+(EBCDIC) OF &
+DEVICE AT A
+REMOTE
+TERMINAL. THE
+FIRST THO
+CHARACTERS ARE
+RD (READER),
+PR (PRINTER)
+(OR PU PUNCH).
+THE THIRD
+CHARACTER IS A
+NUMBER FROM 1
+109
+155 (98) BITSTRINS = JFCeCTRT SPACE
+PARAMETERS
+JFCBSPAC x°co" BIT
+PATTERN FoR
+SPACE REQUESTS
+cee sees JFCBABS X'00" £8STR
+REQUEST
+X40" AVERAGE
+BLOCK LENGTH
+REQUEST
+JFCBTRK, X80" TRK
+REQUEST
+srcecyt x00" CYL
+REQUEST
+x#20" REQUEST
+IS FOR A MASS
+STORAGE VOLUME
+GROUP (HSVGP)
+Vouune
+JFcRSv29 X10" 01x"
+RESERVED
+JFCONTIE X*08" CONTIG
+Request
+Jenaxe X"04" rKIG
+Request
+JFCALX, x02" AUX
+REQUEST
+
+wee.
+
+see JFCBAVR
+
+sees JFcenscP
+
+FCB
+524 08/VS2 Debugging Handbook Volume 2
+
+--- PAGE 3 (ocr) ---
+OFFSETS TYPE LENGTH NAME
+
+0 (o StRUCTURE =O =TPIB
+
+(0) HEX 1 IPIBOPT
+
+IPTeMEM
+
+sees IPIBTASK
+
+sede eee IPTBREP
+
+IPIBPOST
+
+IPIBREL,
+
+IPIBHALT
+
+IPrBOTCR
+
+1PIB
+
+OPTIONS NEEDED
+BY DRIVERS FOR
+CHANNEL,
+‘SCHEDULER HEN
+PURGING THEIR
+QUEUES.
+
+"80" ASID
+PURGE MAS
+SPECIFIED
+x°40" TCB
+PURGE HAS
+SPECIFIED IF
+ASTD PURGE WAS
+Nor SPECIFIED
+x!20" RB PURGE
+‘SPECIFIED
+X10" POST THE
+ECBS RELATED
+10 THE 1/0
+REQUESTS THAT
+ARE PURGED
+X08" PURGE
+ONLY REQUESTS
+THAT ARE
+MARKED RELATED
+X'06" HALT 1/0
+REQUESTS 00
+NOT BUILD A
+CHAIN FOR
+RESTORE
+
+X"02" PURGE SO
+THAT 1/0
+REQUESTS MAY
+BE RESTORED TO
+WE
+ORTGINATING
+1B
+
+xPIB
+
+‘age 08/VS2 Debugging Handbook Volume 2
+
+--- PAGE 4 (ocr) ---
+TOSAPURG Ft)
+
+Teast © $5), Gosgorco 13
+rosa X04. Joserco 13 XV4F)
+wearm (3 508" roeored 13 X46!
+TOeATTsN 4 (20? TOseuPHE 13 X16)
+rosaTT oe (oe), 188 e 15 x60" END OF NORMAL
+sosanro Ss xeia?— TOSzOR not? PRINTER A108, Secnewr
+ose BXip) FOSINTE n HEN
+
+resp «14 x80" werosto 4 %,08" ENENT USES THE UCe pont
+
+yosce BA rstPe) YS fe) Ucs PaRameren SCMENT TF
+wpccnn 8 X40) rostvere 13 X14C 108 (6C) cians .
+
+reseed «20: X00) roves 4 *,08! acter w
+
+resech «(20 X11 weet X88) sFcucsI0 -
+wosece 30 X20) yosLos 2 xron" Th NANE OF THE
+yoscc3 Bo xrsot— 1OStB 90 (5A) 2 (70) BITSTR: UCS IMAGE To
+roses. a xia, Tam 3h (58) ane BE LOADED
+Fogcoas 33 148, Tosnmnc 13 78) vFCUCSOP
+
+roscyar 13 XAT. yesmmuca 13 X52" he OPERATION
+yosona «13: X69. yostrsiy 4 X02" . THE UES. The
+yoscpso «1S 150° yostiss x08" aFeexte To ee Lospeo.
+ween, «86 (58 wenere 1 08. x00" ree
+rosexey 89 (59) rogyorrs 68 x180" : EXTENSION
+roscrey, eg 08 Son 0 (30) PRESENT FoR
+Tecneys 89 108 yosvonc «13 XI 7ES vreroww 3800 Device
+yosexers 69 X102 *egouTso 4 08" x*40" Ucs
+1ecxer? 69 X71" Xoeopr 14 CED nace $5 To 8
+weserer? $20) OPTRA tr) , ure Lost tn" tue
+resesn 2 C18) Yosorrex 15 78" selene SVS Fou voor
+Yeecsuck 2 OS) Terath 06 56) . re X20" 90°K"
+Wecsme 26 CIA) yospatha 86 X20) VER Resenven
+Yoecrene 2 X02. Teepatus 6 20" x'10" ucs
+30sec eh kero TosPceN Go oF HAGE 15 70 6
+Tecuvev 87 (57) osPct 56 38) CFCBAL ERIFIED «
+stern 0 X\60) rosperes 52 (54) X*00" Fons
+TOSUEP sa rao TOSPCTHA Bo (54) a ARE TO BE
+igoev 7 XR roses, 8 5 FCFCBVR AUisHED
+
+Tocore 88 8) Tospeork 12 X102" x'06" FORKS
+yospuest =} 68, rosreey 12 6G) CONTROL BUFF
+yoso0r Yeon! OSPR ‘ ore trea) mice 25
+osu". as mas" Sheek 13 x40" cesves qoge verirres
+rosmer 80 (50? resprerD 4 XO oF 22" scx"
+rospvart 2 X80) yospatve SS casver Reserveo
+Weovint 2 188" rosrroe 3.3L P01" 4c°x"
+weaves 4 4 Worst M4 118, RESERVED
+
+Week (9 SC) yosersce 14 X20)
+
+1egeexa 100 (4) wererse «14 LOL"
+
+Tosere Be (54) woeeesea 36 (24)
+
+‘OSEPR 2034), osnssis 88 12)
+
+weemec 13 XiAl Wert 72 648)
+
+TOSEX Li Toganatt 2 X08.
+
+rere 8 XA. rosees 08
+
+weeerc 13 x4) weerere «2 X00
+
+wercnro | "OT rosmae 2 04"
+
+1058 3088
+
+522 0
+S/VS2 Debuaging He
+netbook Volume 2 FP
+
+--- PAGE 5 (ocr) ---
+Note: THIS BIT
+
+HUST BE ZERO
+
+TR DIE ADORESS
+
+ZERO
+
+4 TOSRST REAL ADDRESS
+OF REAL
+
+CHANNEL
+PROGRAM
+
+VIRTUAL ADDR
+
+(ae) A-ADDRESS
+
+4 TosvsT
+OF REAL CHRNL
+PROS
+
+7%
+
+DATA SET
+IDENTIFIER FOR
+
+PUNGE
+
+TOSRSSIE RESERVED
+
+1OSAFF CPU AFFINITY
+THDICATCR FOR
+GUARANTEED
+DEVICE PATH
+
+oa (54) HEX
+es (55) HEX
+
+2 1OSPATH PATH
+‘SPECIFICATION
+FOR GUAR-
+ANTEED DEVICE
+PATH OP SPE-
+CIFIC EXPOSURE
+REQUESTED
+
+a6 (56) HEX
+
+6 (56) HEX 1 ToscHN
+Leese OsGoP
+
+xeo*
+(GUARANTEED
+DEVICE PATH
+TOSEXP xiao" SPECIFIC
+EXPOSURE
+REQUESTED
+OSPATHE x!20" RESERVED
+TOSPATHS Helo! RESERVED
+
+equ x'OF*
+
+e7 (57) HEX 1 TOscUDEV cONTROL
+URET/DEVICE
+ADDRESS.
+unt. roscv x"FO" CONTROL
+UNIT
+eee OsDEv XVOF* DEVICE
+
+(59) HEX 1 TOSFHSK HODE SET/FILE
+
+ASK
+pRoTEcT KEY OF
+CHANNEL,
+PROGRAN
+
+e9 (59) HEX 1 TOSCKEY
+
+sere dee JFCPCINe
+
+FCB
+520
+
+FIRST BUFFES
+‘SEND "
+EMPTYING ton
+a
+BUFFERS. *
+THE ENO OF a
+a
+AFTER THE 7
+
+0S/VS2 Debuoging Handbook Volume 2
+
+--- PAGE 6 (ocr) ---
+TOSAPR x02"
+CUTERNATE PATH
+RETRY ACTIVE
+Must BE SET TO
+ZERO BY DRIVER
+OSRELSE Seon" STANo
+LONE RELEASE
+cH ISSUED BY
+
+108
+osoPT2 SECOND OPTION
+
+cr) HEX 1
+BYTE
+
+prt DEFINITIONS FOR TOSOPT2
+
+OSHTP 080! ELIGTOLE
+FOR SHOULDER
+
+ae
+
+rosoP2x Xi TF! RESERVED
+brTs
+(CURRENTLY
+UNUSED?
+
+GRIT CONTROL
+
+Je (10) A-ADDRESS
+BLOCK ADDRESS
+
+rosee
+
+10scc3 030"
+CONDITION COVE
+
+--- PAGE 7 (ocr) ---
+7 Toscsh BYTES
+BYTES OF CSW
+
+CCOHMAND
+
+a1 (15) HEX
+3 TOscSHCA
+‘ADDRESS
+
+(15) AADDRESS
+
+at
+
+cou STATUS
+eyTes
+
+YostaTus
+
+Device STATUS
+byte oF CoH
+CHANNEL STATUS
+BYTE
+
+1038
+
+Handbook Voluse &
+
+088
+ne sysz, DebUGSING
+
+--- PAGE 8 (ocr) ---
+sdee edd TOSOPXC "43" DUPLEXED
+1/0 REQUEST
+Was Nor
+STARTED
+BECAUSE OF A
+QUIESCED oR
+NOT READY
+DEVICE
+
+ee dee rOsINTC X'44" REQUEST
+kas,
+INTERCEPTED
+BE- CAUSE A
+PERMANENT
+ERROR OFCUR-
+REO THE LAST
+TINE THE
+DEVICE WAS
+useD.
+
+shee ay TOSABNC 45" 1/0
+REQUEST
+ASHORMALLY
+TERMINATED
+
+1088
+
+7088 476 O8/VS2 Debugging Handbook Volume 2
+
+so 2 JFCBUFST MAXIMUM BUFFER:
+Size
+
+loz (66) SIGNED 2 JFCBAXBF NUPOER OF
+INDEX BUFFERS
+(vsan
+
+104 (68) CHARACTER 8 JFCANSYN MODULE NAHE
+FOR SYNAD
+ROUTINE FoR
+vsan
+
+104 (68) SIGNED 2 JFCLRECL LOGICAL RECORD
+CeNSTH
+106 (6A) SIGNED 1 sFeNeP NUMDER OF
+
+CHANNEL
+Proceans.
+NUMBER OF READ
+OR KRITE
+REQUESTS WHICH
+MAY BE ISSUED
+PRIOR TOA
+CHECK. NUMBER
+OF 10b'S
+GENERATED.
+Chaxrrun
+NUMBER 18. 99.)
+NOTE GAM USES
+JFCBFTEK FOR
+THIS
+INFORMATION
+AND DOES KOT
+USE THrs FIELD
+
+AT ALL.
+
+wee
+518 Os/vse Debugging Handbook Volume 2 we
+
+--- PAGE 9 (ocr) ---
+CODE 3, pean
+xeoct 1
+ee TOSRKERR acs 1
+BEL
+TOSCTCNR xr02" CTC NO
+
+fever sLioweD
+ver Seat nse
+
+1 Weereoc = Tars avTe
+DOIcATES UAT
+Tee oF
+Srecrat
+seocessiNe 15
+Tore
+Feeroaveo 0
+fos cor
+ponexrs
+SSrncnmote 00s
+‘otraanerie
+usr Be SET TO
+Beko ey OriveR
+
+3 i) wx
+
+SPECIAL PROCESSING INDEXES ASSIGNED TO TOSPROG
+
+eometicg aesenveo *
+rosarcr Mio PE
+‘i :
+ro8at ATTENTION
+aru hee Puna
+Wow ites DAW
+Keuro ie" iro
+were He" SOR
+eee ce
+ecourseunarzon
+ano 130ceUs
+raver
+1 rosove IDENTIFICATION
+xioor SERVED
+oor aes
+sete rosrosio 20"
+uso Xo"
+ros MISCELLANEOUS
+fo ror 1/0 RE
+Casot Be
+ruse.
+Kepocriren
+Puweren
+Ge vrousre
+pares
+resco re" BP
+hee X08 Var
+Rorngo cba" VIAN
+Peetu x08" To
+Wecrip webs OUTER
+1098
+
+rose 474 0S/VS2 Debugging Handbook Volume 2
+
+FETCH IN
+
+APPENDAGE FOR
+
+Postine TAPE
+
+CRC NEEDED
+
+OASO PCI FETCH
+
+STOP FLAG
+rosex ee.
+
+LENGTHY NAME
+
+JPCCHAR
+
+JFCASA
+
+sFomac
+
+cettcees vFenoce
+
+101 (65) BITSTRING 1 _JFcoPTCD
+
+QSAM ~ BSAH - ePan
+
+iiaa vrcuvesP
+
+JFCALLON
+
+. JrcrcreT
+
+cerbicees JFcBcKPT
+
+JFcRsvie
+cored JFCREDUC
+
+sree
+
+516 OS/VS2 Debugging Handbook Volume 2
+
+DESCRIPTION
+
+TRUNCATED
+BLOCKS Of
+UNFILLED
+TRACKS ARE
+EMBEDDED IN
+THE DATA SET
+FOR VARTABLE
+LENGTH RECORD
+FoRtAT,
+SPAINED
+RECORDS.
+
+X*06" CONTROL
+CharacTER
+X09" 8
+AMERTCAN
+NATIONAL
+STANDARD (ASA)
+conTRoL.
+CHARACTER
+x02"
+MACHINE cove
+CONTROL
+character
+x00" NO
+conTRot.
+cuaracter
+OPTION CODES
+
+X'80" W HRITE
+VALIDITY CHECK
+X°40" U ALLOW
+A DATA CHECK
+CAUSED BY AN
+INVALID
+CHARACTER
+(2403 PRINTER
+kITH cs.
+FEATURE)
+x20" 6
+CHAINED
+SCHEDULING
+USING THE
+PRocRaM
+CONTROLLED
+INTERRUPTION
+X10" BYPASS
+EMBEDDED DoS
+CHECKPOINT
+RECORDS ON
+TAPE
+X08" ,0'X"
+RESERVED
+X'04" Z USE
+REDUCED ERROR
+RECOVERY
+
+PROCEDURE
+
+Cracuerze
+
+TAPE) (EXCP
+
+ALSO)
+
+Fee
+
+--- PAGE 10 (ocr) ---
+ross
+
+oso"
+
+BOTH BITS OFF,
+THE ERROR HAS
+BEEN
+comeecreo.
+x02" OOM
+MACRO REQUIRED
+
+1088
+
+472 OS/VS2 Debuoging Handbook Voluse 2
+
+(8) A-ADORESS
+
+4 109
+
+110SB
+
+ADDRESS OF
+Tose
+
+ay
+Bee at
+sett
+Tort
+Wal
+95 (5F) SIGNED 3
+
+95 (SF) chaRAcTER =
+95 (SF) CHARACTER =
+
+9% (60) CHARACTER 2
+
+98 (62) BITSTRING = 2
+
+98 (62) BITsTRING =
+
+Fee
+
+JFC200
+JrCs56
+
+JFcaoo
+
+JFC1600
+JFc6250
+JFCBABFS
+
+Jrcumner
+
+JFCTRKBL
+
+JFcDSORG
+
+JrcosRG1
+FCORGIS
+vFcoRGeS
+JFcORGOA
+JrcoRscx
+
+JFcoR6ca
+
+ents
+X°03" 7-TRACK
+200 BPI
+
+X43" 7-TRACK
+556 BPI
+
+X83" 7-TRACK
+AND 9-TRACK
+000 err
+X'C3"_9-TRACK
+1600 BI
+x03"
+
+6250 Ber
+TOTAL BUFFER
+SIZE FOR ALL
+VSAM BUFFERS
+‘SEARCH LIMIT
+(oan)
+RESERVED
+
+"TRACK
+
+DATA SET.
+‘OPENED FOR Hop
+IF aUTonaTic
+STEP RESTART
+WAS REQUESTED,
+TRACK BALANCE
+EXISTING WHEN
+THE DATA SET
+waS FIRST.
+OPENED DURING
+THE ORIGINAL
+EXECUTION OF
+THE CURRENT
+STEP
+
+DATA ser
+ORGANIZATION
+BEING USED
+BYTE 1 OF
+JFCDSORG
+X80" INDEXED
+SeQUENTrAL
+X°40" PHYSICAL,
+SEQUENTIAL
+X20" DIRECT
+X10" BTAN OR
+QTAtt LINE
+GROUP
+
+"08" ara
+DIRECT Access
+MESSAGE QUEUE
+
+rcs
+
+518 OS/VS2 Debugging Handbook Volume 2
+
+--- PAGE 11 (ocr) ---
+109
+
+09
+468 0S/VS2 Debugging Handbook Volume 2
+
+--- PAGE 12 (ocr) ---
+Funeth
+recessing of on 1/
+SF Ton®-1080-s99 replaces
+Slyervisor in previ
+
+y: The 10MB is used by * + the combination
+The TOMB 5, Sea by the O8V3 1/0
+
+DESCRIPTION
+
+stems to proc
+
+TH NAME
+oresers Ture (EMT "
+OFESETS rot
+
+ota) sraucTuRE
+
+(0) SIGNED
+
+oo) HEX
+
+="
+
+ae 2
+POINTER TO THE
+FIRST BUFC
+
+(4) SIGNED
+
+ry
+
+a
+pornter TO TH
+FIRST CPA
+
+rc) ra
+
+POINTER TO THE
+PLN
+
+“POINTER TO THE
+ans
+
+e
+POINTER TO THI
+@ TOMIGE TOE
+
+8
+
+(20) SIGNED
+
+(ae) SIGHED
+
+POINTER TO THE
+
+TONECBPT ree
+
+(ae) SioNeD
+
+POINTER TO THE
+
+@ Tonvst VIRTUAL
+SUBAREA LIST
+
+it
+nook OF CALI
+Yo RECEIVE
+CONTROL
+EoNPLETION OF
+$70 OPERATION
+(ZeRoeD FOR
+RECORD
+PANAGEMENT)
+
+(ac) SIGNED
+
+@ TOHPGAD
+
+(20) SIGNED
+
+Me
+. PoInTeR TO 1?
+4 TOMTOSB 1088
+
+JNTERNAL FLAGS
+
+(26) SIGNED
+
+J TOMFLAGS
+
+LAGS TO BE
+~ “ 2 ToHFL beset AFTER
+(ae) Hex v0
+10H
+\doook Volume @
+
+TOM 44 05/VS2 Debugging Han
+
+90
+
+92
+
+93
+
+JF
+
+RECCRD 15
+FRECEDED IN
+THE RECORD
+AREA BY THE
+ker.
+SUBSEQUENT
+SEGHENTS ARE
+AT AN OFFSET
+EQUAL TO THE
+Key Censti.
+eee JFCEXC X10"
+ExCHanse
+QUFFERING
+X08" pysante
+CuFFeRrNG
+JPCHIERT K'04"
+HIERARCHY 1
+MAIN STORAGE
+JFcoworo x02" D pounte
+KORO eouoARY
+JFCFHORD X02" F FULL
+WORD NOT A
+DOUBLE H0RD
+eouoaRy
+BUFFER LENGTH
+
+seeds JFcoWN
+
+(5A) sIcNED
+
+2 srceure
+
+(5c) eITSTRING ~~ 1 JrceROPT ERROR OPTION.
+DISPOSITION OF
+PERIANENT
+
+ERRORS TF USER
+RETURNS FROM A
+
+SYNCHRONOUS
+ERROR EXIT.
+casey
+sFcace x80" ACCEPT
+vresKe X"40" SKIP
+Jecaen, X20" aBxoRmAL,
+END oF Task
+wrcrorr X10" ON-LINE
+TERMINAL TEST
+(eran)
+JFcRsvo2 X08", ,c+x"
+RESERVED
+uFcRsvos X04" crx"
+RESEevED
+JFeRsvo4 X02" 40+x"
+RESERVED
+JFcRsvos X'01", scx?
+RESERVED
+
+(50) CHARACTER = 1 JrctRTey TAPE RECOROINS
+
+TECHNIQUE FoR
+7-TRACK TAPE
+
+ar
+512 osvvse Debugging Handbook Volume 2 °
+
+--- PAGE 13 (text) ---
+
+
+--- PAGE 14 (ocr) ---
+robe
+yoses1
+TOpes2
+TOBBCHAD
+roBs0an
+TORGKSPC
+YOOBPANC
+ToBBFAHN
+rospsanc
+TOBBSAHN
+TOBBTANF
+TossuFc
+TOBBUFF
+Toraus
+rosce
+Toscee
+Tosccn
+TOSCCKAD
+yoeccr
+roscce
+TODCesHe
+roscoe
+Toscecs
+TOBCFLGI
+TOSCHIL
+Toochnea
+ToBcrca.
+YoBcrKoP
+TOBCHDA
+ToscriocH
+TOBCNC
+Toocriopa
+ToocoNoP
+ToocoUNT
+TOBCPA
+roacrasy
+roscroce
+roocRrtc
+Toscsao
+yoecs81
+roscss2
+roscse3
+roBcs64
+yoecsas
+roscses
+105¢897
+yoecsrat
+ToRCSH
+TOSCSHSV
+onevcck
+TOBDATCH
+Toooayir
+
+33 (21)
+300
+34 (22)
+52 (34)
+28 (8)
+-8 X'08"
+-16(=10)
+-8 (-8)
+16¢-10)
+<8 (-8)
+28 1c)
+43 (30)
+50 x'04*
+28 X10"
+35 (23)
+8 x"a0"
+40 (28)
+40 (28)
+35 (23)
+36 (24)
+20 xtao"
+8 x'20"
+"2 Cc)
+=16(-10)
+46 X'or"
+80 (50)
+8 (-8)
+nie CED
+9)
+0 x*40"
+8 X'08"
+<4 (4)
+“13 (0)
+48 (30)
+64 (40)
+45 x"e0r
+26 Gc
+29 UD)
+13 x'ao"
+13 X*aoe
+13 x20"
+13 x19"
+13 x*08"
+13 x06"
+13 xvo2"
+13 x01"
+13 1D)
+2 09)
+49.1)
+
+0 x'ogt
+
+© X'80"
+en tee
+
+eammeen”
+TOBOPLB
+TOB0G40A,
+Tosogace
+TosDqPTR
+Yooostat
+TOSOTYPE
+rocoTYP2
+TOBOYNOF
+TOBECECC
+TOBECBFS
+TOBECBPT
+TOBENQUE
+TOBENT.
+ToBEGP
+TOBERCCH
+TOBERCT
+ToRERCTA
+TOBERINF
+TOBERRCT
+TOBERRTH
+TOBEXTEN
+Tonextse
+TOBFCHAD
+TORFCHNB
+TOBFCREX
+TosrDscK
+IOSFIRST
+TOOFLAGL
+TOBFLAGE
+TOQFLAGS
+TOSFLAGS
+roars
+TOBFLG
+TOSGOFOL
+Toosgece
+LOBHALT
+ORK
+ODE
+ToskHe
+Tostce
+Toarct
+TosINcAM,
+Tosroct
+TOBINUSE
+Tosrocsw
+TOSTOERR
+ToaJan
+TOSJESSr
+TOBKEYAD
+TOSKIRER
+rookt
+
+45
+-8
+
+JFCLOC
+
+sree ee JFCADDED
+
+JFC6o6
+
+JFCPOS
+
+X*30" DATA SET
+HAS Been
+Locareo
+
+x0C" NeW
+VOLUME HAS
+BEEN ADDED TO
+THE DATA SET
+X'02" DATA SET
+19 A MENBER OF
+A GENERATION
+DATA GROUP
+X01" DATA SET
+1S A MEMBER OF
+4 PARTITIONED
+DATA Ser
+
+THE FOLLOUTNG Four EXT SETTINGS ARE FROM AN OLD MAPPING HACR
+THESE FOUR WILL BE REMOVED IN A FUTURE RELEASE. USE THE
+
+FOREGOING SYMBOLS FOR JFCBINDI
+JFCBRLSE
+
+vFceLoct
+
+JFCBNEHY
+
+JFCBPMEN
+
+urea
+508 OS/VS2 Debuoging Henebock Volume 2
+
+x40" BITS 08
+1 EXTERNAL
+STORAGE
+RELEASE
+INDICATOR
+X10" BITS 2 &
+3 DATA SET HAS
+BEEN LocaTED
+X"06" BITS 4 &
+5 NEW VOLUME
+ADDED TO DATA
+SET
+
+X01" BITS 6 &
+7 DATA ser Is
+A MEMBER OF A
+Pas oR coG
+
+FCB
+
+--- PAGE 15 (text) ---
+
+
+--- PAGE 16 (ocr) ---
+AS Tune OPEN
+a8 Ineur.
+vFcourop X°40" TReay
+
+JFCOEFER "20" SET onty
+INA sree
+RECORDED IW 4
+DATA ser.
+DESCRIPTOR
+RECORD (DsoR)
+BY THE
+CHECKPOINT
+ROUTINE.
+INDICATES THay
+THE Data sep
+RELATED 10 THe
+2FC8 15 BEING
+PRocessep
+SEQUENTIALLY,
+AT THE
+CHECKPOINT, on
+4 VOLUME OTHER
+THAN THE
+VOLUME On
+keri
+PROCESSINg
+BEGAN IN THE
+CurrenT step,
+WHEN RESTART
+Occurs, THrs
+8IT Causes
+DEFERRED
+vouume
+MOUNTINS.
+He, JFCNRPS X20" USE By
+OPEN RouTrnes
+SET To
+INDICATE Thar
+THIS DATA Sey
+RESIOES ON 4
+NON-RPS
+DEVICE. Reser
+TO ZERO WHEN
+OPEN
+PROCESSING rs
+COMPLETED.
+x19"
+
+sed, JFeMoH
+
+DISPOSITION oF
+THIS DATA ser
+HAS BEEN
+CHANCED FROM
+100 TO ney,
+
+Jrce
+
+--- PAGE 17 (ocr) ---
+CURRENT STEP
+
+sSTEP
+228 (E4) SIGNED 1 sscest cuRReNT 370
+FIRST STEP 1S
+
+NUFSER 1.
+
+3 sscrsvos RESERVED
+
+229 (ES) HEX
+
+4 JSCBSECB ECB FoR
+COMMUNICATION
+
+BETHEEN MAIN
+STORAGE
+
+SUPERVISOR AND
+THE INITIATOR
+
+(£8) CHARACTER
+
+232
+
+gee (EC) BITSTRING — 1 JSCBOPTS
+
+ascRsvos
+Jscrsvos
+
+JSCBLONS
+
+OPTION
+SHITCHES.
+X"B0" 99C°X"
+RESERVED
+x140" 990K!
+RESERVED
+xr20" THE
+
+PARTITION
+ARNOT BE
+REDEFINED
+BECAUSE THE
+“308 OCCUPYING
+TT 1S DEFINED
+AS LONG
+RUNNING
+(0s/v51)
+
+ssc
+
+seb .
+532. 05/VS2 Debugging Handbook Volune =
+
+BLOCK LENGTH
+(SPECIFIED BY
+BUFOFF=L). IF
+0) THE OFFSET
+15 AS
+SPECIFIED IN
+THE REMAINING
+SEVEN BITS AND
+THE BUFFER
+OFFSET FIELD
+OF EACH BLOCK
+DOES KOT.
+CONTAIN. THE
+BLOCK LENGTH,
+
+68
+
+Fee
+
+(49) BITSTRING = 1 JFCFUNC FUNCTION
+
+TreTcaToRs ror
+THE. $525 CARD
+Puch
+(SPECIFIED BY
+The FUNC
+Pavan
+urcrncer tore
+INTERERET
+(rune Axo
+PRINT TKO
+Lives)
+urcrncen ——x'40"
+Sremncep —Xvao" une
+JrcrNcBH _X"10" M PRINT
+
+50% OS/VS2 Debugging Handbook Volume 2 me
+
+--- PAGE 18 (ocr) ---
+4 JFCBXDEV eve eee
+RETRIEVED FROM
+CATALOS FOR
+
+140 (OC) CHARACTER
+RECATALOG
+
+RESERVED
+
+(90) CHARACTER — 26
+4 SFCBXNAT ADDRESS OF
+NEXT JFCB
+
+144
+(AC) A-ADDRESS
+EXTENSION
+
+172
+
+sFcex
+
+530 0S/VS2 Debugging Handbook Volume 2
+
+sFcex
+
+vere
+
+SFChwR rT
+
+JFewoscg
+
+YFenocy
+
+JFepar
+
+3 sFceoscg
+
+--- PAGE 19 (ocr) ---
+SFCFRI
+JRCFUNC
+“UFCFRORD
+JFCGOS
+“Urcurer
+“JECHIERD
+vrerNo|
+JecrNOP
+“UFCINTVL
+“RCIPLTX
+SFCKEYLE
+UreurscT
+SrcLoc
+‘UrCLRECL
+drenac
+orcrast
+‘JFCHIXG
+FCTIOD
+‘Srcrone
+‘JFCIODEO
+JFCHOOER
+‘reHooN
+DrcrsveP
+UFeNce
+Drone
+“FCNOCB
+JrcNoscB
+UFCNEW
+DFCHL
+SFCNLREC
+UFcNoce
+“ECNOCON
+UrCKRPS:
+SFeNSL
+veces
+DretsserT
+“Srcouo
+SFCONE
+JrCONTIG
+“UFCOPEN
+UecoPrco
+JFCOPTS
+Srcorra
+SFCORGAN
+‘UFcoRCa
+
+FCB
+
+8
+68
+89
+86
+89
+89
+
+101
+78
+
+uz
+4“
+
+93
+5
+8%
+104
+100
+ior
+155
+87
+93
+3
+3
+7B
+160
+108
+3
+52
+52
+87
+66
+62
+100
+3
+7
+66
+107
+52
+07
+93
+155,
+77
+10d
+ior
+tor
+99
+98
+
+x20"
+(aa)
+xvol
+x02"
+x'8@"
+xr06"
+x10"
+x80"
+(70)
+oo
+(50)
+(SF)
+xe30"
+(63)
+xr02"
+x20"
+xr04"
+x80"
+(50)
+x20"
+x10"
+x10"
+(ec)
+(6A)
+x03"
+x02"
+x04
+C0"
+xrolt
+Ge)
+x*00"
+x80"
+x'20"
+x08"
+(68)
+x08
+40"
+xrol"
+x'08"
+OF?
+(65)
+xrol!
+x08"
+xr08"
+708"
+
+Jee
+Dececrne
+JFGPCIRI
+Dececrre
+UFGRCIXL
+Decrerxe
+vrcrDs:
+DecpRTsP
+Srorcrn
+‘UFCRCTLG
+DrcRECRH
+JreRECY
+‘UrCREDUC
+JRCREL,
+UFCREORS
+DrcREQ|
+UrcRESRY
+JECRFB
+“FCRFO
+SFCRFS:
+‘FCRKP
+“UrCRLSE
+“UrcROUKO
+JECRAID
+Urcesvo2
+JFCRSVOS
+UrcRsves
+JecRSvOs
+“UFcRSVO6
+JecRSVO7
+UrcRsvi3
+Jrersvis
+‘Dresvie
+Srcesvi7
+drensvi8
+‘JrcRsvi9
+Drcrsv2o
+urcrsve!
+Jrersvez
+reRsves
+Jrersves
+ecrsv27
+DreRsv29
+Urcrsv31
+reRsv32
+
+oon
+107
+107
+107
+107 X"80°
+107 x'40"
+86 X'01"
+95 (50)
+100 x"EO"
+78 x01"
+100 (64)
+113 x'04"
+101 x!06"
+yo1 x*o1"
+101
+
+a7
+108
+100
+100
+100
+108
+8
+155
+158,
+9%
+4
+92
+92
+3
+3
+”
+99
+9
+aor
+11
+10
+10
+101
+101
+11g x'20"
+112 xt02"
+12 x‘o1"
+155 x'10"
+63 x‘01"
+93 x'01"
+
+528 0S/VS2 Debugging Handbook Volume
+
+FCB
+
+48 (30) A-aooress,
+
+4 JESSASTA
+
+Tn TTON:
+
+s00Ress
+suesysren
+ALLocATION
+SEQUENCE Taste
+
+--- PAGE 20 (ocr) ---
+Jerson
+e° Seresur
+! JeTess
+¢ Serser
+wee scrsokay
+JCrsHeB,
+SCT SH
+wctsesys
+weTseay
+scrssp
+ScTsstp
+JTSTaTe
+JeTStepg
+ersten
+erstiop
+JCTSWss
+eTs¥ScK
+Jcruser
+SCTV01sq
+scTwtop
+JCTKaARHS
+
+87 xr0g"
+8 (56)
+87 (53)
+52 (36)
+
+45 (2c)
+95 (sr)
+116 xg90
+152 (93)
+157 (99)
+12 (79)
+U6 (74)
+2 x04
+£6 XrGge
+58 (69)
+16 x19.
+87 xrage
+160 tao)
+110 (éey
+W72 tac)
+86 x'aor
+
+--- PAGE 21 (ocr) ---
+STape eS WARM
+START HESsace
+INTT=Josnatie
+38 To be
+SUPPRESSED FoR
+THIS Jos sey.
+8y TeFvHN
+Tesrep By
+TEFSO305 H314q
+CTPEREH, PERFORM speceg,
+OH J08 caro
+erBLp O-PLP ATLL Be.
+TREATED 45 NU
+2-8LP WELL BE
+TREATED As
+BYPASS Laser
+PROCESSrng
+RESERVED M3144
+LENGTH oF
+CHECKPOINT 1p
+
+CANCELLATION
+CONTROL STATUS,
+
+140° (8c) Unoun 3 versimre 208 TINE LInty
+
+143 (8F) wacnonn 3 cranes STEP staat
+TINE OF pay‘)
+
+146 (92) cranny 3 sersnesr 08 starr |
+TINE OF Day )
+(95) Unewouy 208 START Dare
+
+(9C) unions
+90) Unsnona
+
+ver
+
+--- PAGE 22 (ocr) ---
+ver
+
+--- PAGE 23 (ocr) ---
+(54) A-avoness
+
+SAVED channed
+SEARCH HooULe
+
+TABLE entay
+A00RESS,
+
+(58) A-avoRess "7 IRTNSRS
+
+(SC) a-avoress
+
+(60) A-a0nesS
+
+Test
+SchEOULarirry
+PAVE AREA
+
+SAVED Lon aooR
+FOR CHAN RSsRy
+
+(78) a-aooREss
+
+(20) a-acoRess
+rio
+
+IRTRSVOR RESERVED
+wee Tere 128 extey
+CeNoTH
+
+arr
+
+--- PAGE 24 (ocr) ---
+aRr

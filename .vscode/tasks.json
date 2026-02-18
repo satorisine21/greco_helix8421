@@ -1,15 +1,38 @@
-{
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"type": "npm",
-			"script": "start",
-			"path": "recoarmour21",
-			"problemMatcher": [
-				"$gulp-tsc"
-			],
-			"label": "npm: start - recoarmour21",
-			"detail": "next start"
-		}
-	]
+﻿{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "shell",
+      "label": "greco: material loop (skip harvest)",
+      "command": "powershell -ExecutionPolicy Bypass -File .\\scripts\\run-full-consolidation.ps1 -SkipHarvest",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "type": "shell",
+      "label": "greco: export release packet (fast)",
+      "command": "powershell -ExecutionPolicy Bypass -File .\\scripts\\export-release-packet.ps1 -SkipHarvest -SkipTests -RetainCount 3",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "type": "npm",
+      "script": "start",
+      "path": "grecoarmour21",
+      "problemMatcher": [
+        "$gulp-tsc"
+      ],
+      "label": "npm: start - grecoarmour21",
+      "detail": "next start"
+    },
+    {
+      "type": "npm",
+      "script": "build",
+      "path": "grecoarmour21",
+      "group": "build",
+      "problemMatcher": [],
+      "label": "npm: build - grecoarmour21",
+      "detail": "next build"
+    }
+  ]
 }

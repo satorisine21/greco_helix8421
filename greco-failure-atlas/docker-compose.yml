@@ -1,0 +1,9 @@
+﻿services:
+  greco-failure-atlas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: greco-failure-atlas
+    volumes:
+      - ./output:/app/output
+    command: ["python", "/app/atlas.py", "--all", "--gbv", "/app/examples/ra1990_style.gbv", "--out", "/app/output/atlas_report.json"]

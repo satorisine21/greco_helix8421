@@ -1,0 +1,309 @@
+
+
+--- PAGE 1 (ocr) ---
+Defining text alignment
+
+190 User's Guide
+
+When you have started recording your macro your are ready to define your text
+alignment. This procedure uses the Justification pull-down menu from the Text
+
+menu. After completing this procedure you will have defined your text align-
+ment.
+
+1. Press Shift—F5. The Text menu appears.
+
+2. Select Justification from the The Justification pull-down menu appears.
+Text menu,
+
+3. Select Bottom Left from the The new text justification value appears on the
+Justification pull-down menu. Text menu.
+
+1BM CAD
+=== Text ===
+
+View: Macro Magn:
+
+Text Width
+0.150
+
+Text Height
+0.20
+Text Rotation
+0.0
+Text Slant
+Justification 0.0
+Text Font
+Bottom Left DRAFTING
+Bottom Center
+Bottom Right Line Spacing
+Center Left 0.250
+Center Center
+Center Rignt Justification
+Top Left BOTTOM LEFT
+
+Top Center
+Top Right
+
+Text Tabs
+
+--- PAGE 2 (ocr) ---
+to the AUTOEXEC.MAC. AUTOEXEC.MAC is located in the WORKING subdirec-
+tory.
+
+188 User's Guide
+
+--- PAGE 3 (ocr) ---
+186 User's Guide
+
+Key syntax Key combination
+130 ASSIGN_TO } -Last | Alt -
+r 23 ASSIGN_TO | Int | Alt!
+[30 ASSIGN_TO | Attach | AltA
+32 ASSIGN_TO | Dimens LINEAR | AltD
+35 ASSIGN_TO | TOGGLE-HILITE | AltH
+38 ASSIGN_TO | Last | AltL
+44 ASSIGN_TO | Zoom REDRAW | AltZ
+46 ASSIGN_TO | Arc CENTER-BASED } AltC
+50 ASSIGN_TO | Attach Midpt | Alt M
+
+--- PAGE 4 (ocr) ---
+A macro might contain the following lines:
+
+Oraw
+
+Text
+
+"1,1" XY-INPUT
+
+"Locate Text" TEXT-INPUT
+
+"Bottom line" TEXT-INPUT
+
+Line
+
+PROMPT:
+
+"Choose both endpoints of the line " MACPROMPT
+SUSPEND-MACRO
+
+SUSPEND-MACRO
+
+If you see a line in quotation marks followed by either TEXT-INPUT or
+MACPROMPT, it is safe to modify text within those quotation marks. this line
+appears on the macro prompt line. If your macro contains prompts or text
+enclosed within quotation marks, and you decide to change a prompt or other
+text, you have two choices. You can repeat the necessary steps to recreate the
+macro or you can simply edit the macro file. Editing the file saves you consider-
+able work.
+
+Summary of rules for editing macros
+
+When editing a macro it is advisable to take several precautions:
+
+* Copy any macro file before editing it. This way if you change the macro and
+it fails, you still have a working copy.
+
+* Do not add or delete entire lines of the file. Adding or deleting entire lines
+can cause problems for commands already in the file.
+
+IBM CAD considers each line of text a shape and removing a line disrupts
+the counting sequence of geometric objects.
+
+* Modify only text within quotation marks. You can modify text, prompts, and
+numeric data in quotation marks without incurring any problems. Any other
+words in the file are probably commands for IBM CAD. If you change any of
+these commands, you modify how the macro works. Unless you are certain
+the commands can be changed you risk a failed macro.
+
++ Always test a macro after modifying it.
+
+* Save your drawings before using a newly modified macro on them.
+
+Function keys
+
+184 User's Guide
+
+With IBM CAD, keyboard keys or mouse buttons may be assigned functions at
+the user’s discretion. IBM CAD provides, as a default, a predefined set of func-
+tion keys. The user has the option to change these key assignments or to add
+keys to perform other functions. Function keys (Fkeys) provide the advantage of
+selecting IBM CAD commands or macros even quicker through using assigned
+keys on the keyboard or input device.
+
+The AUTOEXEC.MAC supplied with IBM CAD has a command that calls
+FKEYS.MAC, which contains the function keys being used and their designed
+
+--- PAGE 5 (ocr) ---
+Playing macros
+
+When you have recorded your own macro, you are ready to play it back. This
+procedure uses the Play Macro command to play a macro. After completing this
+procedure you will have played a macro.
+
+Action
+1. Press F3.
+
+2. Select Play Macro.
+
+3, Select LIST MACROS from the
+message line.
+
+4. Select a macro from the list.
+
+Comments
+The Main menu appears.
+
+A message appears telling you to enter the
+macro name. You can either select LIST MACRO
+or type the macro name.
+
+A list of available macros is displayed in the
+upper left corner of the drawing area. It includes
+macros provided with IBM CAD as well as any
+macros you may have created.
+
+After you select one, the specified macro begins
+Playback.
+
+Editing a macro file
+
+If you are using the default directories, the file you create while recording a
+macro is placed in the C:\IBM CAD\MACROS and can be edited with an ASCII
+
+editor.
+
+Macros keep track of geometry and individual lines of text by ordinal numbers.
+
+Common problems in macros
+Problems occur when:
+
+* You add or delete lines in the macro file.
+
+* The macro’s procedures are contradictory to its data.
+
+* You use commands capable of creating a varied number of geometrical
+
+objects.
+
+* You use commands capable of creating a varied number of points.
+
+* You use input that can contradict the macro’s Operating assumptions.
+
+Design input carefully
+
+The macro commands and the macro data can become displaced from each
+other. The most common cause for this is a command that generates varied
+numbers of geometrical objects and points.
+
+For example, suppose you create a macro using the REPEAT option of the Copy
+command. You suspend the macro at the point you enter the number of copies
+to create. To continue recording the macro, you enter 5 for the number of
+Copies. You then select the Xhatch command and select the fifth shape.
+
+182 User's Guide
+
+--- PAGE 6 (ocr) ---
+Suspending a macro for user input
+
+180
+
+User's Guide
+
+When you have created a user prompt, you are ready to suspend the macro for
+user input. This procedure uses the Shift—F10 key combination. The Macro
+Suspend command tells the macro to pause during playback so that it can
+receive user input before continuing. After completing this procedure your
+macro will have a macro suspend added to its sequence.
+
+Action Comments
+
+1. Select a command requiring
+data input.
+
+2. Press Shift—F10. A Macro Suspend is added to the macro.
+
+3. Enter the information the user
+needs to successfully continue
+using the macro.
+
+4. Continue recording your macro. When the macro plays back it stops at the Macro
+Suspend and waits until you enter something.
+The macro then uses whatever you enter for the
+command that needs input.
+
+For example, you might also use Macro Suspend as one step in drawing a circle.
+While recording a macro:
+
+Action Comments
+
+1. Select Arc from the Draw menu. _The options for the Arc command appear on the
+message line. A message appears telling you to
+locate the center point of the circle.
+
+2. Locate the center point of the
+
+circle,
+
+3. Press Shift—F10 SUSPENDED appears on the Macro prompt line.
+Using Macro Suspend lets you create a macro
+where the future use may determine the size of
+the circle at the time of playback.
+
+4. Enter a radius for the circle. Continue recording the macro.
+
+When the macro plays back, it suspends immediately after locating the center
+point of the circle. You can then locate the radius point for the circle. While
+recording the macro you press Shift—F10 to indicate when a choice should be
+made. SUSPENDED then appears at the top of the screen. Select a point or
+geometry or supply any information the command requires.
+
+Selecting Macro Suspend affects both how you record a macro and how it plays
+back. If a macro suspends for selection of a point, you can select the suboptions
+Int, Attach, Last, -Last, Midpt, and Mult. Once the suboption is selected the
+macro automatically resumes playback.
+
+--- PAGE 7 (ocr) ---
+Recording macros
+
+Writing prompts
+
+178 User's Guide
+
+Recording a macro is similar to drawing in IBM CAD. You create and modify
+geometry and work with a drawing just as you normally do. The only difference
+is that you start the drawing session with the Record Macro command. All steps
+are then recorded and can be repeated later in a different drawing.
+
+When you have a general understanding of how macros work, you are ready to
+record one of your own. This procedure uses the Record Macro command to
+begin recording your macro. After completing this procedure you will have
+recorded and saved your macro.
+
+Action Comments
+1. Select Record Macro from the This lets you begin recording a macro.
+Main menu.
+2. Type the macro name. You can enter a new name, or select the name of
+
+a previously stored macro that you want to over-
+write by selecting LIST MACROS from the
+
+message line.
+
+3. Create your drawing. The only difference between your drawing steps
+when recording a macro is that the steps are
+recorded.
+
+4, Press F3. The Main menu appears.
+
+5. Select End Macro from the Main The macro is saved in a permanent file.
+menu.
+
+Make sure prompts are coherent. Explain why the macro has suspended and
+specify exactly what input is needed to continue. For example, use “Enter the
+bolt length,” instead of “Enter the number.”
+
+Note: One restriction limits the timing of a prompt in a macro; you cannot insert
+a prompt at a point where a command is waiting for keyboard input. The
+command cannot distinguish your prompt from input. Put the prompt
+before the command asking for input.

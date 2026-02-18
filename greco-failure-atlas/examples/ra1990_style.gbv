@@ -1,0 +1,14 @@
+﻿# RA-style BAR/VAR experiment
+ALGO RA1990_Fortran_Offshoot
+VAR risk = 3.7
+VAR latency = 1.8
+VAR validation = 0.9
+EVENT stock_shock = 1
+EVENT graph_spike = 1
+EVENT correction = 1
+BAR source_feed -> evaluator : 2.4
+BAR evaluator -> graph_core : 3.1
+BAR graph_core -> var_engine : 2.8
+BAR var_engine -> decision : 3.6
+BAR decision -> correction_bus : 2.0
+BAR correction_bus -> evaluator : 1.7

@@ -1,0 +1,70 @@
+
+
+--- PAGE 1 (ocr) ---
+2.
+3.
+4.
+
+5.
+
+At the four-quadrant startup screen, select the IBM
+DOS quadrant. The Main Menu is displayed.
+
+Select "Command Prompt". The DOS prompt is dis-
+played.
+
+Insert the Supplemental Utilities diskette in the
+diskette drive and make the drive active.
+
+Type "INSTALL" at the DOS prompt and press Enter.
+Follow the instructions given on the screen.
+
+After installation is complete, continue with the fol-
+lowing steps:
+
+1.
+
+2.
+3.
+
+6-8
+
+If the prompt is not C:\DOS, type "C:" and press
+Enter. Then, type "CD DOS" and press Enter.
+
+At the DOS prompt, type "CUSTOMIZ" and press Enter.
+Make the following selections for the fields. An
+example is shown in Figure 6-1 on page 6-9.
+
+FIELD SELECT
+
+Choose where the computer Try Diskette first,
+looks for the operating then try fixed disk
+system
+
+Begin at: DOS prompt
+
+Read CONFIG.SYS: From disk
+
+Read AUTOEXEC. BAT: From disk
+
+Disk to read from: Cc:
+
+Supplemental Utilities for the IBM LaserPrinter 4029 Series
+
+--- PAGE 2 (ocr) ---
+VEST EE
+
+tae PET POMS) Couwrredg, I Feognstzry
+
+)
+
+Lae SEC 7 FOS purése HS
+Aharé 12 WW 2, iS BBA 3: 5722)
+Ahora 13 M4,W¢, ZG 0012 4S 105,45; OSA
+Atéze 10 I 7, D8, WF Met 6 Meh Y NEB
+Aa NF ws, W223 [aor 3651842 BG N05 12
+Ava re 20 wi,ws, ws WW: 6, 7; )so4 1B 1623
+BOLL 21 wv 2; Ww By ACH 3517 4,10
+Abére 22 Wd, W io i\ 4,7, 185-43
+MEF L 2D vest IC

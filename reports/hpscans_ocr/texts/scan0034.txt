@@ -1,0 +1,997 @@
+
+
+--- PAGE 1 (ocr) ---
+234 User's Guide
+
+--- PAGE 2 (ocr) ---
+Sharing files through a network
+
+You can share drawings, symbols, and other files through a network. If you are
+using personal computer networks or networks that have personal computers
+connected to an IBM System/36 or an Application System/400¢ (AS/400), you can
+share files.
+
+To share files use the Select User option from the Access System menu to
+create custom directories. Create custom directories for the shared files and
+specify the disk drive and directory on the network server. If you have a
+System/36 or an AS/400, the disk is defined as a folder on the host computer.
+
+The custom directories for shared files must name a network disk. For example,
+if the E disk is on the network server, you can share drawing files with other
+users by giving all users a drive and directory path name to the same directory
+on the server. For example:
+
+E:\DRAWINGS.
+Note: To ensure reliable system performance, you should not put all IBM CAD
+
+files on a network server. The \IBMCAD\SYSTEM and \IBMCAD\FONTS directo-
+ries must always reside on the local workstation.
+
+You can put any of the following directories on a network server:
+
+* \IBMCAD\DRAWINGS
++ \IBMCAD\SYMBOLS
++ \IBMCAD\MACROS
+
++ \IBMCAD\CALC.
+
+4 Application System/400 is a trademark of |BM Corporation.
+
+232 User's Guide
+
+on
+
+--- PAGE 3 (ocr) ---
+Troubleshooting Installation
+
+If you receive an error message and the Access System menu does not appear,
+or if you cannot get the drawing area to appear when you select Run IBM CAD
+go through the following steps:
+
+* Make sure that you have installed all required hardware. See “System
+requirements” on page 215.
+
+* Make sure there are no memory-resident programs that use a large part of
+your computer's available memory. If the AUTOEXEC.BAT file automatically
+runs another program, that program may not leave enough memory for IBM
+CAD, even after you exit it. Change AUTOEXEC.BAT so that it does not run
+any other programs.
+
+* Rerun the installation program making the correct selections. For example,
+select the correct type of display, and mouse or tablet.
+
+* Check that DOS is installed correctly and that the computer is functioning
+properly.
+
+* If you are able to start the program, but the tracker is not visible or does not
+move, you may have configured for the wrong input device. Use the Con-
+figure IBM CAD option on the Access System menu to check that the input
+device listed matches the one on your computer.
+
+* The file needed to run IBM CAD is in the root directory, so you must be in
+the root directory or have the root directory on the path to run IBM CAD.
+Refer to the Disk Operating System User’s Guide for more information about
+directories and the path.
+
+If you still cannot determine the problem, consult your IBM Industry Applications
+Specialist (IAS) or call the IBM CAD Support Center. (See the product registra-
+tion card for information about the Support Center.)
+
+Freeing memory
+
+230 User's Guide
+
+Freeing up as much memory as possible is essential to successfully running IBM
+CAD. To free memory, remove all other programs running on your computer
+before you start IBM CAD. If you have an AUTOEXEC.BAT file, it may run
+another program automatically when you start the computer. It is possible you
+may not have enough memory for IBM CAD even after you exit the other
+program. If you cannot run IBM CAD:
+
+4. Exit the program until you are at the DOS prompt
+2. Edit the AUTOEXEC.BAT file to remove unnecessary commands or programs.
+3. Reboot the computer and try running IBM CAD.
+
+The CONFIG.SYS file in your root directory contains installation information. A
+typical CONFIG.SYS reads as follows:
+FILES=20
+
+BUFFERS=30
+SHELL=C:\DOS\COMMAND.COM C:\DOS /E:800 /D
+
+--- PAGE 4 (ocr) ---
+This directory also contains another subdirectory named DRIVERS.
+The subdirectory DRIVERS contains the Virtual Device Interface (VDI)
+drivers needed to run input and output devices.
+
+C:\IBMCAD\WORKING
+This directory contains configuration information and the working
+copy of your drawing as you use IBM CAD. The CGI.CFG file is also
+
+in this directory.
+
+Creating custom directories
+
+IBM CAD lets users access files (drawings, macros, calculator programs, and so
+forth) from disks and directories other than those created when the program was
+originally installed. Custom directories can be created using the Select User
+option from the Access System menu. Use this procedure to create custom
+directories.
+
+228 User's Guide
+
+Action
+
+1.
+
+Highlight Select User from the
+Access System menu.
+
+. Press F2.
+
+. Press Enter to select the default
+
+user named IBM CAD.
+
+. Select the type of files you want
+
+to create a custom directory for.
+
+. Type the new disk name and
+
+directory path.
+
+. If you want to change the path,
+
+type y. If not; type n.
+
+. After the new path has been
+
+created, press F4 to continue.
+
+. If you want to create the new
+
+directory, type y. If not; type n.
+
+Comments
+
+A list of defined users appears on the right part
+of the screen. The defined users are those
+names that have been entered previously and for
+which directories are defined. IBM CAD always
+appears on the list of defined users.
+
+To create custom directories for defined users
+other than IBM CAD, type the name of the user,
+then press Enter. Use the procedure described
+in “Creating directories for specific users” on
+page 229 to add new users.
+
+A User Directories Screen showing the current
+drives and directory paths for the user appears.
+
+For example, to store drawing files in a custom
+directory, use the arrow keys to highlight the
+“Drawings” field and press F2.
+
+For example:
+
+D:\DRAWINGS
+
+IBM CAD verifies that you want to change the
+disk and directory path.
+
+The program also warns you that you won’t be
+able to access files under the old directory name
+unless you first copy them into the new directory.
+
+If the path does not yet exist, IBM CAD asks you
+if you want to create the directory.
+
+--- PAGE 5 (ocr) ---
+Changing the Configuration
+
+You may want to change the configuration for a variety of reasons, such as to
+use a different display, add a printer, or change the type of plotter. To change
+the configuration, you do not need to rerun the installation program. Simply
+select Configure IBM CAD from the Access System menu. The IBM CAD Config-
+uration screen lets you selectively change any of your current configuration set-
+tings. When you finish reconfiguring your system, exit to DOS and restart IBM
+
+CAD.
+
+You can also change the directories used by IBM CAD or create separate
+custom directories for each program user. To do this, refer to “Creating custom
+
+directories” on page 228.
+
+Selecting menu items
+4. Change various fields on the menu to match the configuration of your com-
+
+puter system. To change a menu item:
+a. Use the arrow keys to highlight the item.
+
+b. Press F2 (Select).
+
+A second menu, listing possible changes for the item you selected,
+appears on the screen.
+
+c. Use the arrow keys to highlight the option you want and press F2 to
+select it. The Configuration menu appears.
+
+Selecting device options
+To select an option, such as the “IBM Color Display Model 8513,” while using the
+
+installation program:
+41. Move to the option, using your arrow keys.
+
+The option should be highlighted:
+
+IBM CAD Configuration Screen
+Below is a list of displays that IBM CAD supports. Please choose the
+display you have from the list.
+
+IBM Enhanced Color Display IBM Color Display Model 8512
+IBM Color Display Model 8513 18M Color Display Model 8514
+18M Color Display Model 8514 w/8514A adp
+
+2. Press the F2 key to select the option.
+
+226 User's Guide
+
+ry
+
+--- PAGE 6 (ocr) ---
+224 User's Guide
+
+{BMCAD IBM CAD Access System V1.2
+
+(C) Copyright IBM 1989
+Run !BM CAD
+Demonstrate IBM CAD
+Select User
+Import Drawing
+Export Drawing
+
+Configure IBM CAD
+
+List or Install Options
+
+Use arrow keys to highlight and F2 to select
+
+F1 Help Fe Select F3 Quit F4-
+
+--- PAGE 7 (ocr) ---
+computer is on a network, you may want to name a network disk to hold
+some of the files.
+
+After you finish using the Configuration menu, press F4 to continue to the next
+step. The program redisplays your choices and asks you to verify them.
+
+Press F4 (Continue) after you have verified your selections.
+
+Completing installation
+
+222 User's Guide
+
+If all requirements are met, the installation program continues to the next step.
+If your computer has a CONFIG.SYS file, the installation program asks if it can
+replace the file.
+
+* Press Y to allow the file to be replaced. The original CONFIG.SYS will be
+renamed to CONFIG.SAV. The new CONFIG.SYS contains only the state-
+ments required to run IBMCAD.
+
+* If you choose N, you must modify the file. The following modifications must
+be made to your CONFIG.SYS:
+Buffers = (should be 30, but can be as little as 4)
+Files= 20
+Shell = C:\DOS\COMMAND.COM C:\DOS\ /E:800 /D
+
+Other device drivers or configuration parameters in CONFIG.SYS may either
+cause conflicts with IBM CAD drivers or use up memory needed to run IBM CAD.
+It is the user’s responsibility to ensure that modifications to this file are compat-
+ible.
+
+After all diskettes have been installed , reboot your computer as directed on the
+final installation screen.
+
+If you have optional Data Exchange programs to install, see “Installing data con-
+version programs” on page 256.
+
+--- PAGE 8 (ocr) ---
+Installing IBM CAD
+To install IBM CAD:
+Action
+
+1. Insert the install diskette into
+drive A.
+
+2. Type a: and press Enter.
+
+3. Type install and press Enter.
+
+4. Follow the steps shown on the
+display screen.
+
+220 User's Guide
+
+Comments
+
+This diskette is labeled IBM CAD Diskette 1:
+Installation.
+
+The A drive is defined as the active drive.
+
+The installation program verifies that you have
+everything required by IBM CAD. If it cannot
+find required hardware or software, a message
+tells you what must be installed on your com-
+puter before continuing the 1BM CAD installation.
+If you get such a message, press F3 to exit the
+installation. Install the missing item, then restart
+the installation. Refer to your system's Guide to
+Operations or Quick Reference for system com-
+ponent locations and installation.
+
+Note the function key designation at the bottom
+of the screens. For example, F2= Select,
+F4=Continue installation, and so forth.
+
+on
+
+--- PAGE 9 (ocr) ---
+Hardware and software checklist for installation
+
+This checklist may be useful for avoiding installation difficulties:
+
+« ts the math coprocessor installed on your computer? The coprocessor is an
+integrated circuit board that plugs into a socket inside the computer. On
+most computers it is not standard equipment, so you should verify that it is
+installed. Consult your computer’s Guide to Operations or Quick Reference
+for more information about how to install the coprocessor.
+
+* Is the MODE.COM file in a directory on the path? The path is a set of direc-
+tories that the computer searches for program files. MODE.COM is a file
+supplied with DOS and usually installed with it. MODE.COM may not be
+installed or it may be in a directory that is not on the path. You can discover
+which directories are on the path by typing path at the DOS prompt.
+
+You can add directories to the path by editing your AUTOEXEC.BAT file.
+Refer to the Disk Operating System Reference for more information.
+
+* Do you have a hard disk with enough storage to hold IBM CAD (about ten
+megabytes)? You can discover how much free disk space you have by using
+the DOS command dir while in a directory on that disk.
+
+* Do you have an Enhanced Color Display or the 8512, 8513, or 8514 display?
+Not all PS/2s and PC/ATs come with these displays.
+
+* When using a mouse, the computer must load the mouse software before
+running IBM CAD. If your input device is a Microsoft Mouse, is the
+MOUSE.COM or MOUSE.SYS file installed on the hard disk drive and loaded
+into memory?
+
+For general information about DOS directories and files, see the Disk Operating
+System User's Guide. For technical information about directories and files, see
+the Disk Operating System Technical Reference.
+
+Device Drivers (VDI)
+
+218 User's Guide
+
+IBM CAD uses the Graphics Software Systems Incorporated Virtual Device Inter-
+face (VDI), which defines a common protocol and lets IBM CAD communicate
+with many different graphics devices in a device-independent way.
+
+When you install IBM CAD and configure your system, the installation process
+connects VDI to DOS and locates important files for program use. This is done
+with a file called CGI.CFG which is updated each time you start IBM CAD.
+
+The configuration process tailors VDI to your system after you specify hardware
+devices. The use of VDI is automatic, so additional steps are not necessary.
+
+--- PAGE 10 (ocr) ---
++ IBM Industrial Graphics Display 7554
+« IBM Personal Computer Enhanced Color Display 5154
+
+Note: If you are using the 8514 Display with the 8514/A adapter, an Adapter
+Interface Card must be installed. For displays using the 8514/A adapter, some
+display modes are valid only if the Memory Expansion Option is installed. To
+use this display, the computer must run HDILOAD.EXE, which is provided with
+the 8514/A adapter on a diskette. See your adapter documentation for more
+information.
+
+Output devices: (optional)
+IBM ProPrinters* IBM Graphics Printer
+
+4201 Series 5152
+4202 Series
+4207 Series
+4208 Series
+IBM Laser Printers
+3812 IBM Color Printer
+4019 HP ThinkJet Printer
+(HP Emulation mode-Laserjet)
+4216-030
+IBM Plotters HP Plotters
+6180 7440
+6184 7440A
+6186 7470A
+7371 7475
+7372 75754
+7374 7485
+7375 7570
+7570A
+7579A
+7580
+7586 (mod | and II)
+7595A
+7596A
+
+Plotters must be set for no parity. Refer to your plotter documentation for
+instructions. One printer and one plotter may be configured at the same time.
+
+The listed input and output devices are those supported by IBM CAD. Other
+
+non-supported devices are possible with the appropriate device drivers installed.
+
+The user is responsible for verification of non-supported devices.
+
+Some additional “as is” drivers are provided with a supplemental diskette in
+your IBM CAD/Plus package. These drivers may be of help with non-supported
+devices; however, IBM makes no claim as to the usefulness of these drivers.
+
+3 Switch 6 must be set to ON. See /BM ProPrinter Guide to Operations, SC31-2586, for more information
+
+216 User's Guide
+
+--- PAGE 11 (ocr) ---
+214 User's Guide
+
+--- PAGE 12 (ocr) ---
+Filenames
+
+212 User's Guide
+
+destination field contains the DOS filename of that demonstration. Title lines
+have no destination, and the field can be left blank.
+
+Use an editing tool that lets you display the blocks as a sequence of 64 byte
+lines. This makes the editing and organization of DEMOMENU easier.
+
+\f you create a new menu for your demonstrations, it is important to add a line in
+the menu which returns you to the Main menu. This is done by adding a line in
+the menu with 0 in its destination field (note that the Main menu is defined in
+block 0). It is customary to make this line the last one in the menu.
+
+As with any editing, it is advisable to make a copy of your DEMOMENU file
+before editing.
+
+After you have edited the DEMOMENU file, you can test your changes by running
+the demonstration from the Access System menu.
+
+Note: The editor supplied with IBM CADForth is suitable for editing the
+DEMOMENU file.
+
+You can tell the difference between macros and demonstrations because demon-
+stration names end with DEM, like CLINE.DEM, and macro names end with MAC,
+like CLINE.MAC.
+
+If you want to see how the creating a centerline demonstration on your drawing
+works, select CLINE.DEM.
+
+If you want to use the center-line macro on your drawing, select CLINE.MAC.
+
+Never select a demonstration while you are drawing or running a macro.
+
+--- PAGE 13 (ocr) ---
+These commands must be typed exactly as they are shown. Type only one
+command per line.
+
+210 User's Guide
+
+--- PAGE 14 (ocr) ---
+208 User's Guide
+
+--- PAGE 15 (ocr) ---
+Setting colors
+
+206 User's Guide
+
+When you have set your dimensions for the macro, you are ready to set up your
+colors. This procedure uses the Color menu to set up screen colors. There is
+no right or wrong color, simply preferred color. This section explains how you
+personalize a workstation. After completing this procedure you will have
+selected the colors for the parts of your drawing within a macro.
+Action Comments
+
+1. Press Shift—F3. The Color menu appears.
+
+2. Select Grid Color from the Color © A message appears telling you to select a color
+menu. from the color palette.
+
+3. Select a new color for the grid.
+
+4. Select Fills from the Color ‘A message appears telling you to select a color
+menu. from the color palette.
+
+5. Select a new color for the fills.
+
+Macro: Magn: Grid:
+
+Color ===
+Background
+
+Dimensions
+
+SELECT A COLOR FROM THE PALETTE OR FROM A SHAPE
+
+--- PAGE 16 (ocr) ---
+Setting dimensions
+
+204 User's Guide
+
+When you have set your unit defaults, you are ready to set your dimensions to
+agree with your Customize menu defaults. This procedure uses the Dimen
+Standrd command and the Dimension menu. After completing this procedure
+you will have set the defaults for the dimensions and type of geometry to be
+used in the macro.
+
+Action
+1. Press F6.
+2. Select Dimen Standrd from the
+Dimension menu.
+3. Select ALIGNED from the
+message line.
+4. Select Alignment from the
+Dimension menu.
+5. Select PARALLEL TEXT from the
+message line.
+6. Select Type from the Dimension
+menu.
+7, Select REGULAR from the
+message line.
+8. Select Dimen Font from the
+Dimension menu.
+9. Select LIST FONTS from the
+message line.
+10. Select IBM CAD DRAFTING
+
+FONTS from the pull-down
+menu.
+
+Comments
+The Dimension menu appears.
+
+The options for the Dimen Standrd command
+appear on the message line.
+
+The abbreviation AA appears on the menu.
+
+The options for the Alignment command appear
+‘on the message line.
+
+(A message appears on the message line:
+=-DIMENSION TEXT ALIGNMENT HAS BEEN SET--
+
+The options for the Type command appear on the
+message line.
+
+A message appears on the message line:
+=-DIMENSION TYPE HAS BEEN CHANGED--
+
+A message appears telling you to enter the font
+name, or you have the option of displaying a list
+of fonts.
+
+The list of fonts appears.
+
+The font name appears on the menu.
+
+--- PAGE 17 (ocr) ---
+Setting text defaults
+When you have come to the Text menu, you are ready to set your text defaults.
+This procedure uses the options from the Text menu. After completing this pro-
+cedure you will have set the defaults for the text.
+
+202 User's Guide
+
+Action
+
+1.
+
+Select Text Width from the Text
+menu.
+
+. Type .25 on the input line and
+
+press Enter.
+
+. Select Text Height from the Text
+
+menu.
+
+. Type .3 on the input line and
+
+press Enter.
+
+. Select Line Spacing from the
+
+Text menu.
+
+. Type .35 on the input line and
+
+press Enter.
+
+. Select Text Font from the Text
+
+menu.
+
+. Select LIST FONTS from the
+
+message line.
+
+. Select IBM CAD DRAFTING
+
+FONT from the pull-down menu.
+
+Comments
+
+A message appears telling you to enter the text
+width.
+
+The new value appears on the Text menu.
+
+A message appears telling you to enter the text
+height.
+
+The new value appears on the Text menu.
+
+A message appears telling you to enter the line
+spacing.
+
+The new value appears on the Text menu.
+
+(A message appears telling you to enter the font
+name, or you have the option to display a list of
+fonts.
+
+The list of fonts appears.
+
+‘The new font name appears on the Text menu.
+
+--- PAGE 18 (ocr) ---
+200 User's Guide
+
+Macro: Magn:
+
+Grid:
+
+2PT-TRIM.DEM
+2PT-TRIM.MAC
+SOTEXT.DEM
+ATTRIB.OEM
+AUTOEXEC.MAC
+BEAMASM.DEM
+BRACKET.DEM
+CADDEMO1.DEM
+CADDEMO2.DEM
+CADDEMO3,DEM
+CADDEMO4.DEM
+CALC1.DEM
+CALC2.DEM
+CALC3.DEM
+CALC4.DEM
+CALCS.DEM
+CALC8.DEM
+CHAMFER.OEM
+CLINE.OEM
+CLINE.MAC
+OIMEN-AADEM
+
+SELECT FROM LIST OR ENTER NAME / NEXT PAGE
+
+IBM CAD
+Main
+New Drawing:
+Save Drawing
+Compress+Save
+Save IFF
+
+Get Drawing
+
+Merge Drawing
+Drawing Notes
+Play Macro
+
+Record Macro
+End Macro
+Save Program
+Got Program
+Symbol File
+
+Text File
+Erase File
+
+DOS Command
+
+--- PAGE 19 (ocr) ---
+Running the macro
+
+When you have saved the macro to disk, you are ready to play back the macro.
+This procedure uses the Play Macro command to begin playing back the macro
+you created in this lesson. When you play back this macro, you only need to
+make a few selections to achieve the result you want. Without the macro, every
+time you want to scale text to fill an area, you have to repeat almost all the steps
+needed for recording the macro—a long process. If you need to perform this
+procedure more than a few times, the macro saves you considerable work. After
+completing this procedure you will have reviewed the macro you created.
+
+198 User's Guide
+
+Action
+
+1. Select Play Macro from the
+Main menu.
+
+2. Select LIST MACROS from the
+message line.
+
+3. Select Next Page from the
+message line.
+
+4. Select scaltext.mac from the list
+of macros.
+
+If the macro suspends:
+
+Comments
+
+You have the option of typing the macro name or
+displaying a list of macros.
+
+Notice the Next Page option on the message line.
+This lets you go to the next page of macro
+names to make your selection.
+
+This lets you scroll through pages of macro
+names.
+
+You can go through the steps slowly by selecting
+the demonstration mode from the message line.
+This technique is useful for checking errors.
+
+Follow the instructions given by the macro
+prompts. Make the box any size you want, and
+type whatever text you want.
+
+Macro:
+
+Magn: Grid: IBM CAD
+
+2PT-TRIM.DEM.
+2PT-TRIM.MAC.
+SOTEXT. DEM
+ATTRIB.OEM
+AUTOEXEC.MAC
+BEAMASM.DEM
+BRACKET.DEM
+CADDEMO1.DEM
+CADDEMO2.DEM
+CADDEMO3.DEM
+CADDEMO4.DEM
+CALC1.DEM
+CALC2.DEM
+CALC3.DEM
+CALC4.DEM
+CALCS.DEM
+CALC8.DEM
+CHAMFER.DEM
+CLINE.DEM
+CLINE.MAC
+OIMEN-AA.DEM.
+
+=== Main ===
+New Drawing
+Save Drawing
+Compress +Save
+Save IFF
+
+Get Drawing
+
+Merge Drawing
+Drawing Notes
+Play Macro
+
+Record Macro
+End Macro
+Save Program
+Gat Program
+‘Symbol File
+
+Text File
+Erase File
+
+DOS Command
+
+SELECT FROM LIST OR ENTER NAME / NEXT PAGE
+
+--- PAGE 20 (ocr) ---
+Scaling the text
+
+196 User's Guide
+
+When you have measured the text, you are ready to scale the text to fit into the
+box. This procedure uses the Scale and End Macro command to scale the text
+to fit into the box and end recording of the macro. After completing this proce-
+dure you will have scaled the text into the box and saved the macro to disk.
+
+Action
+1. Press F2.
+
+from the Draw
+
+3. Select Attach from the message
+line.
+
+4. Select the lower left corner of
+the box as the reference point.
+
+5. Press Shift—F1.
+
+6. Select the Calculator’s display.
+
+7. Select the text as the entity to
+scale.
+
+8. Press F3.
+
+9. Select End Macro from the Main
+menu.
+
+Comments
+The Draw menu appears.
+
+The options for the Scale command appear on
+the message line.
+
+A message appears telling you to enter the x
+and Y scaling factors— the numbers you just cal-
+culated.
+
+The Calculator appears.
+
+This transfers the numbers in the Calculator’s X
+and Y registers to the Scale command.
+
+The text A SAMPLE is scaled to fill the full width
+and height of the box.
+
+The Main menu appears.
+
+The macro status listed on the status line no
+longer says Recording. The macro is finished
+and is saved to disk.
+
+--- PAGE 21 (ocr) ---
+Measuring geometry
+When you have added text to the box, you are ready to measure the box. This
+procedure uses the Measur command and the Readout menu. After completing
+this procedure you will know the measurements of the box.
+
+194 User's Guide
+
+Action
+
+1.
+
+Select Measur from the Draw
+menu.
+
+. Select the lower left corner of
+
+the box,
+
+. Select the upper right corner of
+
+the box.
+
+}. Press Shift—F1.
+
+. Select DY from the Readout
+
+menu.
+
+. Select the X—>Y key from the
+
+Calculator.
+
+. Select the DX from the Readout
+
+menu.
+
+. Press Shift—F1.
+
+Comments
+
+The Readout menu appears.
+
+Notice that some of the Readout values change.
+A message appears telling you to select a point
+to measure.
+
+The X and Y entries show the coordinates of the
+point you selected in the previous step.
+
+The Calculator appears in the drawing area.
+
+The value is copied to the display of the Calcu-
+lator.
+
+This key copies the X register number into the Y
+register. The Y register is used to save a
+number in memory.
+
+The number is copied to the Calculator’s display.
+
+This removes the Calculator from the screen
+which lets you continue to use Measur.
+
+--- PAGE 22 (ocr) ---
+Entering the text
+When you have drawn the box and added the user prompts, you are ready to
+enter the text. This procedure uses the Text command to add the text. As with
+the box, the text you enter does not become part of the macro. You use a Macro
+Suspend so that text can be entered during playback of the macro. After com-
+pleting this procedure you will have added text to the box in your drawing.
+
+Action Comments
+
+192 User's Guide
+
+1. Press Shift—F9.
+
+2. Type “Enter the text to scale” on
+
+the input line and press Enter.
+
+3. Select Text from the Draw
+
+menu.
+
+4. Select Attach from the message
+
+line.
+
+5. Select the lower left corner of
+
+the box.
+
+6. Press Shift—F10.
+
+7. Type A SAMPLE on the input
+
+line and press Enter.
+
+Use this key combination to insert a macro
+prompt.
+
+The prompt is placed in the macro before you
+need to see it. The prompt remains on the
+screen until you select Macro Prompt.
+
+The options for the Text command appear on the
+message line. A message appears telling you to
+locate the position of the text.
+
+The Text command prompts you to enter a line of
+text.
+
+This inserts a Macro Suspend. The status line
+shows that the macro is Suspended. The prompt
+you entered previously is still displayed on the
+macro prompt line.
+
+The text appears in the lower left corner of the
+box.

@@ -1,0 +1,1633 @@
+
+
+--- PAGE 1 (ocr) ---
+650 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 2 (ocr) ---
+Table 32 (Page 2 of 2). TCP/IP Character Set Cross Reference
+Char-
+Keyword | Codefiles Description acter Description ccsip’))| CPGID!)
+TCHINESE
+TCHINESE] STCHETA | Traditional Chinese ASCII T-Chinese PC SBCS. 00904 00904
+STCHATE | SBCS EBCDIC | CECP Host SBCS 00037 | 00037
+TCHETA Traditional Chinese ASCII T-Chinese PC DBCS 00927 00927
+TCHATE | DBCS EBCDIC | T-Chinese Host DBCS 00835 | 00835
+BIGS SBGS5ETA | Big-5 Chinese sBCS ASCII Big-5 Chinese PC SBCS 01114 01114
+SBGSATE EBCDIC | CECP Host S8CS (00037 | 00037
+BGSETA Big-5 Chinese DBCS ASCII Big-5 PC DBCS 00947 00947
+BGSATE EBCDIC | T-Chinese Host DBCS 00835 | 00835
+‘SCHINESE
+SCHINESE] SSCHETA| Simplified Chinese SBCS | ASCII | S-Chinese PC SBCS 0111s | 01115
+SSCHATE EBODIC | S-Chinese Host SBCS 00836 | 00836
+SCHETA Simplified Chinese DBCS ASCII $-Chinese PC DBCS 01380 01380
+SCHATE EBCDIC | S-Chinese Host DBCS 00837 | 00837
+1. Coded Character Set Id.
+2. Code Page Group Id
+
+648 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 3 (ocr) ---
+User:
+Convalat ‘tcpip.v3r2.sezatelx(J8E)' ‘tcpip.v3r2.sezax1d2! (codefile(j8e)
+System:
+REI
+
+User:
+convxlat 'tcpip.v3r2.sezatelx(J8K)' “tepip.v3r2.sezaxld2" (codefile(j8k)
+
+System:
+REAL
+
+User:
+convxlat “tcpip.v3r2.sezatelx(A8E) * “tcpip.v3r2.sezax1d2' (codefile(a8e)
+System:
+READY
+
+User:
+convxlat ‘tcpip.v3r2.sezatelx(ABK)' ‘tcpip.v3r2.sezaxld2! (codefile(a8k)
+System:
+READY
+
+er:
+convxlat ‘tcpip.v3r2.sezatelx(SJECE)' —'tepip.v3r2.sezaxld2" (codefile(sjece)
+System:
+READY
+User:
+convxlat 'tcpip.v3r2.sezatel x (SJECK) * ‘tepip.v3r2.sezaxld2' (codefile(sjeck)
+System:
+READY
+User:
+convxlat ‘tcpip.v3r2.sezatelx(SdDCE)' ' tcpip.v3r2.sezax1d2" (codefile(sjdce)
+System:
+REI
+
+User:
+Convlat ‘tepip.v3r2.sezatelx(SJDCK)' —‘tcpip-v3r2.sezaxld2' (codefiTe(sidck)
+System:
+READY
+User:
+Convalat ‘tepip.v3r2.sezadbex(ezakjlat)' —'tepip. v3r2.sezaxld2' (kanji codefite
+system:
+EZA0652I Current code set is “JIS7BETA*
+
+ystem:
+£ZA06521 Current code set is "JIS7BATE"
+
+System:
+EZA0652I Current code set is “JIS83ETA"
+
+system:
+EZA0652I Current code set is "JIS83ATE"
+
+ystem:
+EZAQ6521 Current code set is "JEUCETA"
+
+tem:
+EZAQ652I Current code set is "JEUCATE"
+System:
+EZAQ652I Current code set is "JDECETA"
+System:
+EZAG6521 Current code set is “JDECATE"
+System:
+
+Codefiles
+
+646
+
+The codefile members used for Telnet 3270 DBCS transform mode reside in the
+hiq.SEZAXLD2 data set, and a codefile member can be created by the CONVXLAT
+command for your own use.
+
+The following table shows the codefile members for Telnet 3270 DBCS transform
+
+mode in the hiq.SEZAXLD2 data set and their corresponding character sets,
+CCSIDs (Coded Character Set Id), and CPGIDs (Code Page Group Id).
+
+TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 4 (ocr) ---
+| CONVXLAT Examples
+
+1 SBCS Binary Table
+| The following example shows the creation of a SBCS binary table from user-
+| provided editable text.
+
+User:
+‘convelat sbes.source standard. tcpxibin
+system:
+
+READY
+
+\ French Telnet Client SBES
+| The following example shows the creation of a French Telnet Client
+I SBCS binary table for userid user30 from the product provided editable text.
+
+User:
+
+convxlat ' tcpip.v3r2.sezatelx(french) ' ‘yser30.telnet.tcpxibin’
+System:
+
+READY
+
+Korean KSC5601 SBCS and DBCS
+
+The following example shows the creation of a Korean KSC5601 SBCS and
+DBCS binary table from the product-provided editable text. These tables can be
+used by FTP, LPR, LPD and SMTP.
+
+User:
+convxlat “tepip.v3r2.sezatcpx (kor 1088) * ‘tepip.v3r2.standard.tcpxl bin’
+system:
+READY
+User:
+syste ‘tepip.v3r2.sezadbex(ezahglat)' ‘tepip.v3r2.standard. tephgbin’ (hangeul
+yystem:
+READY
+
+Big-5 and Traditional Chinese
+
+The following example shows the creation of Big-5 and Traditional
+
+Chinese SBCS and DBCS codefiles for use by the Telnet 3270 DBCS Transform
+facility.
+
+644 TCP/IP VaR2 for MVS: Customization and Admin
+
+--- PAGE 5 (ocr) ---
+Editable Simplified Chinese DBCS Translation Tables
+EZASCLAT TCPXLATE - Editable Simplified Chinese DBCS translation tables.
+
+ETA = Ebcdic to Ascii Conversion (Host Code Page ID 837 to PC)
+
++ ATE = Ascii to Ebcdic Conversion (PC to Host Code Page 10 837)
+
+Use CONVXLAT to generate STANDARD TCPSCBIN (or TNOBCSTM codefiles)
+; from this source file.
+
+SCHETA SCHATE
+sub: FEFE) (sub: FEFE)
+
+4040 A1Al
+4041 FEFE
+4042 FEFE
+4043 FEFE
+4044 FEFE
+4045 FEFE
+4046 FEFE
+4047 FEFE
+4048 FEFE
+4049 FEFE
+
+Converting Translation Tables to Binary
+
+The CONVXLAT command converts a table from editable text to binary.
+CONVXLAT can be used to convert both SBCS and DBCS table source data sets.
+
+The syntax of the CONVXLAT command is:
+
+>> —CONVXLAT—input_data_set—output_data_set-————____*
+
+o<
+
+.
+C(—-Kanat
+Luanceut—} [cover ite
+Lscuinese] covert ce (member)—
+CrcHINESE
+
+The parameters of the CONVXLAT command are:
+
+Parameter Description
+
+input_data_set Specifies the source data set name to be converted. The data
+set name must be enclosed in quotes if fully qualified, other-
+wise the TSO user ID is appended as a prefix.
+
+output_data_set Specifies the destination data set name created by the conver-
+sion. The data set name must be enclosed in quotes if fully
+qualified, otherwise the TSO user ID is appended as a prefix.
+\f CODEFILE is also specified, then output_data_set must
+specify a previously allocated partitioned data set. Multiple
+codefile members will be placed in the partitioned data set.
+
+642 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 6 (ocr) ---
+table hierarchy. See “Converting Translation Tables to Binary” on page 642 for
+more information about using the CONVXLAT command.
+
+Table 31. Translation Table Members for DBCS Applications
+
+Member Name Description Code Page
+EZACHLAT (Taiwan DBCS) TChinese 0927<->0835
+BigS 0947<->0835
+EZAHGLAT (Korea DBCS) Hangeul 0926<->0834
+KSC5601 0951<->0834
+EZAKJLAT (Japan DBCS) PC to host code page PC<->0300
+EZASCLAT(P.R.China DBCS) Schinese 1380<->0837
+
+Syntax Rules for DBCS Translation Tables
+
+Comments can be included in the editable data set, either on a separate line or at
+the end of a line. Comments must start with a semicolon (9).
+
+Code-point mappings in the data set are position dependent. The first non-
+comment line for the DBCS tables in the data set will be used to establish the
+column position of the code point mappings, and must contain a conversion pair for
+each code page. Any conversion pairs on following lines must use the same
+column positions.
+
+It is permissible to leave blanks for code-point mappings after the first line in the
+DBCS area. For example, if a line contains only one conversion pair, the column
+position will be used to determine which code page it refers to.
+
+The first column of each code page column pair (that is, the “code index’), must be
+in ascending numeric order. Any gaps in the ascending order will be filled with the
+default substitution character in the binary table created by CONVXLAT.
+
+Editable Japanese KANUI DBCS Translation Tables
+: EZAKJLAT TCPXLATE - Editable Japanese translate tables.
+
+3 ETA = Ebcdic to Ascii Conversion (Host Code Page ID 300 to PC)
+3 ATE = Ascii to Ebcdic Conversion (PC to Host Code Page ID 300)
+
+3
+3 Use CONVXLAT to generate STANDARD TCPKJBIN (or TNDBCSTM codefiles)
+; from this source file.
+
+:DBCS Area - SJISETA,SUJISATE not used for TNDBCSTM codefile generation.
+: - JDECETA,JDECATE not used for STANDARD TCPKJBIN generation.
+
+EsQISETA SJISATE —-JIS7BETAJIS7BATE —-JISB3ETA JISB3ATE —JEUCETA JEUCATE —JDECETASDECATE
+‘ub: FCEC sub: FEFE sub: 747E sub: FEFE sub: 747E sub: FEFE sub: FAFE sub: FEFE sub: FSFE subs FEFE
+
+‘400 8140 8140 4040 4040 2121 2121 4040 4040 2121 2121 4040 4040 AAL ALA1 4040 4040 ALAL AIA] 4048
+4041 FCFC 8141 4344 4041 747E 2122 4344 4041 747E 2122 4344 4041 FAFE ALAZ 4344 4041 FOFE ALAZ 4344
+4042 FCFC 8142 4341 4042 747E 2123 4341 4042 7478 2123 4341 4042 FAFE ALA3 4341 4042 FAFE AIA3 4341
+4043 FCF 8143 4268 4043 747E 2124 4268 4043 747E 2124 426B 4043 FAFE AIAG 4268 4043 FAFE AIAG 4268
+4044 FCFC 8144 4248 4044 747E 2125 4248 4044 747E 2125 4248 4044 F4FE ALAS 4248 4044 FAFE ALAS 4248
+4045 FCFC 8145 4345 4045 747E 2126 4345 4045 747E 2126 4345 4045 FAFE AIAG 4345 4045 FAFE AIAG 4345
+4046 FCFC 8146 427A 4046 747E 2127 427A 4046 747E 2127 427A 4046 FAFE ALAT 427A 4046 FAFE ALA? 427A
+4047 FCFC 8147 425E 4047 747E 2128 425E 4047 747E 2128 425E 4047 FAFE ALAS 425E 4047 FAFE ALAS 4256
+4048 FCFC 8148 426F 4048 747E 2129 426F 4048 747E 2129 426F 4048 FAFE AIA9 426F 4088 FAFE AIAO 426F
+4049 FCFG 8149 4258 4049 747E Z1ZA 425A 4049 747E 212A 425A 4049 FAFE ALAA 425A 4049 FAFE AAA 425A
+
+640 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 7 (ocr) ---
+Table 30 (Page 3 of 3). DBCS Translation Table Hierarchy
+
+Program Option Customized Translation Tables Default Translation Table
+LPD SChinese 1. jobname.LPD.TCPSCBIN hig.STANDARD.TCPSCBIN
+Server 2. hig.LPD.TCPSCBIN
+
+3. jobname.STANDARD.TCPSCBIN
+LPD TChinese 1. jobname.LPD.TCPCHBIN hig.STANDARD.TCPCHBIN
+Server 2. hig.LPD.TCPCHBIN
+
+3. jobname.STANDARD.TCPCHBIN
+SMTP Hangeul 1. jobname.SMTP.TCPHGBIN hig.STANDARD.TCPHGBIN
+Server 2. hig.SMTP.TCPHGBIN
+
+3. jobname.STANDARD.TCPHGBIN
+SMTP Kanji 1. jobname.SMTP.TCPKJBIN hig. STANDARD. TCPKJBIN
+Server 2. hig.SMTP.TCPKJBIN
+
+3. jobname.STANDARD.TCPKJBIN
+SMTP SChinese 1. jobname.SMTP.TCPSCBIN hig.STANDARD.TCPSCBIN
+Server 2. hig.SMTP.TCPSCBIN
+
+3. jobname.STANDARD.TCPSCBIN
+SMTP TChinese 1. jobname.SMTP.TCPCHBIN hig.STANDARD.TCPCHBIN
+Server
+
+2. hig.SMTP.TCPCHBIN
+3. jobname.STANDARD.TCPCHBIN
+
+Footnote *: Refer to “Usage Notes for the TRANSLATE Option for the FTP Client” on page 638
+
+Usage Notes for the TRANSLATE Option for the FTP Client
+4. To use the TRANSLATE option to load and use a customized DBCS translation
+table for the FTP client, an SBCS table data set must also exist for the
+data_set_name chosen with the TRANSLATE option.
+
+If the SBCS table data set does not exist, the FTP request will fail even if a
+valid DBCS table data set using that name exists.
+
+2. CAUTION: Do not use the TRANSLATE option for the FTP client if the SBCS
+table you need for data transfer does not support standard encodings for the
+portable character set. Such a translation table can adversely affect the
+EBCDIC to ASCII conversion of commands sent over the control connection.
+
+For information on using FTP.DATA to specify different SBCS tables for control
+and data connections, refer to TCP/IP for MVS: User's Guide.
+
+If you require a local DBCS table, you can name it userid.FTP.TCPdbBIN and it
+will be found in the client's search order.
+
+Telnet 3270 DBCS Transform Mode Codefiles
+
+The binary translation table codefiles used by Telnet 3270 DBCS transform mode
+do not use a search order hierarchy. The codefile members must reside in a data
+set pointed to by the TNDBCSXL DD statement in the TCPIPROC cataloged proce-
+dure. If the DD statement is not specified, or the codefiles are not present, 3270
+DBCS transform mode will be disabled.
+
+638 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 8 (ocr) ---
+Table 29. IBM PC Interpretations for Certain ASCII and EBCDIC Code Points
+
+ASCil Code Point EBCDIC Code Point IBM PC Interpretation
+
+X'1A' x'1C! IFS (interchange file
+separator)
+
+x'1C' x'07' DEL (delete character)
+
+X'7Ft X'3F' SUB (substitution character)
+
+DBCS Translation Table Hierarchy
+
+The following table describes the search order used by certain programs when they
+are configured to load one or more DBCS translation tables. See the corre-
+sponding section on configuring the program, for information on which translation
+tables will be required.
+
+If the customized DBCS translation tables are not found, then the default table data
+sets provided with the install libraries are used. If the default tables cannot be
+read, then error messages are issued, and the required DBCS conversion will be
+unavailable for the program.
+
+Explanatory Notes for the Following Table
+
+jobname The name specified either on the PROC or JOB statement.
+user_id The ID of the user who issued the command.
+data_set The name entered on the TRANSLATE parameter for the program.
+
+See the TCP/IP for MVS: User's Guide for information on speci-
+fying the TRANSLATE parameter for the required program.
+
+Table 30 (Page 1 of 3). DBCS Translation Table Hierarchy
+
+Program
+
+Customized Translation Tables Default Translation Table
+
+FTP Client
+
+1. user_id.FTP.TCPHGBIN hig.STANDARD.TCPHGBIN
+. hig.FTP.TCPHGBIN
+. user_id. STANDARD.TCPHGBIN
+
+FTP Client
+
+. user_id.FTP.TCPKJBIN hig.STANDARD.TCPKJBIN
+. hig.FTP.TCPKJBIN
+. user_id. STANDARD.TCPKJBIN
+
+FTP Client
+
+alo wp alw pv
+
+. user_id.FTP.TCPSCBIN hiq.STANDARD.TCPSCBIN
+. hig. FTP.TCPSCBIN
+. user_id.STANDARD.TCPSCBIN
+
+FTP Client
+
+. user_id.FTP.TCPCHBIN hig.STANDARD.TCPCHBIN
+. hig.FTP.TCPCHBIN
+. user_id.STANDARD.TCPCHBIN
+
+FTP Client
+
+Hangeul and
+TRANSLATE *
+
+. user_id.data_set.TCPHGBIN hig.STANDARD.TCPHGBIN
+. hig.data_set. TCPHGBIN
+. user_id.STANDARD.TCPHGBIN
+
+op -|0 © =|0
+
+636 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 9 (ocr) ---
+Syntax Rules for SBCS Translation Tables
+
+Blanks are used only as delimiters for readability purposes.
+
+Information to the right of a semicolon (;) is a comment.
+
+SBCS Country Translation Tables
+
+Rather than customize the table in hig.SEZATCPX(STANDARD), you can use the
+following translation table members, which are included with the code.
+
+These translation table members are in the same format as that used in
+hig.SEZATCPX(STANDARD). To use these table members, you must convert
+them to binary format using CONVXLAT and store the resulting binary tables in an
+appropriate data set within the SBCS translation table hierarchy. (See “SBCS
+Translation Table Hierarchy” on page 631.) For more information about using the
+CONVXLAT command, see “Converting Translation Tables to Binary” on page 642.
+
+The editable translation tables used by the Telnet application are members of the
+hiq.SEZATELX data set and are derived from the identified code pages. The edit-
+able tables used by other applications, such as FTP, are members of the
+hig.SEZATCPX data set.
+
+The following members can be used by both Telnet and non-Teinet SBCS applica-
+tions such as FTP, SMTP, and so on. They will be found in both hig.SEZATELX
+and hiq.SEZATCPX.
+
+Note: Identically-named members in the two data sets are not the same.
+
+Table 26 (Page 1 of 2). Translation Table Members for Telnet and Non-Teinet SBCS
+
+Applications
+
+Member Name Description Code Page
+AUSGER * Austrian-German code page 850<->273
+BELGIAN * Belgian code page 850<->500
+CANADIAN * Canadian code page 850<->037
+CUSTOM * Code page 819<->1047
+DANNOR * Danish-Norwegian code page 850<->277
+DUTCH * Dutch code page 850<->037
+FINSWED * Finnish-Swedish code page 850<->278
+FRENCH * French code page 850<->297
+ITALIAN * Italian code page 850<->280
+JAPANESE * Japanese code page 850<->281
+JPNALPHA Japanese Code code page 1041<->1027
+JPNKANA Japanese Code code page 1041<->0290
+KOR0891 Korean Code code page 0891<->0833
+KOR1088 Korean Code code page 1088<->0833
+PORTUGUE * Portuguese code page 850<->037
+PRC1115 P.R.China code page 1115<->0836
+SPANISH * Spanish code page 850<->284
+
+634 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 10 (ocr) ---
+Table 25 (Page 2 of 2). SBCS Translation Table Hierarchy
+
+Program Customized Translation Tables Default Translation Table
+FTP Server 1. FTP.DATA keywords CCXLATE and XLATE hlg.STANDARD.TCPXLBIN
+2. jobname.SRVRFTP.TCPXLBIN
+3. hlq.SRVRFTP.TCPXLBIN
+4. jobname.STANDARD.TCPXLBIN
+LPR Client 1. user_id.LPR.TCPXLBIN Alg.STANDARD.TCPXLBIN
+2. hlg.LPR.TCPXLBIN
+3. user_id.STANDARD.TCPXLBIN
+LPR Client 1. user_id.data_setTCPXLBIN None. Program Halts
+(TRANSLATE) 2. hiq.data_set.TCPXLBIN
+LPD Server user_id.STANDARD.TCPXLBIN Alg.STANDARD.TCPXLBIN
+LPD Server 1. user_id.data_set TCPXLBIN None. Program Halts
+(TRANSLATE) 2. hig.data_setTCPXLBIN
+PORTMAP 1. user_id.STANDARD.TCPXLBIN fAlg.STANDARD.TCPXLBIN
+2. jobname.STANDARD.TCPXLBIN
+REXEC user_id.STANDARD.TCPXLBIN hlg.STANDARD.TCPXLBIN
+SMTP. 1. jobname.SMTP.TCPXLBIN hig.STANDARD.TCPXLBIN
+2. hlg.SMTP.TCPXLBIN
+3. jobname.STANDARD.TCPXLBIN
+Telnet Client 1. user_id. TELNET.TCPXLBIN Alg.TELNET.TCPXLBIN
+2. hig. TELNET.TCPXLBIN
+3. user_id.STANDARD.TCPXLBIN
+Telnet Client 1. user_id.data_set.TCPXLBIN None. Program Halts
+(TRANSLATE) 2. hig.data_set.TCPXLBIN
+Telnet Server user_id. TELNETSE.TCPXLBIN hlg.TELNETSE.TCPXLBIN
+(Linemode)
+
+The Telnet client and server require translation tables that are different from the
+default table hig.STANDARD.TCPXLBIN. Customized translation tables for Telnet
+are provided in the install libraries as hig.TELNET.TCPXLBIN and
+
+hig. TELNETSE.TCPXLBIN. If these data sets are not found, however, then the
+
+Telnet client or server will use the default table,
+
+Customizing SBCS Translation Tables
+All SBCS translation table members contain 2 tables. The first table is used to
+translate from ASCII to EBCDIC. The second table is used to translate from
+
+EBCDIC to ASCII.
+
+® Do not use the TRANSLATE option for the FTP client if the SBC:
+encodings for the portable character set. Such a translation tabl
+
+mands sent over the contro! connection.
+
+632 TCP/IP VaR2 for MVS: Customization and Admin
+
+'S table you need for data transfer does not support standard
+le can adversely affect the EBCDIC to ASCII conversion of com-
+
+--- PAGE 11 (ocr) ---
+630 | TCP/P vaR2 for MVS: Customization and Admin
+
+--- PAGE 12 (ocr) ---
+//* For more information please see "Understanding TCP/IP Data
+//* Set Names" in the Customization and Administration Guide.
+//*
+
+//SYSTCPD DD DSN=TCPIP.SEZAINST(TCPDATA) ,DISP=SHR
+
+Specifying the MISC Server Parameters
+
+The MISC server generates periodic messages whenever a client sends data to
+ports 7, 9, or 19. If this server runs continually for a long period of time, consider-
+able amounts of spool space can be consumed. Therefore, the MISC server has
+all tracing turned off by default.
+
+You can enable the trace options for any of the three MISC server protocols using
+the PARMS= parameter on the PROC statement of the cataloged procedure.
+These options will be in effect when the server starts.
+
+TRACE
+Turns on tracing for any of the specified protocols and must be followed by one
+or more of these three keywords:
+
+ECho Specifies tracing for the echo protocol on port 7
+
+Discard Specifies tracing for the discard protocol on port 9
+
+CHargen Specifies tracing for the character generator protocol on port 19
+DEbug Specifies tracing for problem determination
+
+For example, the following statement turns tracing on for the echo and discard pro-
+tocols.
+
+7/MISCSERV PROC MODULE=MISCSRV,PARMS='TRACE ECHO DISCARD*
+
+628 TCP/IP VaR2 for MVS: Customization and Admin
+
+--- PAGE 13 (ocr) ---
+This is an example of the repeated pattern.
+
+"ASB! () > 7@ABCDEFGHI JKLMNOPQRSTUVWXYZ[\]-_ abcdefgh
+"#Si6h () -?@ABCDEFGHI JKLMNOPQRSTUVWXYZ[\]~_ abcdefghi
+#548! ()* <=>? QABCDEFGHI JKLMNOPQRSTUVWXYZ[\]>_ abcdefghij
+
+2@ABCOEFGHI JKLMNOPQRSTUVWXYZ[\]=_ abcdefghijk
+<=>? @ABCDEFGHI JKLMNOPQRSTUVWXYZ[\]~_ abcdefghi jkl
+2@ABCDEFGHIJKLMNOPQRSTUVWXYZ([\]>_ abcdefghijkim
+- /0123456789: ; <-> 2@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]=_ abcdefghijkImn
+=>? @ABCDEFGHI JKLMNOPQRSTUVWXYZ[\]7_ abcdefghi jkImno
+<-> 2@ABCDEFGHIJKLMNOPQRSTUVHXYZ[\]=_ abcdefghijkImnop
+<-> 2@ABCDEFGHI JKLMNOPQRSTUVWXYZ[\]-_ abcdefghijkImnopq
+-/0123456789:: ; =? @ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]~_ abcdefghi jkImnopqr
+2 @ABCDEFGHI JKLMNOPQRSTUVWXYZ[\]>_ abcdefghijkImnopgqrs
+<=> 2@ABCDEFGHIIKLMNOPQRSTUVWXYZ[\]7_ abcdefghijkImnopqrst
+2@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\] >_ abcdefghijklmnopgrstu
+>? GABCDEFGHIJKLMNOPQRSTUVWXYZ[\]~_ abcdefghijkImnopqrstuv
+0123456789: ; «-»?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]>_ abcdefghijkImnopqrstuvw
+123456789: ; <=? @ABCDEFGHIJKLMNOPQRSTUVWXYZ [\]~_ abcdefghi jkImnopgrstuvwx
+2@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]>_ abcdefghijkImnopqrstuvwxy
+3456789: ;-<->?@ABCDEFGHIJKLMNOPORSTUVWXYZ[\]>_. abcdefahi jkImnopqrstuvwxyz
+456789: ;<->2@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]>_ abcdefghi jkImnopgrstuvwxyz{
+56789: ;4-»2@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]~_ abcdefghi jkImnopqrstuvwxyz{
+2@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]=_ abcdefghi jkimoparstuvwxyz{ }
+<-> 7@ABCOEFGHIJKLMNOPQRSTUVWXYZ[\] ~_abcdefghi jkImnopqrstuvwxyz(_}
+> 2@ABCDEFGHTJKLMNOPQRSTUVWXYZ{\]>_ abcdefghijkImnopqrstuvwxyz{ }
+
+> 2@ABCDEFGHI JKLMNOPQRSTUVWXYZ[\]~_ abcdefghijkImnopqrstuvwxyz{ }  !
+2@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]>_ abcdefghijkImnopgrstuvwxyz{ } !*
+
+S48! ()*
+
+Configuration Process
+
+-—— Steps to configure the MISC server:
+1. Specify AUTOLOG and PORT statements in hiq.PROFILE.TCPIP
+2. Update the MISC Server cataloged procedure
+
+Step 1: Specify Configuration Statements in PROFILE.TCPIP
+To allow the MISC server to start automatically when TCPIP is initialized, include
+the member name of the MISC server cataloged procedure in the AUTOLOG state-
+ment in the hig.PROFILE.TCPIP.
+AUTOLOG
+MISCSERV
+ENDAUTOLOG
+
+The AUTOLOG entry in hig.PROFILE.TCPIP is optional. You can choose to start
+the MISC server manually, when it is needed, using the START command:
+
+START MISCSERV
+
+Note: Because only one application can access a port, only one MISC server can
+execute at any given time.
+
+The MISC server requires ports 7, 9, and 19 for both TCP and UDP. To ensure
+that these ports are reserved for the MISC server, verify that they are assigned to
+the member containing the MISC server cataloged procedure in the PORT state-
+ment in hig.PROFILE.TCPIP.
+
+626 TCP/P V3R2 for MVS: Customization and Admin
+
+--- PAGE 14 (ocr) ---
+624 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 15 (ocr) ---
+3. If the NDBH (NDB H) file, an output of the RPCGEN process, should be erased
+or corrupted and cannot be retrieved from the MVS TCP/IP library, you will
+
+need to generate a
+
+sample client code.
+
+new one before you can successfully compile the NDB
+To do this:
+
+a. Bring the following X (RPC input) file to your VM user ID:
+
+Program
+NDBXX
+
+Rename to
+NDB X
+
+b. Issue the command:
+rpcgen -h -o ndb h ndb x
+
+See TCP/IP for VM Programmer's Reference for further information.
+
+Creating an NDB Client in the MVS Environment
+
+1. Copy the following C source programs to a PDS:
+
+Program Rename to
+NDBCC NDBC
+NDBCLTC NDBCLT
+NDBMAINCG NDBMAIN
+NDBOUTC NDBOUT
+NDBPCLTC NDBPCLT
+NDBXC NDBX
+
+2. Copy the following H (header) files to a PDS:
+Program Rename to
+NDBCLTH NDBCLT
+NDBGLOBH NDBGLOB
+NDBH NDB
+NDBOUTH NDBOUT
+NDBPCLTH NDBPCLT
+NDBRPCFH NDBRPCF
+
+3. Copy the following sample JCL to a data set or PDS and customize it following
+the instructions found in the sample:
+
+NDBCLMVS
+4. Execute the JCL.
+
+Notes:
+
+1. This version of the NDB Sample Client code was produced and tested on
+MVS/ESA Version 4 Release 2 Modification 2.
+
+2. The file NDBRPCFC (NDBRPCF C) is not necessary unless the level of RPC
+being used does not support the RPC cint_create function.
+
+3. If the NDBH (NDB #) file, an output of the RPCGEN process, should be erased
+or corrupted and cannot be retrieved from the MVS TCP/IP library, you will
+need to generate a new one before you can successfully build the NDB sample
+client. To do this:
+
+a. Copy the following X (RPC input) file to a data set:
+
+Program
+NDBXX
+
+Rename to
+NDB.X
+
+b. Issue the command:
+
+622 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 16 (ocr) ---
+Creating an NDB Client in the DOS Environment
+1. Bring the following C source programs down to your workstation
+
+Program Rename to
+NDBCC ndbc.c
+NDBCLTC ndbelt.c
+NDBMAINC ndbmain.c
+NDBOUTC ndbout.c
+NDBPCLTC ndbpclt.c
+NDBRPCFC ndbrpcf.c
+NDBXC ndbx.c
+
+When using FTP to move these files from MVS to DOS, make sure the transfer
+type used is ASCII.
+
+2. Bring the following H (header) files down to your workstation:
+
+Program Rename to
+NDBCLTH ndbelt.h
+NDBGLOBH ndbglob.h
+NDBH ndb.h
+NDBOUTH ndbout.h
+NDBPCLTH ndbpclt.h
+NDBRPCFH ndbrpcf.h
+
+When using FTP to move these files from MVS to DOS, make sure the transfer
+type used is ASCII.
+
+3. Bring the following DOS makefile down to your workstation:
+
+Rename to
+ndbdos.mak
+
+Program
+NDBDOSM
+
+NDBDOSM has been stored as an binary file on MVS and, as such, cannot be
+read on the MVS host. When using FTP to move this file from MVS to DOS,
+make sure the transfer type used is BINARY. The DOS makefile (NDBDOSM)
+is in the SEZAXLD2 data set.
+
+4. Issue the command:
+
+nmake -f ndbdos.mak
+
+Notes:
+
+1. This version of the NDB sample client code was produced and tested on IBM
+DOS Version 6.0, TCP/IP for DOS Version 2.1.1.4, including the TCP/IP for
+DOS Programmer's Toolkit’, Microsoft Windows Version 3.1 and Microsoft” “(R)
+C/C++ Version 7.0.
+
+| The TCP/IP for DOS Programmer's Toolkit Version 2.1.1.4 contains a fix to the
+| RPC library required to run the NDB DOS client.
+
+2. TCP/IP for DOS does not support RPC server functions because it does not
+have a PORTMAPPER. Therefore, if the NDBH (ndb.h) file, an output of the
+RPCGEN process, is erased or corrupted and cannot be retrieved from the
+MVS TCP/IP library, do the following to generate a new one on a workstation
+
+| 7 The TCP/P for DOS Programmer's Toolkit Version 2.1.1.4 contains a fix to the RPC library that is needed for the NDB DOS client
+to run.
+
+620 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 17 (ocr) ---
+618
+
+a. Bring the following X (RPC input) file down to your workstation:
+
+Program
+
+NDBXX
+
+Rename to
+ndb.x
+
+b. Issue the command:
+
+rpcgen -h -o ndb.h ndb.x
+
+See TCP/IP AIX Programmer's Reference for more information on the
+
+RPCGEN process.
+
+Creating an NDB Client in the SUN UNIX Environment
+1. Bring the following C source programs down to your workstation:
+
+Program
+NDBCC
+NDBCLTC
+NDBMAINC
+NDBOUTC
+NDBPCLTC
+NDBXC
+
+Rename to
+ndbc.c
+ndbelt.c
+ndbmain.c
+ndbout.c
+ndbpclt.c
+ndbx.c
+
+2. Bring the following H (header) files down to your workstation:
+
+Program
+NDBCLTH
+NDBGLOBH
+NDBH
+NDBOUTH
+NDBPCLTH
+NDBRPCFH
+
+Rename to
+ndbelt.h
+ndbglob.h
+ndb.h
+ndbout.h
+ndbpclt.h
+ndbrpcf.h
+
+3. Issue the command:
+cc -o ndbcInt -DNOPROTO ndbmain.c ndbc.c ndbclt.c ndbout.c ndbx.c
+
+ndbpclt.c
+
+Notes:
+
+1. This version of the NDB sample client code was produced and tested on SUN
+OS Version 4 Release 1 Modification 1.
+
+2. The file NDBRPCFC (ndbrpcf.c) is not necessary unless the level of RPC being
+used does not support the RPC clnt_create function.
+
+3. If the NDBH (ndb.h) file, an output of the RPCGEN process, is erased or cor-
+rupted and cannot be retrieved from the MVS TCP/IP library, do the following to
+generate a new copy before compiling the NDB sample client code.
+
+a. Bring the following X (RPC input) file down to your workstation:
+
+Program
+
+NDBXX
+
+Rename to
+ndb.x
+
+b. Issue the command:
+
+rpcgen -h -o ndb.h ndb.x
+
+See the SUN Network Programming manual for more information.
+
+TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 18 (ocr) ---
+// PARM='&DEBUG &HOMEID &USERID NDBSRV &DB2SSID &NUMSRV &TRACE',
+
+// REGION=7500K, TIME=1440
+
+//STEPLIB DD DSN=TCPIP.SEZATCP, DISP=SHR
+
+//*
+
+//* The C runtime libraries should be in the system's link
+//* list or add them to the STEPLIB definition here. If you
+//* add them to STEPLIB, they must be APF authorized.
+
+//*
+
+//* To use NDB Services, the DB2 load library with the
+
+//* suffix DSNLOAD must be in the system's link list, or
+//* added to the STEPLIB definition here.
+
+//* If you add it to STEPLIB, it must be APF authorized.
+//*
+
+//SYSPRINT DD SYSOUT=*
+//CEEDUMP DD SYSOUT=*
+//SYSMDUMP DD SYSOUT=*
+
+//*
+
+//* SYSTCPD explicitly identifies which data set is to be
+
+//* used to obtain the parameters defined by TCPIP.DATA.
+
+//* The SYSTCPD DD statement should be placed in the TSO logon
+//* procedure or in the JCL of any client or server executed
+//* as a background task. The data set can be any sequential
+//* data set or a member of a partitioned data set (PDS).
+
+//*
+
+//* For more information please see "Understanding TCP/IP Data
+//* Set Names" in the Customization and Administration Guide.
+//*
+
+//SYSTCPD DD DSN=TCPIP.SEZAINST (TCPDATA) ,DISP=SHR
+
+Running Multiple PORTC Procedures
+
+Currently the NDB Port Manager is able to manage up to 100 NDB Servers. Each
+PORTC procedure is able to start up to 20 NDB servers. The number of NDB
+Servers that can be started in a single address space depends on a number of
+factors, such as how large a region size can be specified and the size of the
+catalog work area. These factors may limit the number of NDB Servers able to
+start in a single address space to less than the maximum of 20.
+
+In order to reach the desired number of NDB Servers, you can run multiple PORTC.
+procedures. When starting a PORTC procedure, one of the parameters specified is
+DB2SSID. See “Specifying PORTC Parameters” on page 615 for more information
+on the DBSSID parameter. This parameter indicates which DB2 subsystem all
+NDB servers running in that address space will access. Each started PORTC pro-
+cedure may contain a different value for the DBSSID parameter; that is, when
+starting multiple PORTC procedures, each procedure may point to the same or dif-
+ferent DB2 subsystems. To do this:
+
+1. Copy your customized PORTC cataloged procedure to another data set or PDS
+member.
+
+2. Change the name in the first statement (PROC statement). For example if your
+original PORTC procedure starts with //PORTC PROC, use //PORTC1 PROC.
+and //PORTC2 PROC for the other procedures.
+
+3. Ensure that:
+
+* HOMEID parameter settings are the same for all PORTC procedures
+« When the NUMSRV parameter settings for all the PORTC procedures are
+added together, the total does not exceed 100
+
+616 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 19 (ocr) ---
+Step 4: Update the PORTS Cataloged Procedure
+The PORTS procedure starts the NDB Port Manager. Update the PORTS cata-
+loged procedure by copying the sample in hig.SEZAINST(PORTSPRC) to your
+system or recognized PROCLIB and modifying it to suit your local installation.
+Change the DD statements, as required.
+
+Note: You must start PORTS before you start PORTC.
+
+PORTS Cataloged Procedure (PORTSPRC)
+//PORTS PROC DEBUG='NOSTAE,NOSPIE/*
+
+//*
+
+//* TCP/IP for MVS
+
+//* SMP/E Distribution Name: EZAEBOO3
+
+//*
+
+//* 5655-HAL (C) COPYRIGHT IBM CORP. 1992, 1994.
+//* ALL RIGHTS RESERVED.
+
+//* US GOVERNMENT USERS RESTRICTED RIGHTS -
+
+//* USE, DUPLICATION OR DISCLOSURE RESTRICTED
+//* BY GSA ADP SCHEDULE CONTRACT WITH IBM CORP.
+//* See IBM copyright instructions
+
+//*
+
+//* Change Activity:
+
+//*
+
+//* $P1= PN62865 TCPV3R1 960322 LDC: Corrected options passed to C
+//*
+
+//PORTS EXEC PGM=NDBPS, PARM=' &DEBUG' , TIME=1440
+//STEPLIB DD DSN=TCPIP.SEZATCP,DISP=SHR
+
+//*
+
+//* The C runtime libraries should be in the system's link
+//* list or add them to the STEPLIB definition here. If you
+//* add them to STEPLIB, they must be APF authorized.
+
+//*
+
+//SYSPRINT DD SYSOUT=*
+//CEEDUMP DD SYSOU'
+//SYSMDUMP DD SYSOUT=*
+
+//*
+
+//* SYSTCPD explicitly identifies which data set is to be
+
+//* used to obtain the parameters defined by TCPIP.DATA.
+
+//* The SYSTCPD DD statement should be placed in the TSO logon
+//* procedure or in the JCL of any client or server executed
+//* as a background task. The data set can be any sequential
+//* data set or a member of a partitioned data set (PDS).
+
+i/*
+
+//* For more information please see "Understanding TCP/IP Data
+//* Set Names" in the Customization and Administration Guide.
+//*
+
+//SYSTCPD DD DSN=TCPIP.SEZAINST (TCPDATA) ,DISP=SHR
+
+Step 5: Update the PORTC Cataloged Procedure
+The PORTC procedure starts the NDB Port Client and the NDB Servers. Update
+the PORTC cataloged procedure by copying the sample in
+hlq.SEZAINST(PORTCPRC) to your system or recognized PROCLIB and modifying
+it to suit your local installation.
+
+614 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 20 (ocr) ---
+Notes:
+
+1. The DB2 subsystem must be Version 2 Release 3 or higher. This requirement
+applies to all TCP/IP servers that use DB2.
+
+2. The DB2 subsystem must be up and running before you submit the
+NDBSETUP job.
+
+3. The NDBSETUP job must be executed from a user ID with the authority to bind
+plans for the specified DB2 subsystem.
+
+Step 3: Update and Install the DB2 Sample Connection Exit Routine
+Note
+
+If you will be running only one NDB server in a single address space, you may
+skip this step.
+
+Because the address space running a PORTC cataloged procedure is capable of
+running between 1 to 20 NDB servers, changes must be made in the DB2 sample
+connection exit routine, DSN3SATH ASSEMBLE. These changes tell DB2 where
+to look for the host userid to be used for this session (the host userid was supplied
+by the user at NDB client invocation).
+
+After making the necessary changes in DSN3SATH ASSEMBLE, this routine can
+be assembled and link edited using the DB2 supplied job DSNTIJEX in the
+DSNSANP library. See “DSN3SATH ASSEMBLE Modifications for NDB” for the
+updated assembler code. For more infomation, see the /BM DATABASE2 Adminis-
+tration Guide. DSNTIJEX will place a copy of the executable in the DSNEXIT
+library. There is one DSNEXIT library for each DB2 subsystem and it must be
+updated with the recommended modifications for each DB2 subsystem that will be
+accessed via NDB. Run DSNTIJEX once (updating the hq for the DSNEXIT
+library) for each DB2 subsystem that will be accessed via NDB.
+
+612 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 21 (ocr) ---
+| Step 1: Update the NDB Setup Sample Job
+
+Update the NDBSETUP sample job by copying the sample in
+hig.SEZAINST(NDBSETUP) to a partitioned data set (PDS) or sequential data set
+and modifying it to suit your local installation. Change the DD statements as
+required.
+
+To restrict the use of NDB to selected users, modify the GRANT statement in
+NDBSETUP job replacing PUBLIC with a list of the specified TSO user IDs to
+whom you want to grant access. See the IBM DATABASE2 SQL Reference for
+correct statement syntax.
+
+Note: NDBSETUP binds the DBRM DBUTIL2 with the isolation level of cursor sta-
+bility: ISOLATION(CS) on the BIND command. If a higher degree of unit of
+work integrity is needed than is provided by an isolation level of cursor sta-
+bility, this can be changed to an isolation level of repeatable read:
+ISOLATION(RR) on the BIND command. Refer to the IBM DATABASE2
+Application Programming and SQL Guide for information regarding isolation
+level settings and their effects. Check with your database administrator
+regarding isolation level policies at your site.
+
+NDB Set Up Cataloged Procedure (NDBSETUP)
+The NDBSETUP sample contains statements that correspond with the other NDB
+samples in this chapter.
+
+//NDBSETUP JOB NDBSETUP,
+
+// CLASS=A,
+// NOTIFY=&SYSUID
+//*
+
+//* TCP/IP for MVS
+
+//* SMP/E Distribution Name: EZAEBO32
+
+//*
+
+//* 5655-HAL (C) Copyright IBM Corp. 1992, 1994.
+
+//* All rights reserved.
+
+//* US government users restricted rights -
+
+//* use, duplication or disclosure restricted
+
+//* by GSA ADP schedule contract with IBM Corp.
+
+//* See IBM copyright instructions
+
+//*
+
+//* This JCL causes the bind of the DBUTIL2 DBRM to the
+//* specified DB2 subsystem and allows execution of the
+//* DBUTIL2 plan by PUBLIC.
+
+//*
+
+//* This plan is used by the Network Database Server
+
+//*
+
+//* Usage notes:
+
+//*
+
+//* 1. This job must be executed from a user ID that has
+//* the authority to bind the DBUTIL2 plan.
+
+//*
+
+//* 2. Change the STEPLIB DD statement in the NDBIND and
+//* NDBGRANT steps to reflect the DB2 DSNLOAD data set
+//* installed on your system.
+
+//*
+
+//* 3. Change the DB2 subsystem name in the NDBIND and
+//* NDBGRANT steps from "SYSTEM(xxx)" to the
+
+//* installation-defined DB2 subsystem name.
+
+//*
+
+610 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 22 (ocr) ---
+LLBD Cataloged Procedure (LLBD)
+«This is the sample LLBD cataloged procedure:
+
+//LLBD
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+//ULBD
+
+//
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+//STEPLIB
+//SYSOUT
+7/SYSPRINT
+//OUTPUT
+//SYSMDUMP
+/ISYSIN
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+
+//*
+//SYSTCPD
+
+PROC MODULE=LLBD, PARMS=' *
+
+TCP/IP for MVS
+SMP/E Distribution Name: EZAEBO2E
+
+5655-HAL (C) Copyright 1BM Corp. 1992, 1994.
+All rights reserved.
+
+US Government Users Restricted Rights -
+Use, duplication or disclosure restricted
+by GSA ADP Schedule Contract with IBM Corp.
+See IBM Copyright Instructions
+
+EXEC PGM=&MODULE,
+PARM=" &PARMS' , REGION=4096K, TIME=1440
+
+The C runtime libraries should be in the system's link list
+or add them to the STEPLIB definition here. If you add
+them to STEPLIB, they must be APF authorized. Change
+
+the name as appropriate for your installation.
+
+DD DSN=TCPIP.SEZATCP, DISP=SHR
+DD SYSOUT=*
+
+DD SYSOUT=*
+
+DD SYSOUT=*
+
+DD SYSOUT=*
+
+DD DUMMY
+
+SYSTCPD explicitly identifies which data set is to be
+
+used to obtain the parameters defined by TCPIP.DATA.
+
+The SYSTCPD DD statement should be placed in the TSO logon
+procedure or in the JCL of any client or server executed
+as a background task. The data set can be any sequential
+data set or a member of a partitioned data set (PDS).
+
+For more information please see "Understanding TCP/IP Data
+Set Names" in the Customization and Administration Guide
+
+DD DISP=SHR,DSN=TCPIP.SEZAINST (TCPDATA)
+
+608 TCP/IP VaR2 for MVS: Customization and Admin
+
+--- PAGE 23 (ocr) ---
+You not use the NRGLBD on your system if:
+
+* The replicated version of GLBD can run on some other host in your network
+* Another host in your network is already running NRGLBD
+
+The GLB database is stored in a data set ADM@SRV.LLB@LG.DATABASE. This
+data set is not created until an entry is registered with the NRGLBD.
+
+The record structure for the LLBD and the NRGLBD databases is identical.
+
+Configuration Process
+This chapter describes how to configure the NCS server.
+
+r— Steps to configure NCS:
+1. Specify AUTOLOG and PORT statements in hig.PROFILE.TCPIP
+2. Update the NRGLBD cataloged procedure hig.SEZAINST(NRGLBD)
+3. Update the LLBD cataloged procedure hig.SEZAINST(LLBD)
+
+For more information about NCS, see Network Computing System Reference
+Manual.
+
+Step 1: Specify AUTOLOG and PORT Statements in PROFILE.TCPIP
+lf you want LLBD and NRGLBD to start automatically when the TCPIP address
+space is started, then you should include the names of the members containing the
+LLBD and NRGLBD catalogued procedures in the AUTOLOG statement in the
+hig.PROFILE.TCPIP data set.
+
+The LLBD must be running before you start NRGLBD. Therefore, you must put
+LLBD before NRGLBD in the AUTOLOG statement.
+AUTOLOG
+LLBD
+NRGLBD
+ENDAUTOLOG
+
+To ensure that port UDP 135 is reserved for the LLBD server, add the name of the
+member containing the LLBD catalogued procedure to the PORT statement in the
+hig.PROFILE.TCPIP data set.
+
+PORT
+135 UDP LLBD
+
+See “AUTOLOG Statement” on page 64 for more information about the AUTOLOG
+statement. See “PORT Statement” on page 130 for more information about the
+PORT statement.
+
+606 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 24 (ocr) ---
+604 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 25 (ocr) ---
+ndbserver23
+ndbserver24
+ndbserver25
+ndbserver26
+ndbserver27
+ndbserver28
+ndbserver29
+ndbserver30
+ndbserver31
+ndbserver32
+ndbserver33
+ndbserver34
+ndbserver35
+ndbserver36
+ndbserver37
+ndbserver38
+ndbserver39
+ndbserver40
+ndbserver41
+ndbserver42
+ndbserver43
+ndbserver44
+ndbserver45
+ndbserver46
+ndbserver47
+ndbserver48
+ndbserver49
+ndbserver50
+ndbserver51
+ndbserver52
+ndbserver53
+ndbserver54
+ndbserver55
+ndbserver56
+ndbserver57
+ndbserver58
+ndbserver59
+ndbserver60
+ndbserver61
+ndbserver62
+ndbserver63
+ndbserver64
+ndbserver65
+ndbserver66
+ndbserver67
+ndbserver68
+ndbserver69
+ndbserver70
+ndbserver71
+ndbserver72
+ndbserver73
+ndbserver74
+ndbserver75
+ndbserver76
+ndbserver77
+ndbserver78
+ndbserver79
+ndbserver80
+
+536870967
+536870968
+536870969
+536870970
+536870971
+536870972
+536870973
+536870974
+536870975
+536870976
+536870977
+536870978
+536870979
+536870980
+536870981
+536870982
+536870983
+536870984
+536870985
+536870986
+536870987
+536870988
+536870989
+536870990
+536870991
+536870992
+536870993
+536870994
+536870995
+536870996
+536870997
+536870998
+536870999
+536871000
+536871001
+536871002
+536871003
+536871004
+536871005
+536871006
+536871007
+536871008
+536871009
+536871010
+536871011
+536871012
+536871013
+536871014
+536871015
+536871016
+536871017
+536871018
+536871019
+536871020
+536871021
+536871022
+536871023
+536871024
+
+602 TCP/IP VaR2 tor MVS: Customization and Admin
+
+--- PAGE 26 (ocr) ---
+PORTMAP Cataloged Procedure (PORTPROC)
+//PORTMAP PROC MODULE=PORTMAP, PARMS="' '
+
+//*
+
+//* TCP/IP for MVS
+
+//* SMP/E Distribution Name: EZAEBO29
+
+//*
+
+//* 5655-HAL (C) Copyright IBM Corp. 1989, 1994.
+
+//* All rights reserved.
+
+//* US Government Users Restricted Rights -
+
+//* Use, duplication or disclosure restricted
+
+//* by GSA ADP Schedule Contract with IBM Corp
+
+//* See IBM Copyright Instructions
+
+//*
+
+7/PMAP EXEC PGM=&MODULE,
+
+// PARM='&PARMS ' , REGION=4096K, TIME=1440
+
+//*
+
+//* The C runtime libraries should be in the system's link list
+//* or add them to the STEPLIB definition here. If you add
+//* them to STEPLIB, they must be APF authorized.
+
+//*
+
+//STEPLIB ODD DSN=TCPIP.SEZATCP, DISP=SHR
+//SYSPRINT DD SYSOUT=*
+
+//SYSIN DD DUMMY
+
+7/SYSMDUMP DD SYSOUT=*
+
+//*
+
+//* SYSTCPD explicitly identifies which data set is to be
+
+//* used to obtain the parameters defined by TCPIP.DATA.
+
+//* The SYSTCPD DD statement should be placed in the TSO logon
+//[* procedure or in the JCL of any client or server executed
+//* as a background task. The data set can be any sequential
+//* data set or a member of a partitioned data set (PDS).
+
+//*
+
+//* For more information please see "Understanding TCP/IP Data
+//* Set Names" in the Customization and Administration Guide.
+//*
+
+//SYSTCPD DD DSN=TCPIP.SEZAINST (TCPDATA) ,DISP=SHR
+
+Step 3: Define the Well-Known Procedure Names
+
+600
+
+TCPIIP for MVS includes a data set that contains a list of commonly used proce-
+dure names. This data set is used by the RPCINFO command to resolve remote
+program numbers into their equivalent program names.
+
+To create the data set, copy the ETCRPC member of hig.SEZAINST to the default
+data set called hiq.ETC.RPC. If a user has a user_id.ETC.RPC data set defined, it
+takes precedence over the preceding data set.
+
+Normally, you would not change this data set except to add a new application to
+the list. To add a new application, add a line that contains the following items:
+
+* The program_name of the new application or procedure
+* The program_number of the new application or procedure
+* Any comments regarding the description of the program
+
+The items are variable in format, each separated by a blank.
+
+The hig.SEZAINST(ETCRPC) data set contains the well-known procedure names.
+This is the ETCRPC sample.
+
+TCP/IP V3R2 for MVS: Gustomization and Admin
+
+--- PAGE 27 (ocr) ---
+898 TOP/P VaRe for MVE: Customization and Admin
+
+--- PAGE 28 (ocr) ---
+| Step 9: Define a Directly Connected Host Route for the NCST Session
+| If you are not using RouteD, you need to configure a directly-connected static host
+| route using the GATEWAY statement in hiq.PROFILE.TCPIP. For example, if you
+| are using SNALINK as the host route and have the IP addresses shown in
+
+t Figure 21 on page 577, the GATEWAY statement might look like this:
+|
+|
+|
+
+GATEWAY
+3 net_number first_hop link_name packet_size subnet_mask subnet_value
+9.67.116.65 . SNALINK 32758 HOST
+
+| See “GATEWAY statement” on page 107 and the GATEWAY syntax information
+| on page 589 for more information about configuring GATEWAYS statements.
+
+Note: The host routes on the MVS host are managed by TCP/IP as defined on
+the GATEWAY statement or by RouteD as defined on the
+BSDROUTINGPARMS statement. NCPROUTE does not manage the host
+routes on the MVS host. It only manages the routes on the NCP clients.
+
+Controlling the NCPROUTE Address Space with the MODIFY
+Command
+You can control most of the functions of the NCPROUTE address space from the
+operator's console using the MODIFY command. Following is the correct syntax
+and valid parameters for the NCPROUTE address space.
+
+| MODIFY Command—NCPROUTE Address Space
+| Use the MODIFY command to pass parameters to the NCPROUTE address space.
+
+| Syntax
+| >> me FY: ‘procname—, C=client: ><
+| F +-PARMS=parms-
+| t-PROFILE-
+| T-QUERY:
+I [GATEWAYS
+| [GATEWAYS , DELETE
+| TABLES ————___
+| Parameters
+| procname
+| The member name of the cataloged procedure used to start the RouteD
+| server.
+client
+
+The target client NCP's name or IP address. A value of zero indicates all
+clients. This parameter can be issued at once to indicate that NCPROUTE is
+to process modify commands for this client or for all clients.
+
+| parms
+I Any one or more of the following separated by a space. Enclosing the parms
+| specified in single quotes or preceeding by a slash (/) is optional.
+
+| -g Enable default route broadcasting.
+I -9q Disable default route broadcasting.
+| -f Flush all indirect routes known from IP routing tables.
+
+596 TCP/IP V3R2 for MVS: Customization and Admin
+
+--- PAGE 29 (ocr) ---
+host 192.10.10.2 gateway 192.10.20.2 metric 2 passive
+
+Configuring an External Route
+
+Using Figure 23, assume that your NCP client ncp1 is channel-attached to an MVS
+host running an NCPROUTE server. The other two NCP clients ncp2 and ncp3, are
+also running a RIP server. Your NCPROUTE server normally learns a route to
+ncp3 from ncp2, because ncp2 is running a RIP server. You might not want ncp1 to
+route to ncp3 for security reasons. For example, a university might want to prevent
+student hosts from routing to administrative hosts.
+
+To prevent your NCPROUTE server from adding a route to ncp3, add an external
+route to the NCPROUTE gateways data set. This is the data set defined by the
+GATEWAYS_PDS statement in the NCPROUTE profile. You can use either of the
+following gateway statements:
+
+host ncp3 gateway ncp2 metric 2 external
+
+host 192.10.10.2 gateway 192.10.20.2 metric 2 external
+
+Configuring an Active Gateway
+
+1585.80.10
+
+Figure 24. Configuring an Active Gateway
+
+As shown in Figure 24, assume that your NCP client is ncp1, which is
+channel-attached to an MVS host running an NCPROUTE server. devicel is a
+router that does not support broadcasting (for example, HYPERchannel). Also,
+assume that ncp1 is channel-connected to devicel as a hyperchannel device and
+that it will perform translation of an internet address to the hyperchannel link's hard-
+ware address. Assume that ncp1 uses 155.80.10.1 as the local address for the
+hyperchannel link. For NCPROUTE to communicate with devicel by point-to-point
+transmissions to the gateway address 155.80.10.2, define an active gateway in the
+NCPROUTE data set for the NCP client ncp1. This is the data set defined by the
+GATEWAYS _PDS statement in the NCPROUTE profile. For example:
+
+active active gateway 155.80.10.2 metric 1 active
+
+Notice the pair of IP addresses for the hyperchannel link. This gives an illusion of
+a point-to-point link to NCPROUTE. NCPROUTE will still treat the hyperchannel
+link as non point-to-point, but it will use the gateway address 155.80.10.2 as the
+broadcast address to reach the destination network.
+
+594 TCP/IP VaR2 for MVS: Customization and Admin

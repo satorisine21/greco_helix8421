@@ -1,0 +1,31 @@
+services:
+  greco-db:
+    image: postgres:16
+    container_name: greco-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: greco
+      POSTGRES_PASSWORD: greco
+      POSTGRES_DB: greco_lab
+    ports:
+      - "5432:5432"
+    volumes:
+      - greco_db_data:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d
+
+  greco-lab:
+    build:
+      context: ./grecoarmour21
+      dockerfile: Dockerfile
+    container_name: greco-lab
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://greco:greco@greco-db:5432/greco_lab
+    ports:
+      - "3000:3000"
+    depends_on:
+      - greco-db
+
+volumes:
+  greco_db_data:
+
