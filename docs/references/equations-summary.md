@@ -1,7 +1,7 @@
 # Equations Reference Summary
 
-Generated: 2026-02-14T19:11:16
-Source canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
+Generated: 2026-02-17T22:56:47
+Source canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 Total references: 6
 
 ## Ranked References
@@ -28,25 +28,25 @@ Total references: 6
 ### Grecochelix latex main list (1).pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\Grecochelix latex main list (1).pdf`
 ```text
-pdf cached with method=skipped_crossdevice, but no text extracted
+pdf cached with method=none, but no text extracted
 ```
 
 ### Grecochelix latex main list.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\Grecochelix latex main list.pdf`
 ```text
-pdf cached with method=skipped_crossdevice, but no text extracted
+pdf cached with method=none, but no text extracted
 ```
 
 ### greco_master_equations_full.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_master_equations_full.pdf`
 ```text
-pdf cached with method=skipped_crossdevice, but no text extracted
+pdf cached with method=none, but no text extracted
 ```
 
 ### greco_helix_equations_pipeline.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_helix_equations_pipeline.pdf`
 ```text
-pdf cached with method=skipped_crossdevice, but no text extracted
+pdf cached with method=none, but no text extracted
 ```
 
 ### Grecochelix latex main list.docx
@@ -58,6 +58,6 @@ Below is exactly what you need: a single, consistent, consolidated notation set 
 ### GRECO_Master_Equations_Watch.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\FEF1-A987\Download\GRECO_Master_Equations_Watch.pdf`
 ```text
-pdf cached with method=skipped_crossdevice, but no text extracted
+pdf cached with method=none, but no text extracted
 ```
 

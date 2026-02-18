@@ -1,14 +1,14 @@
 # Spec Reference Summary
 
-Generated: 2026-02-14T09:16:10
-Source canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
+Generated: 2026-02-17T22:56:47
+Source canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 Total references: 26
 
 ## Ranked References
-1. dup=3 size=6,916 `greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
+1. dup=2 size=6,916 `greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
    path: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
    modified: `2025-11-28T05:34:08`
-2. dup=3 size=6,916 `greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
+2. dup=2 size=6,916 `greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
    path: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
    modified: `2025-11-28T05:35:14`
 3. dup=2 size=6,916 `greco_developer_integration_manual_phase_omega1 (1) (3).pdf`
@@ -88,25 +88,25 @@ Total references: 26
 ### greco_developer_integration_manual_phase_omega1 (1) (1).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
 ```text
-GRECO Developer Integration Manual (Python, Phase Ω1) This manual describes how to integrate the GRECO system into a Python-based workflow. It assumes you have the following modules available in your project: - greco_gfv_codec.py - greco_thumbnail_verm45.py - greco_visual_engine.py - greco_multi_mirror.py - greco_monte_carlo.py - greco_hardware_tensor.py The focus is on practical usage: how to construct identities, transform them, visualize them, and connect them to numerical and hardware-oriented pipelines. 1. ENVIRONMENT SETUP -------------------- 1.1 Python Version GRECO core modules are compatible with Python 3.8+. 1.2 Dependencies Required: - Python 3.x - NumPy Optional (for plotting): - matplotlib Example installation: pip install numpy matplotlib 1.3 Project Layout Place the GRECO modules in a directory on your PYTHONPATH, for example: greco_gfv_codec.py greco_thumbnail_verm45.py greco_visual_engine.py greco_multi_mirror.py greco_monte_carlo.py greco_hardware_tensor.py Then, in your scripts or notebooks, you can import them directly. 2. CORE GFV / GFH USAGE ----------------------- 2.1 Profiles and Construction Import the core codec: from greco_gfv_codec import GFVProfile, GFV, build_gfv, example_profile Retrieve or define a profile: profile = example_profile() Build a GFV from category blocks: gfv = build_gfv( profile, sg_blocks=[3141], geom_blocks=[1000, 2000, 3000, 4000, 0, 0, 0, 0], vib_blocks=[100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 2000, 3000], flow_blocks=[1234, 5678, 1111, 2222], meta_blocks=[1, 2, 3, 4, 5, 6, 7], ) Print a human-readable representation: print(gfv.as_string()) 2.2 GFH Hex Representation Convert GFV to hex: gfh = gfv.to_hex() Rebuild from hex: gfv2 = GFV.from_hex(gfh, profile) 3. THUMBNAILS AND VERM45 ------------------------ 3.1
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### greco_developer_integration_manual_phase_omega1 (1) (2).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
 ```text
-GRECO Developer Integration Manual (Python, Phase Ω1) This manual describes how to integrate the GRECO system into a Python-based workflow. It assumes you have the following modules available in your project: - greco_gfv_codec.py - greco_thumbnail_verm45.py - greco_visual_engine.py - greco_multi_mirror.py - greco_monte_carlo.py - greco_hardware_tensor.py The focus is on practical usage: how to construct identities, transform them, visualize them, and connect them to numerical and hardware-oriented pipelines. 1. ENVIRONMENT SETUP -------------------- 1.1 Python Version GRECO core modules are compatible with Python 3.8+. 1.2 Dependencies Required: - Python 3.x - NumPy Optional (for plotting): - matplotlib Example installation: pip install numpy matplotlib 1.3 Project Layout Place the GRECO modules in a directory on your PYTHONPATH, for example: greco_gfv_codec.py greco_thumbnail_verm45.py greco_visual_engine.py greco_multi_mirror.py greco_monte_carlo.py greco_hardware_tensor.py Then, in your scripts or notebooks, you can import them directly. 2. CORE GFV / GFH USAGE ----------------------- 2.1 Profiles and Construction Import the core codec: from greco_gfv_codec import GFVProfile, GFV, build_gfv, example_profile Retrieve or define a profile: profile = example_profile() Build a GFV from category blocks: gfv = build_gfv( profile, sg_blocks=[3141], geom_blocks=[1000, 2000, 3000, 4000, 0, 0, 0, 0], vib_blocks=[100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 2000, 3000], flow_blocks=[1234, 5678, 1111, 2222], meta_blocks=[1, 2, 3, 4, 5, 6, 7], ) Print a human-readable representation: print(gfv.as_string()) 2.2 GFH Hex Representation Convert GFV to hex: gfh = gfv.to_hex() Rebuild from hex: gfv2 = GFV.from_hex(gfh, profile) 3. THUMBNAILS AND VERM45 ------------------------ 3.1
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### greco_developer_integration_manual_phase_omega1 (1) (3).pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_developer_integration_manual_phase_omega1 (1) (3).pdf`
 ```text
-pdf text extraction failed (embedded text + OCR unavailable)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### greco_developer_integration_manual_phase_omega1 (1).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1).pdf`
 ```text
-GRECO Developer Integration Manual (Python, Phase Ω1) This manual describes how to integrate the GRECO system into a Python-based workflow. It assumes you have the following modules available in your project: - greco_gfv_codec.py - greco_thumbnail_verm45.py - greco_visual_engine.py - greco_multi_mirror.py - greco_monte_carlo.py - greco_hardware_tensor.py The focus is on practical usage: how to construct identities, transform them, visualize them, and connect them to numerical and hardware-oriented pipelines. 1. ENVIRONMENT SETUP -------------------- 1.1 Python Version GRECO core modules are compatible with Python 3.8+. 1.2 Dependencies Required: - Python 3.x - NumPy Optional (for plotting): - matplotlib Example installation: pip install numpy matplotlib 1.3 Project Layout Place the GRECO modules in a directory on your PYTHONPATH, for example: greco_gfv_codec.py greco_thumbnail_verm45.py greco_visual_engine.py greco_multi_mirror.py greco_monte_carlo.py greco_hardware_tensor.py Then, in your scripts or notebooks, you can import them directly. 2. CORE GFV / GFH USAGE ----------------------- 2.1 Profiles and Construction Import the core codec: from greco_gfv_codec import GFVProfile, GFV, build_gfv, example_profile Retrieve or define a profile: profile = example_profile() Build a GFV from category blocks: gfv = build_gfv( profile, sg_blocks=[3141], geom_blocks=[1000, 2000, 3000, 4000, 0, 0, 0, 0], vib_blocks=[100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 2000, 3000], flow_blocks=[1234, 5678, 1111, 2222], meta_blocks=[1, 2, 3, 4, 5, 6, 7], ) Print a human-readable representation: print(gfv.as_string()) 2.2 GFH Hex Representation Convert GFV to hex: gfh = gfv.to_hex() Rebuild from hex: gfv2 = GFV.from_hex(gfh, profile) 3. THUMBNAILS AND VERM45 ------------------------ 3.1
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### SATORI CORE SPEC — DRAFT RUN 1 tm4.docx
@@ -124,7 +124,7 @@ SECTION 7 — MATHEMATICAL DEFINITIONS --- SECTION 7 — MATHEMATICAL FORMALISM 
 ### greco_master_framework_v1_1.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_master_framework_v1_1.pdf`
 ```text
-pdf text extraction failed (embedded text + OCR unavailable)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### SATORI CORE SPEC — DRAFT RUN 1tm3.docx
@@ -136,7 +136,7 @@ SATORI CORE SPEC — DRAFT RUN 1 SECTION 6 — OPERATIONAL PHASES (FULL PIPELINE
 ### greco_developer_integration_manual_phase_omega1 (1) (7).pdf
 Source: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\greco_developer_integration_manual_phase_omega1 (1) (7).pdf`
 ```text
-GRECO Developer Integration Manual (Python, Phase Ω1) This manual describes how to integrate the GRECO system into a Python-based workflow. It assumes you have the following modules available in your project: - greco_gfv_codec.py - greco_thumbnail_verm45.py - greco_visual_engine.py - greco_multi_mirror.py - greco_monte_carlo.py - greco_hardware_tensor.py The focus is on practical usage: how to construct identities, transform them, visualize them, and connect them to numerical and hardware-oriented pipelines. 1. ENVIRONMENT SETUP -------------------- 1.1 Python Version GRECO core modules are compatible with Python 3.8+. 1.2 Dependencies Required: - Python 3.x - NumPy Optional (for plotting): - matplotlib Example installation: pip install numpy matplotlib 1.3 Project Layout Place the GRECO modules in a directory on your PYTHONPATH, for example: greco_gfv_codec.py greco_thumbnail_verm45.py greco_visual_engine.py greco_multi_mirror.py greco_monte_carlo.py greco_hardware_tensor.py Then, in your scripts or notebooks, you can import them directly. 2. CORE GFV / GFH USAGE ----------------------- 2.1 Profiles and Construction Import the core codec: from greco_gfv_codec import GFVProfile, GFV, build_gfv, example_profile Retrieve or define a profile: profile = example_profile() Build a GFV from category blocks: gfv = build_gfv( profile, sg_blocks=[3141], geom_blocks=[1000, 2000, 3000, 4000, 0, 0, 0, 0], vib_blocks=[100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 2000, 3000], flow_blocks=[1234, 5678, 1111, 2222], meta_blocks=[1, 2, 3, 4, 5, 6, 7], ) Print a human-readable representation: print(gfv.as_string()) 2.2 GFH Hex Representation Convert GFV to hex: gfh = gfv.to_hex() Rebuild from hex: gfv2 = GFV.from_hex(gfh, profile) 3. THUMBNAILS AND VERM45 ------------------------ 3.1
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 
 ### SATORI CORE SPEC — DRAFT RUN 1 tm2.docx
@@ -154,6 +154,6 @@ SATORI CORE SPEC — DRAFT RUN 1 SECTION 7 — MATHEMATICAL DEFINITIONS &amp; FO
 ### greco_gfv_spec_v1_0.pdf
 Source: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_gfv_spec_v1_0.pdf`
 ```text
-pdf text extraction failed (embedded text + OCR unavailable)
+pdf text not cached yet; run scripts/build-pdf-ocr-cache.py for this source
 ```
 

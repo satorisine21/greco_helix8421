@@ -7,12 +7,17 @@ param(
     "D:\",
     "E:\"
   ),
-  [string]$OutDir = "C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\knowledge",
+  [string]$OutDir = "",
   [switch]$Hash
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
+
+if ([string]::IsNullOrWhiteSpace($OutDir)) {
+  $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
+  $OutDir = Join-Path $repoRoot "archive_roundups\knowledge"
+}
 
 function Get-DocxText {
   param([string]$Path)
@@ -61,7 +66,7 @@ function Classify-Topic {
   if ($n -match "uspto|patent|invention|summary") { return "patent" }
   if ($n -match "whitepaper|framework|manual|spec|integration") { return "spec" }
   if ($n -match "office lens|scan|scanner|hpscans") { return "scans" }
-  if ($n -match "chatgpt|gpt") { return "gpt_assets" }
+  if ($n -match "chatgpt|gpt|clip[\s_-]*rip|cliprip|convo|conversation") { return "gpt_assets" }
   if ($n -match "satori|ibmarchive|archive") { return "archive" }
   return "general"
 }
@@ -89,42 +94,66 @@ $manifestPath = Join-Path $OutDir "greco_satori_manifest_$stamp.csv"
 $snippetsPath = Join-Path $OutDir "greco_satori_snippets_$stamp.md"
 $dupesPath = Join-Path $OutDir "greco_satori_duplicates_$stamp.csv"
 $reportPath = Join-Path $OutDir "greco_satori_repo_candidates_$stamp.md"
+$manifestLatestPath = Join-Path $OutDir "greco_satori_manifest_latest.csv"
+$snippetsLatestPath = Join-Path $OutDir "greco_satori_snippets_latest.md"
+$reportLatestPath = Join-Path $OutDir "greco_satori_repo_candidates_latest.md"
+$nameSizeDupesPath = Join-Path $OutDir "manifest_name_size_duplicates.csv"
 
-$namePattern = "(?i)greco|satori|gpt|chatgpt|ibm|helix|chalex"
+$namePattern = "(?i)greco|satori|gpt|chatgpt|ibm|helix|chalex|clip[\s_-]*rip|cliprip|convo|conversation"
 $extAllowed = @(".doc", ".docx", ".pdf", ".txt", ".md", ".rtf", ".jpg", ".jpeg", ".png", ".heic")
 
 $rows = New-Object System.Collections.Generic.List[Object]
 
 foreach ($root in $Roots) {
   if (-not (Test-Path $root)) { continue }
-  Get-ChildItem -Path $root -Recurse -File -ErrorAction SilentlyContinue | ForEach-Object {
-    $ext = $_.Extension.ToLowerInvariant()
-    if ($extAllowed -notcontains $ext) { return }
-    if ($_.Name -notmatch $namePattern -and $_.FullName -notmatch $namePattern) { return }
+  foreach ($file in (Get-ChildItem -Path $root -Recurse -File -ErrorAction SilentlyContinue)) {
+    $ext = $file.Extension.ToLowerInvariant()
+    if ($extAllowed -notcontains $ext) { continue }
+    if ($file.Name -notmatch $namePattern -and $file.FullName -notmatch $namePattern) { continue }
 
     $hashValue = ""
     if ($Hash) {
-      try { $hashValue = (Get-FileHash -Algorithm SHA256 -Path $_.FullName -ErrorAction Stop).Hash.ToLowerInvariant() } catch { $hashValue = "" }
+      try { $hashValue = (Get-FileHash -Algorithm SHA256 -Path $file.FullName -ErrorAction Stop).Hash.ToLowerInvariant() } catch { $hashValue = "" }
     }
 
-    $topic = Classify-Topic -Name $_.Name -Path $_.FullName
+    $topic = Classify-Topic -Name $file.Name -Path $file.FullName
     $type = Classify-Type -Ext $ext
     $rows.Add([pscustomobject]@{
       root_path = $root
-      full_path = $_.FullName
-      directory_path = $_.DirectoryName
-      file_name = $_.Name
+      full_path = $file.FullName
+      directory_path = $file.DirectoryName
+      file_name = $file.Name
       extension = $ext
       file_type = $type
       topic = $topic
-      bytes = $_.Length
-      modified_at = $_.LastWriteTime.ToString("s")
+      bytes = $file.Length
+      modified_at = $file.LastWriteTime.ToString("s")
       sha256 = $hashValue
     }) | Out-Null
   }
 }
 
 $rows | Sort-Object full_path | Export-Csv -NoTypeInformation -Encoding UTF8 -Path $manifestPath
+$rows | Sort-Object full_path | Export-Csv -NoTypeInformation -Encoding UTF8 -Path $manifestLatestPath
+
+$rows |
+  Group-Object { "$($_.file_name), $($_.bytes)" } |
+  Where-Object { $_.Count -gt 1 } |
+  ForEach-Object {
+    foreach ($item in $_.Group) {
+      [pscustomobject]@{
+        duplicate_key = $_.Name
+        duplicate_count = $_.Count
+        full_path = $item.full_path
+        file_name = $item.file_name
+        extension = $item.extension
+        bytes = $item.bytes
+        topic = $item.topic
+      }
+    }
+  } |
+  Sort-Object duplicate_key, full_path |
+  Export-Csv -NoTypeInformation -Encoding UTF8 -Path $nameSizeDupesPath
 
 $snippets = New-Object System.Collections.Generic.List[string]
 $snippets.Add("# Greco/Satori Text Snippets") | Out-Null
@@ -145,6 +174,7 @@ foreach ($row in $snippetTargets) {
   $snippets.Add("") | Out-Null
 }
 $snippets -join "`n" | Set-Content -Encoding UTF8 -Path $snippetsPath
+$snippets -join "`n" | Set-Content -Encoding UTF8 -Path $snippetsLatestPath
 
 if ($Hash) {
   $rows |
@@ -197,9 +227,14 @@ $report.Add("- Scanner evidence set: map scans + duplicate hashes for cleanup an
 $report.Add("- GPT image history set: move gpt_assets images to data/gpt_images/ with EXIF/date metadata.") | Out-Null
 
 $report -join "`n" | Set-Content -Encoding UTF8 -Path $reportPath
+$report -join "`n" | Set-Content -Encoding UTF8 -Path $reportLatestPath
 
 Write-Output "MANIFEST=$manifestPath"
 Write-Output "SNIPPETS=$snippetsPath"
 if ($Hash) { Write-Output "DUPLICATES=$dupesPath" }
 Write-Output "REPORT=$reportPath"
+Write-Output "MANIFEST_LATEST=$manifestLatestPath"
+Write-Output "SNIPPETS_LATEST=$snippetsLatestPath"
+Write-Output "REPORT_LATEST=$reportLatestPath"
+Write-Output "DUPLICATES_NAME_SIZE=$nameSizeDupesPath"
 Write-Output "TOTAL_FILES=$($rows.Count)"

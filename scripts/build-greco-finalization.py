@@ -111,7 +111,7 @@ def classify_focus(name: str, full_path: str) -> str:
         return "specs"
     if any(k in s for k in ("scan", "office lens", "hpscans")):
         return "scans"
-    if any(k in s for k in ("gpt", "chatgpt")):
+    if any(k in s for k in ("gpt", "chatgpt", "clip rip", "cliprip", "conversation", "convo")):
         return "gpt_assets"
     return "general"
 

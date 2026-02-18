@@ -1,0 +1,2 @@
+﻿# Greco/Satori Text Snippets
+

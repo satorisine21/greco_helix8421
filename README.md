@@ -67,6 +67,10 @@ Build a local dossier from Word/PDF/images tagged around Greco/Satori/GPT:
 
 `powershell -ExecutionPolicy Bypass -File .\scripts\harvest-greco-assets.ps1 -Hash`
 
+Target specific roots (recommended for focused passes that include Google Drive imports, Word docs, saved GPT chats like `clip rip`, and photo folders):
+
+`powershell -ExecutionPolicy Bypass -File .\scripts\harvest-greco-assets.ps1 -Hash -Roots "C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive","C:\Users\Sator\OneDrive\Documents","C:\Users\Sator\OneDrive\Pictures","C:\Users\Sator\CrossDevice"`
+
 Outputs in `archive_roundups/knowledge/`:
 - Manifest CSV
 - Snippets Markdown (from `.docx`, `.txt`, `.md`)

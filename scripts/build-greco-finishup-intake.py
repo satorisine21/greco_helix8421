@@ -26,6 +26,11 @@ KEYWORDS = (
     "scan",
     "office lens",
     "gpt",
+    "chatgpt",
+    "clip rip",
+    "cliprip",
+    "convo",
+    "conversation",
 )
 
 DRIVE_HINTS = (

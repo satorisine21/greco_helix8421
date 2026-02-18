@@ -1,8 +1,8 @@
 # Reference Material Index
 
-Generated: 2026-02-17T19:40:05
-Source master: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\ibm_archive_master.csv`
-Canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
+Generated: 2026-02-17T22:56:46
+Source master: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consolidated\ibm_archive_master.csv`
+Canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consolidated\canonical_reference_map.csv`
 
 ## Canonical Counts
 - Total canonical references: 1105
@@ -15,8 +15,8 @@ Canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\co
 - patent: 4
 
 ## Spec Top References
-- dup=3 size=6,916 :: `greco_developer_integration_manual_phase_omega1 (1) (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
-- dup=3 size=6,916 :: `greco_developer_integration_manual_phase_omega1 (1) (2).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
+- dup=2 size=6,916 :: `greco_developer_integration_manual_phase_omega1 (1) (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
+- dup=2 size=6,916 :: `greco_developer_integration_manual_phase_omega1 (1) (2).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
 - dup=2 size=6,916 :: `greco_developer_integration_manual_phase_omega1 (1) (3).pdf` :: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\greco_developer_integration_manual_phase_omega1 (1) (3).pdf`
 - dup=2 size=6,916 :: `greco_developer_integration_manual_phase_omega1 (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1).pdf`
 - dup=1 size=13,865 :: `SATORI CORE SPEC — DRAFT RUN 1 tm4.docx` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\SATORI CORE SPEC — DRAFT RUN 1 tm4.docx`
@@ -83,8 +83,8 @@ Canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\co
 - dup=1 size=13,275,544 :: `Library Document Station (13).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\Library Document Station (13).pdf`
 
 ## Scans Top References
+- dup=3 size=9,556,138 :: `2025_08_08 11_21 PM Office Lens.docx` :: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Pictures\ChatGPT\2025_08_08 11_21 PM Office Lens.docx`
 - dup=3 size=989,746 :: `2025_08_17 5_46 AM Office Lens (7).jpg` :: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Pictures (1)\Pictures\ChatGPT\2025_08_17 5_46 AM Office Lens (7).jpg`
-- dup=2 size=9,556,138 :: `2025_08_08 11_21 PM Office Lens.docx` :: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Pictures\ChatGPT\2025_08_08 11_21 PM Office Lens.docx`
 - dup=2 size=9,148,751 :: `2025_08_08 11_00 PM Office Lens.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\Pictures\Satori_Shiden_Archive_Uploads\2025_08_08 11_00 PM Office Lens.pdf`
 - dup=2 size=1,020,100 :: `scanibm internal0001.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\HPSCANS\scanibm internal0001.pdf`
 - dup=2 size=892,426 :: `Copy of Scanned_20250516-0620-13.jpg` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\Satori_Shiden_Archive_Uploads\Copy of Scanned_20250516-0620-13.jpg`
@@ -98,6 +98,7 @@ Canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\co
 - dup=2 size=347,112 :: `scanibmisg0001.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\HPSCANS\scanibmisg0001.pdf`
 - dup=2 size=335,557 :: `scan0030.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\Satori_Shiden_Archive_Uploads\scan0030.pdf`
 - dup=2 size=248,725 :: `scan0035.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\satori21\scan0035.pdf`
+- dup=2 size=215,987 :: `greco10ai chpt 19 -.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\GRECO_MEDIA_STAGING_2026-02-14\scanner_pdfs\greco10ai chpt 19 -.pdf`
 - dup=1 size=33,075,399 :: `scan0018 (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\consolidate all satori\Satori_Shiden_Archive_Uploads (1)\scan0018 (1).pdf`
 - dup=1 size=33,075,399 :: `scan0018.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\Pictures\Satori_Shiden_Archive_Uploads\scan0018.pdf`
 - dup=1 size=31,977,077 :: `scan0017 (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\consolidate all satori\Satori_Shiden_Archive_Uploads (1)\scan0017 (1).pdf`
@@ -107,7 +108,6 @@ Canonical map: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\co
 - dup=1 size=26,800,573 :: `scan0019.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\Pictures\Satori_Shiden_Archive_Uploads\scan0019.pdf`
 - dup=1 size=23,295,885 :: `scan0016 (1).pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\consolidate all satori\Satori_Shiden_Archive_Uploads (1)\scan0016 (1).pdf`
 - dup=1 size=23,295,885 :: `scan0016.pdf` :: `C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\Pictures\Satori_Shiden_Archive_Uploads\scan0016.pdf`
-- dup=1 size=21,096,203 :: `2025_08_07 3_02 PM Office Lens.docx` :: `C:\Users\ASSUR\OneDrive\Documents\GPTPDF2121\Office Lens\2025_08_07 3_02 PM Office Lens.docx`
 
 ## General Top References
 - dup=2 size=5,484,195 :: `G320-9705-01_The_IBM_3090_May87.pdf` :: `C:\Users\Sator\CrossDevice\Joseph's A16\storage\Download\G320-9705-01_The_IBM_3090_May87.pdf`
