@@ -13,6 +13,7 @@ param(
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
+Add-Type -AssemblyName System.IO.Compression.FileSystem | Out-Null
 
 if ([string]::IsNullOrWhiteSpace($OutDir)) {
   $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
@@ -84,6 +85,7 @@ function Classify-Type {
     ".jpeg" { "image"; break }
     ".png"  { "image"; break }
     ".heic" { "image"; break }
+    ".zip"  { "archive_zip"; break }
     default { "other" }
   }
 }
@@ -100,7 +102,8 @@ $reportLatestPath = Join-Path $OutDir "greco_satori_repo_candidates_latest.md"
 $nameSizeDupesPath = Join-Path $OutDir "manifest_name_size_duplicates.csv"
 
 $namePattern = "(?i)greco|satori|gpt|chatgpt|ibm|helix|chalex|clip[\s_-]*rip|cliprip|convo|conversation"
-$extAllowed = @(".doc", ".docx", ".pdf", ".txt", ".md", ".rtf", ".jpg", ".jpeg", ".png", ".heic")
+$extAllowed = @(".doc", ".docx", ".pdf", ".txt", ".md", ".rtf", ".jpg", ".jpeg", ".png", ".heic", ".zip", ".csv", ".json")
+$zipMemberExtAllowed = @(".doc", ".docx", ".pdf", ".txt", ".md", ".rtf", ".jpg", ".jpeg", ".png", ".heic", ".csv", ".json", ".zip")
 
 $rows = New-Object System.Collections.Generic.List[Object]
 
@@ -109,7 +112,41 @@ foreach ($root in $Roots) {
   foreach ($file in (Get-ChildItem -Path $root -Recurse -File -ErrorAction SilentlyContinue)) {
     $ext = $file.Extension.ToLowerInvariant()
     if ($extAllowed -notcontains $ext) { continue }
-    if ($file.Name -notmatch $namePattern -and $file.FullName -notmatch $namePattern) { continue }
+    $pathMatched = ($file.Name -match $namePattern -or $file.FullName -match $namePattern)
+
+    if ($ext -eq ".zip") {
+      try {
+        $zip = [IO.Compression.ZipFile]::OpenRead($file.FullName)
+        try {
+          foreach ($entry in $zip.Entries) {
+            if ([string]::IsNullOrWhiteSpace($entry.Name)) { continue }
+            $entryExt = [IO.Path]::GetExtension($entry.Name).ToLowerInvariant()
+            if ([string]::IsNullOrWhiteSpace($entryExt)) { continue }
+            if ($zipMemberExtAllowed -notcontains $entryExt) { continue }
+            $entrySignal = "$($entry.FullName) $($file.FullName)"
+            if (-not $pathMatched -and $entrySignal -notmatch $namePattern) { continue }
+
+            $rows.Add([pscustomobject]@{
+              root_path = $root
+              full_path = "$($file.FullName)::$($entry.FullName)"
+              directory_path = $file.FullName
+              file_name = $entry.Name
+              extension = $entryExt
+              file_type = "zip_member"
+              topic = Classify-Topic -Name $entry.Name -Path $entrySignal
+              bytes = $entry.Length
+              modified_at = $entry.LastWriteTime.DateTime.ToString("s")
+              sha256 = ""
+            }) | Out-Null
+          }
+        } finally {
+          $zip.Dispose()
+        }
+      } catch {
+      }
+    }
+
+    if (-not $pathMatched) { continue }
 
     $hashValue = ""
     if ($Hash) {
