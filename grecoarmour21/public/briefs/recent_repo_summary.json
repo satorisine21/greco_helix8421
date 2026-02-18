@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-02-17T18:50:53",
-  "previous_generated_at": "2026-02-17T18:50:11",
+  "generated_at": "2026-02-17T19:40:06",
+  "previous_generated_at": "2026-02-17T18:50:53",
   "intake": {
     "pass_1": {
       "scanned_files": 36,
       "recent_candidates": 24
     },
     "pass_2": {
-      "changed_or_new": 0
+      "changed_or_new": 9
     },
     "pass_3": {
-      "targets_selected": 1
+      "targets_selected": 3
     }
   },
   "metrics": {
@@ -23,54 +23,54 @@
   },
   "latest_material_changes": [
     {
-      "path": "docs/greco-master-brief.md",
-      "modified_at": "2026-02-17T18:47:32",
-      "bytes": "1141"
-    },
-    {
       "path": "docs/greco-next-step-loop.md",
-      "modified_at": "2026-02-17T18:47:31",
+      "modified_at": "2026-02-17T19:40:06",
       "bytes": "6129"
     },
     {
       "path": "docs/greco-finishup-intake.md",
-      "modified_at": "2026-02-17T18:47:31",
+      "modified_at": "2026-02-17T19:40:05",
       "bytes": "15659"
     },
     {
       "path": "archive_roundups/consolidated/greco_finishup_intake.csv",
-      "modified_at": "2026-02-17T18:47:31",
+      "modified_at": "2026-02-17T19:40:05",
       "bytes": "75257"
     },
     {
       "path": "docs/reference-material-index.md",
-      "modified_at": "2026-02-17T18:47:30",
+      "modified_at": "2026-02-17T19:40:05",
       "bytes": "23074"
     },
     {
       "path": "archive_roundups/consolidated/canonical_reference_map.csv",
-      "modified_at": "2026-02-17T18:47:30",
+      "modified_at": "2026-02-17T19:40:05",
       "bytes": "317681"
     },
     {
       "path": "docs/greco-finalization-brief.md",
-      "modified_at": "2026-02-17T18:47:30",
+      "modified_at": "2026-02-17T19:40:05",
       "bytes": "5347"
     },
     {
       "path": "docs/ibm-archive-consolidation-brief.md",
-      "modified_at": "2026-02-17T18:47:28",
+      "modified_at": "2026-02-17T19:40:04",
       "bytes": "5287"
     },
     {
       "path": "archive_roundups/consolidated/ibm_archive_master.csv",
-      "modified_at": "2026-02-17T18:47:28",
+      "modified_at": "2026-02-17T19:40:04",
       "bytes": "897452"
     },
     {
       "path": "archive_roundups/consolidated/assur_ibm_inventory.csv",
-      "modified_at": "2026-02-17T18:47:28",
+      "modified_at": "2026-02-17T19:40:04",
       "bytes": "470657"
+    },
+    {
+      "path": "docs/greco-master-brief.md",
+      "modified_at": "2026-02-17T18:47:32",
+      "bytes": "1141"
     },
     {
       "path": "archive_roundups/consolidated/out/ibm_archive_master.csv.sha256.txt",
@@ -143,12 +143,77 @@
       "bytes": "25343"
     }
   ],
-  "changed_since_last_run": [],
+  "changed_since_last_run": [
+    {
+      "path": "docs/greco-next-step-loop.md",
+      "modified_at": "2026-02-17T19:40:06",
+      "bytes": "6129",
+      "change": "updated_since_last_run"
+    },
+    {
+      "path": "docs/greco-finishup-intake.md",
+      "modified_at": "2026-02-17T19:40:05",
+      "bytes": "15659",
+      "change": "updated_since_last_run"
+    },
+    {
+      "path": "archive_roundups/consolidated/greco_finishup_intake.csv",
+      "modified_at": "2026-02-17T19:40:05",
+      "bytes": "75257",
+      "change": "updated_since_last_run"
+    },
+    {
+      "path": "docs/reference-material-index.md",
+      "modified_at": "2026-02-17T19:40:05",
+      "bytes": "23074",
+      "change": "updated_since_last_run"
+    },
+    {
+      "path": "archive_roundups/consolidated/canonical_reference_map.csv",
+      "modified_at": "2026-02-17T19:40:05",
+      "bytes": "317681",
+      "change": "updated_since_last_run"
+    },
+    {
+      "path": "docs/greco-finalization-brief.md",
+      "modified_at": "2026-02-17T19:40:05",
+      "bytes": "5347",
+      "change": "updated_since_last_run"
+    },
+    {
+      "path": "docs/ibm-archive-consolidation-brief.md",
+      "modified_at": "2026-02-17T19:40:04",
+      "bytes": "5287",
+      "change": "updated_since_last_run"
+    },
+    {
+      "path": "archive_roundups/consolidated/ibm_archive_master.csv",
+      "modified_at": "2026-02-17T19:40:04",
+      "bytes": "897452",
+      "change": "updated_since_last_run"
+    },
+    {
+      "path": "archive_roundups/consolidated/assur_ibm_inventory.csv",
+      "modified_at": "2026-02-17T19:40:04",
+      "bytes": "470657",
+      "change": "updated_since_last_run"
+    }
+  ],
   "application_decisions": [
     {
-      "target": "reports/recent_repo_summary.md",
-      "impacted_materials": 0,
-      "decision": "sync_report_only"
+      "target": "app/docs/recent_repo_summary.md",
+      "impacted_materials": 9,
+      "decision": "sync"
+    },
+    {
+      "target": "grecoarmour21/public/briefs/recent_repo_summary.json",
+      "impacted_materials": 9,
+      "decision": "sync"
+    },
+    {
+      "target": "grecoarmour21/public/briefs/recent_repo_summary.md",
+      "impacted_materials": 9,
+      "decision": "sync"
     }
   ]
 }

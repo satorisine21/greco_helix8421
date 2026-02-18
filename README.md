@@ -134,9 +134,13 @@ Output:
 
 ## Repo material sync loop
 
-Detect latest generated/uploaded material and sync a concise summary into consumer repos:
+Run a 3-pass intake (scan -> delta -> application decisions), then sync a concise summary into consumer repos:
 
 `python .\scripts\sync-repo-materials.py`
+
+Optional:
+
+`python .\scripts\sync-repo-materials.py --limit 40`
 
 Outputs:
 - `reports/recent_repo_summary.md`

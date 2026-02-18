@@ -1,6 +1,6 @@
 # Recent Repo Summary
 
-Generated: 2026-02-17T18:50:53
+Generated: 2026-02-17T19:40:06
 
 ## Material Snapshot
 - `greco_finishup_intake.csv` rows: 240
@@ -10,21 +10,21 @@ Generated: 2026-02-17T18:50:53
 
 ## Multi-Pass Intake
 - Pass 1 (scan): files scanned=36, candidates=24
-- Pass 2 (delta): changed/new since previous run=0
-- Previous summary timestamp: 2026-02-17T18:50:11
-- Pass 3 (application): targets selected=1
+- Pass 2 (delta): changed/new since previous run=9
+- Previous summary timestamp: 2026-02-17T18:50:53
+- Pass 3 (application): targets selected=3
 
 ## Latest Material Changes
-1. `docs/greco-master-brief.md` | modified=2026-02-17T18:47:32 | bytes=1,141
-2. `docs/greco-next-step-loop.md` | modified=2026-02-17T18:47:31 | bytes=6,129
-3. `docs/greco-finishup-intake.md` | modified=2026-02-17T18:47:31 | bytes=15,659
-4. `archive_roundups/consolidated/greco_finishup_intake.csv` | modified=2026-02-17T18:47:31 | bytes=75,257
-5. `docs/reference-material-index.md` | modified=2026-02-17T18:47:30 | bytes=23,074
-6. `archive_roundups/consolidated/canonical_reference_map.csv` | modified=2026-02-17T18:47:30 | bytes=317,681
-7. `docs/greco-finalization-brief.md` | modified=2026-02-17T18:47:30 | bytes=5,347
-8. `docs/ibm-archive-consolidation-brief.md` | modified=2026-02-17T18:47:28 | bytes=5,287
-9. `archive_roundups/consolidated/ibm_archive_master.csv` | modified=2026-02-17T18:47:28 | bytes=897,452
-10. `archive_roundups/consolidated/assur_ibm_inventory.csv` | modified=2026-02-17T18:47:28 | bytes=470,657
+1. `docs/greco-next-step-loop.md` | modified=2026-02-17T19:40:06 | bytes=6,129 [NEW]
+2. `docs/greco-finishup-intake.md` | modified=2026-02-17T19:40:05 | bytes=15,659 [NEW]
+3. `archive_roundups/consolidated/greco_finishup_intake.csv` | modified=2026-02-17T19:40:05 | bytes=75,257 [NEW]
+4. `docs/reference-material-index.md` | modified=2026-02-17T19:40:05 | bytes=23,074 [NEW]
+5. `archive_roundups/consolidated/canonical_reference_map.csv` | modified=2026-02-17T19:40:05 | bytes=317,681 [NEW]
+6. `docs/greco-finalization-brief.md` | modified=2026-02-17T19:40:05 | bytes=5,347 [NEW]
+7. `docs/ibm-archive-consolidation-brief.md` | modified=2026-02-17T19:40:04 | bytes=5,287 [NEW]
+8. `archive_roundups/consolidated/ibm_archive_master.csv` | modified=2026-02-17T19:40:04 | bytes=897,452 [NEW]
+9. `archive_roundups/consolidated/assur_ibm_inventory.csv` | modified=2026-02-17T19:40:04 | bytes=470,657 [NEW]
+10. `docs/greco-master-brief.md` | modified=2026-02-17T18:47:32 | bytes=1,141
 11. `archive_roundups/consolidated/out/ibm_archive_master.csv.sha256.txt` | modified=2026-02-15T19:27:22 | bytes=89
 12. `archive_roundups/consolidated/out/canonical_reference_map.csv.sha256.txt` | modified=2026-02-15T19:27:22 | bytes=94
 13. `archive_roundups/consolidated/out/SHA256SUMS.txt` | modified=2026-02-15T19:27:08 | bytes=251
@@ -41,10 +41,20 @@ Generated: 2026-02-17T18:50:53
 24. `docs/references/spec-summary.md` | modified=2026-02-14T19:11:16 | bytes=25,343
 
 ## Delta Since Last Run
-- No newly changed material detected against the previous summary timestamp.
+1. `docs/greco-next-step-loop.md` | modified=2026-02-17T19:40:06 | change=updated_since_last_run
+2. `docs/greco-finishup-intake.md` | modified=2026-02-17T19:40:05 | change=updated_since_last_run
+3. `archive_roundups/consolidated/greco_finishup_intake.csv` | modified=2026-02-17T19:40:05 | change=updated_since_last_run
+4. `docs/reference-material-index.md` | modified=2026-02-17T19:40:05 | change=updated_since_last_run
+5. `archive_roundups/consolidated/canonical_reference_map.csv` | modified=2026-02-17T19:40:05 | change=updated_since_last_run
+6. `docs/greco-finalization-brief.md` | modified=2026-02-17T19:40:05 | change=updated_since_last_run
+7. `docs/ibm-archive-consolidation-brief.md` | modified=2026-02-17T19:40:04 | change=updated_since_last_run
+8. `archive_roundups/consolidated/ibm_archive_master.csv` | modified=2026-02-17T19:40:04 | change=updated_since_last_run
+9. `archive_roundups/consolidated/assur_ibm_inventory.csv` | modified=2026-02-17T19:40:04 | change=updated_since_last_run
 
 ## Application Decisions
-- `reports/recent_repo_summary.md` <- impacted_materials=0 | decision=sync_report_only
+- `app/docs/recent_repo_summary.md` <- impacted_materials=9 | decision=sync
+- `grecoarmour21/public/briefs/recent_repo_summary.json` <- impacted_materials=9 | decision=sync
+- `grecoarmour21/public/briefs/recent_repo_summary.md` <- impacted_materials=9 | decision=sync
 
 ## Repo Application Map
 - Root reporting artifact: `reports/recent_repo_summary.md` + `reports/recent_repo_summary.json`
