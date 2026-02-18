@@ -1,21 +1,25 @@
 ﻿GRECO Release Packet
-Generated: 2026-02-14T05:57:10
-Packet directory: C:\Users\Sator\macro-maestro\greco_helix8421\release\greco_packet_20260214_055710
+Generated: 2026-02-17T15:00:16
+Packet directory: C:\Users\Sator\macro-maestro\greco_helix8421\release\greco_packet_20260217_150016
 
 Docs:
  - docs/greco-command-center.md
  - docs/greco-design-reference.md
  - docs/greco-finalization-brief.md
  - docs/greco-master-brief.md
+ - docs/greco-next-step-loop.md
  - docs/greco-presentation-outline-v1.md
  - docs/greco-release-checklist-v1.md
  - docs/greco-verify.md
  - docs/ibm-archive-consolidation-brief.md
+ - docs/recent_repo_summary.md
 
 Data:
  - data/assur_ibm_inventory.csv
  - data/canonical_reference_map.csv
+ - data/greco_finishup_intake.csv
  - data/ibm_archive_master.csv
+ - data/recent_repo_summary.json
 
 Run command:
 powershell -ExecutionPolicy Bypass -File .\scripts\export-release-packet.ps1

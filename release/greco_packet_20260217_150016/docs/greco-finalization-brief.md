@@ -1,6 +1,6 @@
 # GRECO Finalization Brief
 
-Generated: 2026-02-14T05:57:09
+Generated: 2026-02-17T15:00:14
 
 ## Executive Summary
 - This brief is derived from local inventory and harvested index artifacts already in this repository.
