@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "../.next"
+		},
+		{
+			"path": "../.vscode"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../node_modules"
+		},
+		{
+			"path": "../public"
+		},
+		{
+			"name": "greco-armour-lab",
+			"path": "../../../assur/greco-armour-lab"
+		},
+		{
+			"path": "../../../assur/Icould--B-SATO-SHI-/MACRO_MAESTRO8421"
+		}
+	]
+}
