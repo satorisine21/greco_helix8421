@@ -11,6 +11,10 @@ pip install -r requirements.txt
 ## Example usage
 
 ```bash
+<<<<<<< ours
+=======
+python -m src.cli.main triage-material --src data/_inbox/new_uploads --apply
+>>>>>>> theirs
 python -m src.cli.main ingest --src data/_inbox --collection ibm_archive --copy
 python -m src.cli.main thumbs --collection ibm_archive --max 1600 --thumb 320
 python -m src.cli.main dedupe --collection ibm_archive --phash-threshold 6
@@ -36,3 +40,11 @@ Dedupe uses perceptual hashes (pHash) for images. Files within the configured Ha
 ## Backup strategy
 
 Back up both `data/_store` and `data/_reports`; this preserves original bytes, manifests, and witness logs required for full audit replay.
+<<<<<<< ours
+=======
+
+
+## New material routing
+
+Use `triage-material` to scan newly uploaded files and route them to the right repo inbox (`satori_shiden_archive` collections or `grecoarmour21/docs/incoming`). It writes a deterministic triage report and witness log under `data/_reports`.
+>>>>>>> theirs

@@ -17,6 +17,10 @@ from src.core.dedupe.dedupe import group_by_phash
 from src.core.hash.hashing import compute_file_size, compute_phash, compute_sha256
 from src.core.manifest.io import load_manifest, write_manifest
 from src.core.manifest.models import AssetManifest, DedupeInfo, DerivativeInfo, HashInfo, WitnessInfo
+<<<<<<< ours
+=======
+from src.core.normalize.routing import decide_route, target_path
+>>>>>>> theirs
 from src.core.pathing import asset_path_for_id_with_ext, locate_asset_path, manifest_path_for_id
 from src.core.paths import find_repo_root, reports_dir, store_dir, thumbs_dir
 from src.core.report.exporter import export_manifests
@@ -379,5 +383,79 @@ def pdf_notes(
     console.print(f"Generated {counts['processed']} PDFs in {out}.")
 
 
+<<<<<<< ours
+=======
+@app.command(name="triage-material")
+def triage_material(
+    src: Path = typer.Option(..., help="Folder containing new uploaded material."),
+    apply: bool = typer.Option(False, "--apply", help="Copy files into routed targets."),
+    move: bool = typer.Option(False, "--move", help="Move files into routed targets (implies --apply)."),
+) -> None:
+    if move:
+        apply = True
+    if not src.exists() or not src.is_dir():
+        raise typer.BadParameter(f"Source directory does not exist: {src}")
+
+    repo_root = find_repo_root(Path.cwd())
+    report_root = reports_dir(repo_root)
+    run_id = uuid.uuid4().hex
+    started_at = utc_now()
+
+    candidates = list(iter_files(src))
+    counts = {"scanned": 0, "routed": 0, "unclassified": 0, "conflicts": 0}
+    decisions = []
+
+    for file_path in tqdm(candidates, desc="Triage"):
+        counts["scanned"] += 1
+        decision = decide_route(file_path)
+        destination = target_path(repo_root, decision)
+        if decision.route == "unclassified":
+            counts["unclassified"] += 1
+
+        item = {
+            "source": str(file_path),
+            "route": decision.route,
+            "confidence": decision.confidence,
+            "destination": str(destination),
+            "applied": False,
+        }
+
+        if apply:
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            if destination.exists():
+                counts["conflicts"] += 1
+                item["conflict"] = "destination_exists"
+            else:
+                if move:
+                    shutil.move(str(file_path), destination)
+                else:
+                    shutil.copy2(file_path, destination)
+                item["applied"] = True
+                counts["routed"] += 1
+
+        decisions.append(item)
+
+    report_root.mkdir(parents=True, exist_ok=True)
+    triage_report = report_root / f"triage_{run_id}.json"
+    triage_report.write_text(json.dumps(decisions, indent=2, sort_keys=True), encoding="utf-8")
+
+    write_witness(
+        report_root,
+        run_id,
+        build_witness_payload(
+            run_id=run_id,
+            command=" ".join(sys.argv),
+            repo_root=repo_root,
+            counts=counts,
+            context={"src": str(src), "apply": apply, "move": move, "report": str(triage_report)},
+            started_at=started_at,
+            ended_at=utc_now(),
+        ),
+    )
+
+    console.print(f"Triage complete. Report: {triage_report}")
+
+
+>>>>>>> theirs
 if __name__ == "__main__":
     app()
