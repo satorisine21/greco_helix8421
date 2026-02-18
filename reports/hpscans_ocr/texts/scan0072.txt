@@ -1,0 +1,207 @@
+
+
+--- PAGE 1 (ocr) ---
+for a large amount of PostScript image printing and your
+application supports Binary Image PostScript communi-
+cations protocol mode, you will notice an improvement in
+PostScript job performance time when you use the printer
+and AES in binary mode communication.
+
+To set the AES installation utility for binary mode
+communication:
+
+1. Place the Supplemental Utilities diskette into a
+diskette drive and make the drive active.
+
+2. At the DOS prompt, type "AESINST /B" and press Enter.
+At the OS/2 prompt, type "INSTALL /B" and press
+Enter.
+
+3. Follow the instructions that are given.
+
+4. Set binary mode communication for your printer. See
+“Setting Binary Mode Communication on the Printer"
+for more information.
+
+IMPORTANT: The binary mode setting on your printer must
+match the setting selected when the AES utility was
+installed. Your print jobs might not print correctly if
+the settings do not match. If you are not using the AES
+utility, binary mode communication should be off. The
+factory default setting is off.
+
+SETTING BINARY MODE COMMUNICATION ON THE PRINTER
+
+To set or change the binary mode settings on the printer
+from the printer operator panel, complete the following
+steps:
+
+1. Press (MAIN MENU) until {BINARY MODE} is dis-
+played.
+
+2. Press (LIST +) until the choice you want to use
+is displayed.
+
+3. Hold down (ALT) while you press (SAVE) to save the
+setting as a user default setting.
+
+Instructions on how to set values for other parameters
+
+are given in the Technical Reference for the IBM
+LaserPrinter 4029 Series.
+
+USING THE SUPPLEMENTAL UTILITIES WITH THE IBM PS/1 COMPUTER
+
+Installing any of the Supplemental Utilities changes your
+AUTOEXEC.BAT and/or CONFIG.SYS files. The PS/1 startup
+screen replaces the functions performed by these files.
+If you wish to use the Supplemental Utilities with the
+PS/1 computer, complete the following steps:
+
+1. Restart your PS/1 computer.
+
+Additional Topics
+
+6-7
+
+--- PAGE 2 (ocr) ---
+4%
+
+LPTx ports for use with AES. So, printer 1 could use
+virtual ports LPT1, LPT2, and LPT3 for three of its emu-
+lation modes, and printer 2 could use virtual ports LPT4,
+LPT5, LPT6, and LPT7 for four of its emulation modes.
+
+NOTES:
+
+1. If the LPTX.SYS driver that accompanies the IBM 4033
+LAN connection adapter is present, the AES installa-
+tion utility does not change it.
+
+2. A LAN administrator might consider use of mode
+switching separator pages in "Using Emulation/Mode
+Switching Separator Pages on an OS/2 or Microsoft
+LAN" on page 4-7 rather than using AES to control
+multiple printers.
+
+USING AES WITH BINARY MODE COMMUNICATION
+
+The printer operates in one of two communication modes:
+non-binary or binary. The factory default is non-binary
+mode communication.
+
+You put the printer in one of these communication modes
+by using the operator panel or by sending a command from
+the computer to the printer. See "Setting Binary Mode
+Communication on the Printer" on page 6-7 for more infor-
+mation. The AES installation utility normally sets the
+AES utility in non-binary mode communication. However,
+you can operate the printer in binary mode communication
+with the AES utility if you set up the AES utility and
+the printer for binary mode communication.
+
+Non-binary mode communication meets most job require-
+ments. However, if you need to improve your print job
+recovery for printing jobs that are canceled or inter-
+rupted by the host computer, especially in a shared
+printer environment, you need to set the printer and the
+AES utility to binary mode communication. This allows
+the printer to recover automatically from partially
+transmitted print jobs. This means that when binary mode
+communication is active and a print job is canceled from
+the host computer, the next print job starts normally.
+For example, if AES and the printer are not set to binary
+mode communication and a job is canceled from the host
+computer, the printer may or may not recover the job
+depending on when the print job was canceled from the
+host computer. The next print job or jobs may not print
+or may print with incorrect output.
+
+With binary mode communication in AES, the printer sup-
+
+ports Binary Image PostScript communications protocol
+mode from application software. If you use your printer
+
+6-6 Supplemental Utilities for the IBM LaserPrinter 4029
+
+Series
+
+--- PAGE 3 (ocr) ---
+REPLACING A 4216-031 OR 4019
+
+If you have the AES utility installed on an IBM 4216-031
+or an IBM 4019-001 printer while using DOS or OS/2 envi-
+ronments, the following information may help you replace
+the 4216 AES or 4019 AES with the 4029 AES.
+
+When you replace an IBM 4216-031 or IBM 4019 printer with
+another printer, you need to reinstall AES. For complete
+instructions, see "Installing AES on a DOS Work Station"
+on page 3-4 or "Installing AES on a Microsoft Windows
+Work Station" on page 3-5.
+
+The utility automatically removes all references to the
+
+AES utility in the CONFIG.SYS, AUTOEXEC.BAT, and
+STARTUP.CMD files.
+
+COMPATIBILITY WITH PREVIOUS VERSIONS OF AES
+
+In the DOS environment, the 4029 AES only functions prop-
+erly with the IBM LaserPrinter 4029 Series. You must use
+the 4019 Version of the DOS AES utility for use on a IBM
+LaserPrinter Model 4019. Similarly, you must use the
+4216-031 Version for use on a IBM Personal Page Printer
+II Model 31.
+
+In the OS/2 environment, version 3.1 of the AES utility
+works with both the IBM LaserPrinter 4019 and IBM
+LaserPrinter 4029. This version does not support the IBM
+Personal Page Printer II Model 31.
+
+USING AES TO CONTROL MULTIPLE PRINTERS
+
+In the DOS environment, AES can only control one physical
+
+- printer at a time. If you want to have one printer on
+physical port LPT1 and another on COM1, AES can only
+perform mode switching on one of the printers, not both
+printers.
+
+In the 0S/2 environment, version 3.1 of the utility now
+supports control of multiple printers connected to the
+same physical system. Because of the limitations of
+having only LPT1, LPT2, and LPT3 in an OS/2 system during
+installation of AES, you are offered the option of adding
+additional available LPT ports. If you choose, four
+additional LPT ports are made available for AES if you
+are using OS/2 Version 1.3 or higher software. This
+allows you to define ports LPT1-LPT7.
+
+An LPTX.SYS OS/2 device driver is copied to the
+C:\O0S2\AES subdirectory and your CONFIG.SYS file is
+altered. This LPTX.SYS device driver adds additional
+
+--- PAGE 4 (ocr) ---
+Additional Topics 6-5
+
+--- PAGE 5 (ocr) ---
+ee
+
+Jaquieideg|
+YH,
+
+000s
+
+0000+
+ooost
+00002
+00052
+oo000e
+oo0se
+0000b
+
+Any :
+if snag ‘
+; BE |
+9 — 1 _ aa ie mH ia

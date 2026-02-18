@@ -1,0 +1,1459 @@
+
+
+--- PAGE 1 (ocr) ---
+Program that begin with a label and end with a retrn. These sections can run
+from any other location in the program using the gosub command.
+
+170 User's Guide
+
+--- PAGE 2 (ocr) ---
+Using calculator functions
+
+In addition to function keys such as + and x, IBM CAD has functions that work
+on a single value. These functions do not require you to select an = for
+showing their results and usually operate on only one value, as opposed to
+binary operations, which operate on two values, such as 2 + 3. The following
+table describes the function keys and what they do.
+
+Key Key description
+
+cos-! Arc cosine, or inverse cosine function
+sin-! Arc sine, or inverse sine function
+
+tan-1 Arc tangent, or inverse tangent function
+10* “| Base 10 exponent
+
+cos Cosine function
+
+sin Sine function
+
+tan Tangent function
+
+Wx Inverse of x
+
+In Natural logarithm, or logarithm to base e
+log Base 10 logarithm
+
+ex Natural exponent, or e to the x power
+10x Base 10 exponent, or 10 to the x power
+vx Square root of x
+
+x X squared
+
+When you need these functions, enter the function key and then the value for x.
+For example, for the square root of 49, enter:
+
+a|fo][A
+
+Your display reads 7.
+
+Programming the calculator
+
+The IBM CAD Calculator works similarly to other programmable scientific calcu-
+lators, with the addition of one very powerful feature; IBM CAD calculator pro-
+grams can include IBM CAD menu commands. Thus, IBM CAD programs both
+calculate measurements and create geometry. This makes the calculator a pow-
+erful production drawing tool.
+
+Turning on program mode
+
+168 User's Guide
+
+The PROG key toggles back and forth between program and calculator modes.
+When in program mode, your display shows a program step number on the far
+left followed by the program step you have entered, if a program step exists.
+You write all your programs while in the program mode. In calculator mode you
+can either run programs or use the calculator with your drawing.
+
+--- PAGE 3 (ocr) ---
+Recalling from memory
+You can recall numbers from a memory register and store them in the X register
+by using the RCL, or RECALL key.
+
+RCL puts the contents of any numbered memory register into the X register. The
+key for this is:
+
+RCL
+
+Suppose storage register 7 contained the result of a previous computation and
+you needed to use the results for another calculation. Select RCL followed by
+the register number:
+
+RCL || 7
+
+Your display will show the contents of register 7.
+
+166 User's Guide
+
+--- PAGE 4 (ocr) ---
+Learning the basics
+
+The IBM CAD calculator includes all the basic functions of a programmable engi-
+neering calculator including a calculator mode and a program mode. Basic keys
+and operations you use in both the calculator and program modes are intro-
+duced in this section. “Programming the calculator” on page 168 discusses in
+more detail keys and operations you use when the calculator is in program
+mode.
+
+IBM CAD includes a tutorial demonstration that shows how to use the calculator
+in your drawings. To see these demonstrations, select Calculator from the list of
+demonstration topics.
+
+Entering data into the calculator
+
+You can enter numbers by:
+
+* Selecting them from the calculator
+* Typing them using your keyboard
+* Activating Num Lock and using the numeric keypad on your keyboard.
+
+Enter numbers and operators, such as + and x, in the natural order they appear
+in equations. Thus the calculation:
+2+ 2
+
+is entered as
+
+2 + 2
+
+Select the = key and 4 appears in the display area. To use negative numbers
+and coordinates, select the +/- calculator key after entering the number. This
+makes the number a negative number. To reverse the sign of the number and
+make it positive again, select the key a second time.
+
+Changing the numerical display
+
+164 User's Guide
+
+When you select FLOAT, all numbers appear in floating-point format, or scientific
+notation. When you select FIXED, all numbers appear in fixed decimal format.
+
+You can also choose how many decimal places appear in the display area.
+Press digit and any integer from 0 to 9, and your display shows only that number
+of digits to the right of the decimal point. This controls both fixed and floating-
+point numbers. digit only affects the display, not the accuracy of your numbers
+Numbers are accurate to nine decimal places regardless of what your digit
+setting is.
+
+--- PAGE 5 (ocr) ---
+162 User's Guide
+
+Lesson 16: Creating a macro using calculator input
+Recording the macro ............+0000-
+Defining text alignment
+Drawing abox .............-..-
+Entering the text fae cae tae
+Measuring geometry .... 0... - 2-0 eee ee
+Measuring text :
+
+Scaling the text
+Running the macro we .
+
+Lesson 17: Setting up your system using a macro
+Recording the macro fae
+Setting fonts :
+Setting text defaults
+Setting units 2... ee
+Setting dimensions ............-.--0.-
+
+Setting font dimensions
+Setting colors bee
+Setting up grid defaults ©... 2. ee
+
+Chapter 10. Creating demonstrations ...........-.---5-55055 209
+Creating a demonstration
+Editing demonstration files
+
+Managing demonstration files . 211
+Looking at the DEMOMENU file 214
+Filenames. . Lee 212
+
+--- PAGE 6 (ocr) ---
+Image Support
+
+160 User's Guide
+
+1BM CAD release 2 supports the retrieval and display of raster image data using
+TIFF (Tagged Image File Format) files. Support of TIFF files is limited to one bit
+or one byte per pixel in uncompressed format. Gray scale images (one byte per
+pixel) can only be displayed on 8514 displays with the 8514/A adapter including
+memory expansion (or equivalent displays). Other displays in IBM CAD are
+limited to black and white (binary) images. For these displays and all printers,
+gray scale images are halftoned by IBM CAD. Images cannot be plotted.
+Images are stored in an image subdirectory set up at installation time. The
+default directory is \IBMCAD\IMAGES.
+
+Images may be exported to the Encapsulated PostScript format but are not sup-
+ported in any other export data exchange.
+
+--- PAGE 7 (ocr) ---
+Figure 2.
+
+Figure 3.
+
+Data Ordering
+
+158 User's Guide
+
+When working with filled areas and images, it is frequently necessary for data to
+be ordered in a particular way to achieve certain effects such as those shown in
+
+figure 1. In this example, it is important that the text appear “on top of” the filled
+circle.
+
+When creating drawings with IBM CAD, the ordering of shapes within a pattern is
+determined using “overpaint” mode. That is, objects being created are placed
+
+--- PAGE 8 (ocr) ---
+If you have larger drawings, or if you want to have better resolution, you should
+upgrade to the OS/2 version of this product-IBM CAD/Plus (OS/2).
+
+On OS/2, much larger images can be processed. The amount of free memory
+for a particular image can be estimated by adapting to the following formula:
+Given the number of rows of pixels = x, and columns = y: Allocated memory =
+(15y + (2y+1)(x/8) + 138,000) bytes. So, for an 8.5 by 11 inch drawing scanned
+at 300 bits per inch, the required free memory would be approximately 2.3MB.
+
+Remember that the image files and the resultant IBM CAD files created may be
+very large and consume a lot of disk space. Therefore, if you plan on converting
+a large number of drawings, you should consult your IBM sales Representative
+or your dealer to explore a combination of the following possibilities: larger
+disks, networking to large server, use of AS400 for data archival, and file com-
+pression programs.
+
+Working with solid fills and images
+
+156 User's Guide
+
+When creating and editing solid area fills and images in IBM CAD, it is useful to
+understand how IBM CAD treats these entities. Images and solid area fills (but
+not cross hatched or pattern fills) are treated differently than geometry such as
+lines and curves.
+
+When working with filled areas, the order of presentation of overlapping data
+may be important. This is illustrated by figure 4 where it is important that the
+text be displayed or printed after the filled circle so that the text appears “on top
+of” the circle. It is also important when using IBM CAD to trace geometry over a
+paper line drawing scanned in as an image. The order of the data in the data-
+base affects the display of the drawing using IBM CAD and the export ofa
+drawing via the GDF and EPS data exchanges. In general the effects described
+in this section cannot be achieved with a plotter and most printers attached
+directly to IBM CAD.
+
+--- PAGE 9 (ocr) ---
+154 User's Guide
+
+--- PAGE 10 (ocr) ---
+Listing and counting attributes
+When you have attached attribute tags to the wheel, you are ready to list and
+count the attributes. This procedure uses the Attrib, Pattrn, Shape, and Name
+commands to list and count the attributes.
+
+152 User's Guide
+
+Action
+1. Select Attrib from the Draw
+menu.
+2. Select Pattrn from the Draw
+menu.
+
+3. Select LIST from the message
+line.
+
+4, Select Shape from the Draw
+menu.
+
+5, Select Attrib from the Draw
+menu.
+
+6. Select COUNT from the
+message line.
+
+7. Select material from the list.
+8. Select steel from the list and
+press Enter.
+9. Select Name from the Draw
+menu.
+10. Select COUNT NAMES from the
+message line.
+
+11. Type spoke on the input line
+and press Enter.
+
+12. Save the attributes assigned to
+the drawing as wheel.dwg.
+
+Comments
+
+The options for the Attrib command appear on
+the message line.
+
+This will allow you to list the attributes for a
+pattern.
+
+You see a list showing attribute tags associated
+with the wheel. If any other patterns existed,
+their attribute tags would appear in this list.
+
+A list of attribute tags that are attached to
+shapes in the drawing appears in the pull-down
+list.
+
+The options for the Attrib command appear on
+the message line.
+
+A list of attribute names appears in the drawing
+area. You can count the number of attribute tags
+in the drawing that have a particular value.
+
+A message appears telling you that 1 shape has
+steel as an attribute.
+
+The options for the Name command appear on
+the message line.
+
+A message appears telling you that the name
+spoke appears 36 times in the drawing.
+
+--- PAGE 11 (ocr) ---
+150 User's Guide
+
+Attaching attribute tags
+
+When you have defined attribute tags, you are ready to attach the attribute tags
+to objects in the drawing. This procedure uses the Attrib and Shape commands.
+After completing this procedure you will have attached attribute tags to the
+
+spoke.
+
+Action
+
+1. Select Attrib from the Draw
+menu.
+
+2. Select Shape from the Draw
+menu.
+
+3. Select one of the spokes in the
+wheel.
+
+4. Select part number from the
+last.
+
+5. Type 53339 on the input line
+and press Enter.
+
+6. Select ADD-INSERT from the
+menu.
+
+7. Select part number from the
+list.
+
+8. Select material from the list.
+
+9. Press Enter.
+
+10. Select ADD-INSERT from the
+menu.
+
+1
+
+from the list.
+
+12. Select add hardware from the
+list.
+
+13. Press Enter.
+
+Comments
+
+The message line contains more options for
+Attrib than it did when you selected it earlier in
+the lesson. Now that you have defined some
+attribute tags, the default option is to choose an
+entity to modify.
+
+You can attach attributes to shapes, patterns,
+and views.
+
+A message flashes: No attributes, add first one.
+A pull-down list of attribute tags appears. A
+message then appears telling you to select from
+the list.
+
+The part number prompt and default value
+appear on the message line.
+
+You continue to attach attribute tags to the
+spoke.
+
+A pull-down list containing attribute tags per-
+taining to spoke appears. You must choose
+where in this list to insert or append the next
+attribute tag. Because the list has only one attri-
+bute tag, the new tag will be added to the end of
+the list.
+
+The list of defined attribute tags appears.
+
+The prompt and default value appear on the
+message line. Steel is the correct material.
+
+The pull-down list of the attribute tags appears.
+You must select the tag after which the next
+attribute will be inserted.
+
+This puts the next attribute tag after material. A
+list of defined tags appears in the drawing area.
+
+A message appears telling you that no value is
+needed.
+
+You have finished attaching attribute tags to the
+spoke,
+
+--- PAGE 12 (ocr) ---
+Lesson 15: Using attributes
+
+This lesson explains how to:
+* define attribute tags
+* attach attribute tags to an object
+
+* list and count attribute tags.
+
+An attribute describes an object. For example, if an object is blue, then blue is
+an attribute. An attribute tag consists of two parts: a name for the type of attri-
+bute (in the example just cited the attribute name is “color”), and the attribute
+itself.
+
+When you create an attribute tag, you supply a prompt that is used as a
+reminder of what information is needed, for example, “What color is the object?”
+You also supply a default attribute value, blue for example, so that you can
+select this attribute value without having to retype it.
+
+Each attribute tag provides you only one piece of information. To define the
+price, stock number, and material of an object in a drawing, you attach three
+separate tags to the object.
+
+Retrieving a drawing
+
+148 User's Guide
+
+When you have a general understanding of what attribute tags are, you are
+ready to retrieve the bicycle wheel to attach attributes. After completing this
+procedure the bicycle wheel will appear in the drawing area.
+
+Action Comments
+1. Select Get Drawing from the
+Main menu.
+2. Select YES from the message A message appears telling you to enter a
+line. drawing name or display a list of drawings.
+3. Type wheel.dwg on the input The bicycle wheel appears in the drawing area.
+
+line and press Enter.
+
+4. Press F2. The Draw menu appears.
+
+--- PAGE 13 (ocr) ---
+Using fill colors
+
+146 User's Guide
+
+This procedure uses the arc and offset commands to draw concentric circles and
+the fill command to apply colored fills to the shapes. After completing this pro-
+cedure, your drawing should look like this.
+
+Macro:
+
+Magn: Grid:
+
+Wy
+
+UA
+
+Action
+1. Select Arc from the Draw menu.
+
+2. Select CENTER-BASED from the
+message line.
+
+3. Type 4, 3 and press Enter.
+
+4. Type 1 and press Enter.
+
+5. Select Offset from the Draw
+menu.
+
+6. Select the circle.
+
+7. Choose any location inside the
+circle,
+
+8. Type .5 and press Enter.
+
+9. Select Fill from the Draw menu.
+
+10. Select the larger circle.
+
+Comments
+
+The circle center is 4 inches right and 3 inches
+up from the origin point of reference. A message
+appears telling you to locate the radius.
+
+The 1 inch radius circle appears.
+
+A message appears telling you to select the
+shape to offset.
+
+A message appears telling you to indicate inside
+or outside the shape.
+
+A message appears telling you to enter the
+offset spacing.
+
+The second circle is drawn concentric to the first.
+
+A message appears telling you to select the
+entity to fill.
+
+All of the area inside the large circle is color
+filled.
+
+--- PAGE 14 (ocr) ---
+Crosshatching the shape
+
+When you have drawn the square, hollow beam, you are ready to add cross-
+hatching. This procedure uses the Xhatch command to add crosshatching to a
+shape. The larger square now has crosshatching, but the inner square also has
+crosshatching. Because this is a hollow beam, the inner square should not be
+crosshatched. After completing this procedure your drawing should look like
+
+this:
+
+View: Macro:
+
+‘Magn:
+
+Action
+
+1. Select Xhatch from the Draw
+menu.
+
+2. Select CROSS HATCH from the
+message line.
+
+3. Type .1 on the input line and
+press Enter.
+
+4, Type 60 on the input line and
+press Enter.
+
+5. Select the larger square.
+
+144 User's Guide
+
+Comments
+
+A message appears with options for type of
+crosshatching.
+
+A message appears telling you to enter the
+spacing of the crosshatch lines.
+
+A message appears telling you to enter the angle
+of the crosshatch lines.
+
+A message appears telling you to select the
+shape to crosshatch.
+
+All of the area inside the larger square is cross-
+hatched.
+
+--- PAGE 15 (ocr) ---
+Lesson 14: Crosshatching and filling shapes
+
+142 User's Guide
+
+This lesson explains how to:
+* crosshatch shapes
+* create a hole in crosshatching
+
+* fill shapes
+* layer fills.
+
+This lesson demonstrates techniques for crosshatching and filling shapes. After
+
+completing this lesson your drawing should look like this:
+
+Macro:
+
+Grid:
+
+Yu
+
+YW
+
+Copy
+Move Flip
+Rotate Scale
+hatch Fill
+Modify Convrt
+Trim = Merge
+Group Cut
+
+Name Attrib
+Measur Analyz
+Hide
+
+--- PAGE 16 (ocr) ---
+140 User's Guide
+
+--- PAGE 17 (ocr) ---
+The procedure
+
+Action
+
+1.
+
+12.
+13.
+
+17.
+
+138 User's Guide
+
+Select View3D from the Draw
+menu.
+
+. Select Location from the
+
+message line.
+
+. Type 4.75, 1.5 on the input line
+
+and press Enter.
+
+}. Select Make3D from the Draw
+
+menu.
+
+. Select the profile base at the
+
+left end point.
+
+. Select the axis line’s bottom
+
+point.
+
+. Select NO TOP VIEW from the
+
+message line.
+
+. Select NO MORE 2D VIEWS
+
+from the message line.
+
+. Select SURFACE OF REVO-
+LUTION from the message line.
+
+Select NEW VIEW from the
+message line.
+
+. Select the stem/base of the
+
+wineglass.
+Select the axis line.
+
+Select FULL CIRCLE from the
+message line.
+
+. Select the bow! profile.
+15.
+16.
+
+Select the axis line.
+
+Select FULL CIRCLE from the
+message line.
+
+Press F7.
+
+Comments
+
+The options for the View3D command appear on
+the message line.
+
+A message appears telling you to locate the 2D
+position for the 3D viewpoint.
+
+A message appears telling you to select the front
+view at reference point.
+
+A message appears telling you to select the right
+side view at reference point.
+
+A message appears telling you to select the top
+view at reference point.
+
+This indicates that the profile shape does not
+have a top view.
+
+You have selected all the 2D views required to
+create the 3D object.
+
+A message appears telling you to select a profile
+shape.
+
+A message appears telling you to select the rota-
+tion axis.
+
+This indicates that the profile shape will rotate
+around the axis 360 degrees. The stem/base
+appears in the drawing.
+
+The completed three-dimensional wineglass
+appears in the drawing area.
+
+Snap is no longer active for future drawings.
+
+--- PAGE 18 (ocr) ---
+Drawing the axis line
+This procedure uses the Line command to draw an axis line for rotation. After
+completing this procedure your drawing should look like this:
+
+View: Macro: Magn: Grid: 1BM CAD
+Draw
+Global Mag.
+View Demag
+Pattin Zoom
+. Shape = Zoormail
+profile shape Level View3D
+Line Point
+Box Polygn
+Ac Ellips
+Text Spline
+Image Symbol
+Fillet. Offset
+Dimens Leader
+Make3D
++.
+axis to rotate around frase Copy
+Mave Flip
+Rotate Scale
+Xhatcn Fill
+Modify Convrt
+Trim Merge
+Group Cut
+Name Attrib
+
+Measur Analyz
+Show — Hide
+
+Action Comments
+
+1. Select Level from the Draw The options for the Level command appear on
+menu. the message line.
+
+2. Select NEW VIEW from the A message appears telling you that the new view
+message line. is started—View 2.
+
+3. Select Line from the Draw The options for the Line command appear on the
+menu. message line.
+
+4. Press F7. Note that this makes Snap active as shown on
+
+the status line.
+
+5. Draw a vertical line to the right The axis line is drawn. The line length is unim-
+of the profile. portant.
+
+136 User's Guide
+
+--- PAGE 19 (text) ---
+
+
+--- PAGE 20 (ocr) ---
+Printed in U.S.A.
+
+--- PAGE 21 (ocr) ---
+THRU 3, 54
+transformed values 33
+
+TRUE 43, 82
+truth value 43
+TSR 106
+
+type constants 84
+TYPE-HIDDEN? 102
+TYPE-OF 102
+
+types of input 99
+
+U
+
+U 68
+
+underscore 15
+UNSELECTABLE 12, 15
+UNSELECTABLE MENU-ITEM.
+UNTIL 38
+
+usage, database words 82
+user interface 3, 87
+
+user prompt 49
+
+USING 59
+
+Vv
+
+VARIABLE 27, 29
+variables 79
+VDROP SO
+
+vectors 31
+
+vectors, floating-point 34
+verb 81
+
+vertical bar 33
+VIEW 82
+view-point 79
+VIEW-UNGROUP 66
+views 77
+
+visual information 77
+
+WwW
+
+WARNING 88, 101
+WHILE 38
+
+WHITE 14
+
+wild cards 32
+WINDOW 82
+word length 17
+world coordinates 79
+WRITE-DB_ 63, 82
+WRITE-GLOBAL 82
+writing code 46
+writing options 45
+
+z
+
+zero-relative numbering 47
+
+242 = CADForth
+
+Numerics
+2D coordinate system 79
+2D hierarchy 77
+2D offset 79
+2FVARIABLE 27
+3D coordinate system 79
+3D hierarchy 77
+65 HEX interrupt 106
+» 21,26
+
+.FREE 84
+S21, 58
+
+( 36
+
++LOOP 38
+
+| 33
+
+1 26, 29, 30
+'GLOBAL 92
+
+$ 26, 88
+$EXEC-SHELL 106
+7
+
+, 7
+
+>PRN 59
+
+73H
+
+?DUP 33
+
+24, 25
+#BLOCKS 4
+
+@ 26,30
+
+— 26
+
+] 33
+
+\ 24
+
+‘WORD 26
+
+24
+
+--- PAGE 22 (ocr) ---
+left bracket 33 midpoint 62
+
+LEVEL 82 minor axis point 63
+levels 77, 81 multiple stack comments 36
+LIBPATH 107 MYMACROS.SCR 6
+library file 53
+
+LINE 82
+
+line color 63, 79 N
+
+line edit 5 NAME 81
+
+line type 79 name records 78
+LINE-COLOR 63 Names space 84
+
+linking IBM CAD to other programs 106 name.MSG 73
+
+LIST 8, 59 name.OVL 73
+LIST-COLOR 15 name.SYN 73
+
+LOAD 3,54 name.4TH 73
+LOAD-MODULE 3, 54 naming conventions 26
+LOAD-MODULE EXAMPLES.SCR 3 naming options 48
+loading 3, 8, 53 natural language 46
+loading instructions 48 negative coordinates 79
+local variables 79 nesting 42
+
+logic 18, 40 . new options 45
+
+logic flag 37, 43 NEWICFB.EXE 75
+
+LOOP 38, 62 non-looping example 50
+loop counter 38 NOT 44
+
+looping structures 38 NOTE 82
+Lukaciewisc, Jan 18 NUMBER-OF-SIDES 29, 30
+
+number, type 28
+NUMBERSSTRING 101
+
+M
+
+Macro files 74
+
+macros 45 fe]
+
+Main data space 84 offset 79
+
+Main dictionary space 84 OF...ENDOF 42
+
+main load block 59 “operating system 3
+Main menu 10 optimizing code 46
+MAKE-POLYGON 25 option 3, 48, 91
+MAKES 59 Option data space. 84
+managing files 105 Option dictionary space 84
+master files 53 OPTION-CLEANUP 56
+memory 18, 35, 84 OPTION-STACK-SIZE 58
+menu 60, 91 options 45
+
+menu item field 92 OR 44
+
+menu string 14 order in the stack 31
+menu strings 13 OS2CFB.EXE 75
+MENU-CR_ 12, 13, 14 OS/2 107
+MENU-GLOBAL 92 output attributes 78
+MENU-ITEM 12, 14 OVER 23
+MENU-NAME 12
+
+MENU-POSITION 14
+
+MENUDEF.SCR 13 P .
+
+MENUDEF.SCR. 11 paging keys 5
+menus 45, 87, 93 parameter stack 36
+MESSAGE 88, 101 parameters 19
+message menu 60, 63 path 32
+MESSAGE-MENU 87, 88 pattern 81, 82
+
+240) CADForth
+
+--- PAGE 23 (ocr) ---
+coordinate systems 79
+coordinates 31
+COUNT 24
+
+count byte 32
+counted string 32
+counter 38
+
+counting 47
+
+count, abbreviation 31
+CREATE 27, 36
+creating menus 13
+Ctrl keys, editor 5
+current loop counter 38
+C( 36
+
+C@ 24
+
+D
+
+d 3
+
+data 28
+
+data stack 19
+
+data structures 77
+datatypes 31
+database organization 77
+DB-POSITION 65, 78
+debugging 48
+
+default type 32
+
+defining words 27
+definitions 24, 48
+DELETE-DB 81
+
+delete, CADForth edit 5
+delimiter 36
+delimiters 58
+
+design error, menu 88
+detecting errors 101
+
+differences between DOS and OS/2 versions
+
+disk error 106
+DISTRIBUTE 73, 76
+do 26
+
+DOS 106
+
+double integers 31
+double values 26
+00...LOOP 38
+
+DRAW 25
+
+drawing continuity 103
+drawing database 49
+DROP 23
+
+DUMP 59
+
+DumpDB 59
+
+DUP 23, 24
+
+dynamic link library 107
+D+ 28
+
+238 = =CADForth
+
+Special Characters
+[ 33
+
+E
+
+ED 8
+
+editing functions, CADForth 5
+editing modes 5
+
+editor 48
+
+ellipse 63, 83
+
+ellipse, example 46
+ELSE 40
+
+ELSEOF 42
+
+END-MENU 12, 88
+END-OPTION 48
+ENDCASE 42
+
+endfix notation 18
+ending options 51
+ENDOF 42
+
+entities 77
+
+ENTITY 81, 82
+
+ERROR 88, 101
+
+error codes 32, 106
+error message menus 101
+errors 101
+
+ES register 106
+
+Esc 5
+
+EXAMPLES.SCR 3, 106
+EXAMPLES.SCR file 59
+EXAMPLES.BAT 75
+EXAMPLES.CMD for OS/2 75
+EXECUTE 31
+
+executing options 48
+execution token 31
+
+exit CADForth editor 5
+exiting options 51, 56
+extension records 78
+extensions hierarchy 78
+External program files 74
+EXTERNAL-CALL 106, 107
+EXTRUSION 82
+eye-point 79
+
+F
+
+fos
+
+factoring 24, 39, 51, 62, 64
+FALSE 43, 82
+FCONSTANT 27
+feedback 101
+
+fetch 26, 30
+
+fid 31
+
+file access 105
+
+--- PAGE 24 (ocr) ---
+then-else constructs, and case statements. Not
+allowed are jumps from one location to another in the
+program. The purpose of structured programming is
+to make programs easier to write, read, and maintain.
+
+tag. A set of information that assists end users in
+attaching attributes. The information includes a tag
+name, a tag number, a prompt to the user, and a
+default value for the attribute. The information for a
+tag is stored in the database and, like global vari-
+ables, the information is not associated with the
+geometric entities in the database. If a tag has been
+used to attach an attribute, however, the attribute is
+itself associated with a single entity. The entity can
+be a shape, a pattern, or a view. See also attribute.
+
+thread. The sequence of words that are executed as
+a program runs.
+
+threaded interpretive language. A language that
+takes existing modules of machine code and inter-
+prets the source program to find a chain of modules
+to execute. Forth is a threaded interpretive language.
+Forth interprets the source program to find pointers
+to the appropriate machine code modules; the
+sequence of modules executed is called a thread.
+
+TIL. Threaded interpretive language.
+
+tracker. A + shape displayed on the screen, which
+the end user can move using a mouse or stylus. The
+tracker is used to select points or menu items.
+
+true. A Boolean value that Forth conditional words
+leave on the stack. Forth uses integers as codes for
+Boolean values and considers any non-zero integer to
+be true. CADForth has the words TRUE and FALSE to
+place these Boolean values on the stack.
+
+underflow. An error that occurs when a program
+tries to retrieve data from an empty stack.
+
+236 = CADForth
+
+unsigned number. In Forth, a type of integer that can
+take on only positive values. Because no bits are
+used for the sign of the number, an unsigned number
+can represent larger numbers than a signed number
+with the same number of bits. Contrast with signed
+number.
+
+user stack. Synonym for data stack.
+
+user variable. A variable that is part of the Forth lan-
+guage, rather than being defined by the programmer.
+BASE and STATE are examples. The terminology
+user variable derives from the fact that in a multiuser
+system, these variables can have different values for
+each user.
+
+vector. An object that has both magnitude and direc-
+tion. In CADForth, a vector is usually a pair of
+floating-point numbers representing X and Y coordi-
+nates. Some pairs of integers are also treated as
+vectors. CADForth includes words for calculating with
+both floating-point and integer 2-D vectors.
+
+view. An entity which can be added to the database.
+A view is a part of the geometric structure of the
+database which, though not visible itself, can contain
+shapes that are visible. The term view can also refer
+to the level in the database above shapes and pat-
+terns.
+
+vocabulary. An ordered list of Forth words defined in
+a system.
+
+word. The basic elements in Forth used to construct
+a program. Programming tasks are divided into
+simpler tasks, each of which becomes a word. A
+program consists of a sequence of words. Each word
+is defined as a sequence of other words, with all word
+definitions resolving down to a sequence of prede-
+fined words.
+
+--- PAGE 25 (ocr) ---
+low-level language. A programming language that is
+very close to the machine instructions used by the
+computer. Low-level languages usually require know-
+ledge about the particular computer used by the
+program. CADForth is used as a high-level language.
+Contrast with high-level language.
+
+macro. A feature of IBM CAD that lets a sequence of
+actions by the user be recorded and reused later.
+CADForth lets you call a macro from within an option
+by use of the word PLAY-MACRO.
+
+mass storage. Memory storage on disk. The disk
+has the greatest memory capacity of the different
+types of storage on the computer, and the memory is
+permanent, being retained when the power is
+switched off.
+
+memory. The circuits in the computer that store
+information. The memory stores. the information as
+bits and supplies the information to the central proc-
+essing unit, or CPU, when requested. The information
+in memory is lost when power to the computer is
+switched off, unless the information has been saved
+to disk. Also called RAM, an acronym for random
+access memory.
+
+menu. An area of the screen reserved for displaying
+text to the user. The text usually consists of available
+options, though it may also be a simple message.
+
+IBM CAD reserves an area to the right of the drawing
+area for menu display and also reserves one text line
+below the drawing area,
+
+menu definition. A part of an CADForth program that
+creates a menu and specifies what options or mes-
+sages will be displayed. A menu definition begins
+with one of the CADForth words MESSAGE-MENU,
+-GLOBAL-MENU, or PULLDOWN-MENU.
+
+menu string. A string that can be made part of a
+menu. CADForth uses the word LOCAL-VALUE to
+create a menu string, or a program can add a counted
+string to a menu with the word MENU-ITEM.
+
+message menu. A menu, consisting of a single line of
+text, that is displayed below the drawing area. A
+message menu usually contains sub-options per-
+taining to the option being executed. It may also
+contain an instruction, warning, or other message to
+the user. An CADForth program defines a message
+menu by means of the word MESSAGE-MENU.
+
+note.. A sentence or other text stored with a
+drawing. The purpose of notes is simply to store in
+the database comments that pertain to the entire
+drawing.
+
+234 = CADForth
+
+number. A number in Forth is usually a 16 bit
+integer, called a single length number. CADForth
+supports both integer and floating-point numbers.
+
+operating system. For personal computers, an abbre-
+viation for disk operating system.
+
+option. A tool provided to the IBM CAD user to
+assist in drawing and other tasks. For example, Arc,
+Line, and Ellips are options used to draw shapes, and
+Dimen, Plot, and Macro are options used for other
+tasks. The purpose of CADForth is to let a pro-
+grammer create additional options for the end user.
+The CADForth word OPTION marks the beginning of
+the program code for a new option.
+
+parameter stack. Synonym for data stack.
+
+parsing. The process of separating text into compo-
+nents. In Forth, the important components are words
+and numbers, which are separated from each other by
+blanks. Parsing in Forth is mostly a simple process of
+finding the blanks that separate words and numbers.
+
+pattern. An entity which can be added to the data-
+base. A pattern is a part of the geometric structure
+of the database which, though not visible itself, can
+contain shapes that are visible. The term’pattern can
+also refer to the level in the database above shapes
+and below views.
+
+point marker. A single length integer that identifies
+one point in a shape.
+
+Polish notation. Synonym for prefix notation. The
+name arises from the work of Polish mathematician
+Jan Lukasiewicz.
+
+postfix notation. A mathematical notation that places
+the operator after a pair of operands. Forth com-
+mands use postfix notation. Postfix notation is ideal
+for Forth, because postfix works well with operands
+stored on a stack. Synonymous with reverse Polish
+notation. Contrast with infix notation and prefix nota-
+tion.
+
+prefix. Synonym for prefix word.
+
+prefix notation. A mathematical notation that places
+the operator before the operands. For example,
+
++ 3 Sis prefix notation for adding 3 to 5. Contrast
+with infix notation and postfix notation.
+
+Prefix word. A Forth word that always precedes one
+of several other Forth words. The prefix alters the
+action of the word that follows it. For example, the
+action of LINE depends on whether it follows the
+prefix 2-D or 3-D.
+
+--- PAGE 26 (ocr) ---
+compile. To convert a program from the English-like
+form readable by a programmer into machine code
+used by the computer. Compilation of a Forth
+program extends the Forth dictionary to include new
+words together with the machine code for those
+words. CADForth compiles a program by loading files
+containing blocks of text, with the text consisting of
+definitions of new options, global areas, and menus.
+
+compiled code. A computer program stored in the
+machine language form required by the computer.
+
+count. A single byte, found at the beginning of a
+string, that tells the number of characters in a string.
+See also counted string.
+
+counted string. A string in the usual format for Forth.
+Consists of a number telling the string length, fol-
+lowed by the string. See also string.
+
+data stack. The stack that is central to programming
+in Forth. The actions of most Forth words can be
+defined by the changes made to the stack. Synony-
+mous with parameter stack.
+
+database. In IBM CAD, a collection of all information
+associated with one drawing. The IBM CAD database
+consists of information, some of it arranged in a tree-
+shaped hierarchy, which defines all geometry and
+attributes contained in a drawing.
+
+defining word. A word that creates a new Forth
+word, which becomes part of the vocabulary recog-
+nized by Forth. The words : , CONSTANT, and VARI-
+ABLE are examples of defining words. If a colon word
+contains CREATE then it is a defining word.
+
+disk operating system. The software that controls
+most of the hardware of the computer, including the
+disk drives, keyboard, and display. CADForth may be
+installed on computers operating under either the PC
+DOS or OS/2 disk operating systems.
+
+do loop. A program structure that has words to mark
+the start and end of a set of words. The program
+repeatedly loops back to the start-word until a loop
+index, which is incremented with each pass through
+the loop, reaches a predefined value. See also indefi-
+nite loop.
+
+DOS. One of two disk operating systems (OS/2 is the
+other) that supports IBM CAD.
+
+double length number. An integer represented by 32
+bits rather than the 16 bits used for single length
+numbers. Unsigned numbers range from 0 to
+4,294,967,295, and signed numbers range from
+-2,147,483,648 to 2,147,483,648. Computations require
+use of special Forth words, such as D+, DMAX, and
+
+232 = CADForth
+
+DABS, that operate on double length numbers. Con-
+trast with single length number.
+
+double number. Synonym for double length number.
+
+double precision number. A floating-point number
+that has twice as many significant digits as a single
+precision number. A double precision number usually
+has between 64 and 80 bits. In CADForth, all floating-
+point numbers use 64 bits. This book uses only the
+term floating-point number, since all CADForth
+floating-point numbers are double precision. Notice
+that double precision does not mean the same thing
+as double /ength, because the second term applies
+only to integers.
+
+editor. A part of the Forth software that allows the
+user to modify the contents of a block.
+
+entity. One element of the structure that makes up
+the visible part of a drawing. Entities include specific
+shapes visible in a drawing and objects like patterns
+that, though not directly visible, are part of the struc-
+ture of geometry in a drawing. The term entity does
+not include database information that is not directly
+associated with the geometric structure, global vari-
+ables for example.
+
+execute mode. Forth operation in which words and
+data produce immediate computation. In contrast, in
+compile mode words and data are translated into
+machine code, which becomes part of the Forth
+system. In compile mode, the Forth system does not
+immediately perform any computations (with the
+exception that compilation is itself a type of computa-
+tion).
+
+extension word set. A set of words that adds addi-
+tional functions to those given by the word set in the
+base version of Forth. For example, CADForth has an
+extension word set to do calculations with floating-
+point numbers.
+
+extensible language. A language, like Forth, that lets
+the programmer add to the functions built into the
+language. When a programmer defines new words,
+those new words are used in the same manner as
+words predefined in Forth.
+
+factoring. A method of programming in which the
+programmer divides large tasks into smaller, more
+manageable tasks. The smaller tasks may them-
+selves be divided into even smaller tasks. The objec-.
+tive is to reduce a task to many small, easily
+understood tasks.
+
+FALSE. A word in CADForth that puts the Boolean
+value fa/se on the stack. In Forth, fa/se is the integer
+value zero.

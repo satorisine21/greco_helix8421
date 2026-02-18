@@ -1,0 +1,954 @@
+
+
+--- PAGE 1 (ocr) ---
+BL ( --i-char-code )
+Read as blank.
+
+Puts the character code for a blank on the stack. BL returns the single-length integer that is the ASCII
+code for the blank character. Related words include ASCII.
+
+BLACK ( -- color )
+
+A color constant.
+
+BLUE ( -- color )
+
+A color constant.
+
+BOOLEAN ( -- type-const )
+
+A constant that identifies a parameter as being a flag.
+BOTTOM-CENTER ( -- const )
+
+A constant used with TEXT-JUSTIFICATION
+BOTTOMN-LEFT ( -- const )
+
+A constant used with TEXT-JUSTIFICATION.
+BOTTOM-RIGHT ( -- const )
+
+A constant used with TEXT-JUSTIFICATION.
+BREAKLINE ( -- const )
+
+A constant used with LINE-TYPE.
+
+BROWN ( -- color )
+
+A color constant.
+
+BYE ( -- )
+
+Exits an CADForth session. BYE exits from a session of interactive use of Forth. You should not use
+BYE in option definitions, and the end user should not type BYE as a command.
+
+C! (character adr -- )
+Read as c-store.
+
+Stores the character from the stack into memory at adr. Related words include C@, @, and !.
+
+138 CADForth
+
+--- PAGE 2 (ocr) ---
+AXIS-ROTATION
+
+WRITE-GLOBAL AXIS-ROTATION (f --)
+READ-GLOBAL AXIS-ROTATION (--f)
+
+Writes or reads the coordinate axis rotation angle.
+BACKGROUND (color --)
+
+Sets the color of the background in the following Global Menu. A program must use BACKGROUND
+before BEGIN-MENU.
+
+BACKGROUND-COLOR
+WRITE-GLOBAL BACKGROUND-COLOR ( color -- )
+READ-GLOBAL BACKGROUND-COLOR ( -- color )
+
+Writes or reads the background color of the screen. These constants are used with
+BACKGROUND-COLOR:
+
+BLACK CYAN D.GREEN WHITE
+MAGENTA TURQ: RED D.BLUE
+MUSTARD GREEN ORANGE GRAY
+BLUE PURPLE BROWN YELLOW
+
+BANDING ( fx fy -- )
+
+Modifies GET-POINT to display a line that moves as the end-user moves the tracker. BANDING dis-
+plays a line going from the point with database coordinates fx, fy to the current tracker position. If
+Snap is active, it affects the tracker position and thus affects the displayed line. The banded line has
+line width, color, and type determined by the current values of the global variables for lines. Related
+words include ANIMATING, GET-POINT, RELATIVE, DRAGGING.
+
+BASE (-- adr)
+
+Contains the number base being used for numerical input and output. For example,
+2 BASE !
+selects binary input and output. Related words include DECIMAL.
+
+BEEP ( i-pitch i-duration -- )
+
+Causes a sound to be emitted by the computer of specified duration and pitch. i-duration is in thou-
+sandths of a second. i-pitch is in approximate cycles/second and should be at least 40.
+
+BEGIN (-)
+
+Marks the start of an indefinite loop structure. For example,
+
+136 CADForth
+
+--- PAGE 3 (ocr) ---
+ARC
+
+2-D ARC ( -- shape-type )
+
+3-D ARC ( -- shape-type )
+
+Gives an identifier for a 2-D or 3-D arc, a type of shape. Arcs comprise full or partial circles and
+ellipses. You precede ARC with the prefix word 2-D or 3-D.
+
+An arc always has five PTs, either 2-D or 3-D, as geometric data.
+
+Data type
+2-D or 3-D PT
+
+2-D or 3-D PT
+
+2-D or 3-D PT
+
+2-D or 3-D PT
+
+2-D or 3-D PT
+
+Purpose
+Gives the coordinates of the center point.
+
+Gives the coordinates of a point that, together with the center point, defines the major
+axis of the arc.
+
+Gives the coordinates of a point that, together with the center point, defines the minor
+axis of the arc. If the arc is in three dimensions, these first three points also define
+the plane containing the arc.
+
+Gives the coordinates of a point that, together with the center point, defines a line for
+the starting angle of the arc.
+
+Gives the coordinates of a point that, together with the center point, defines a line for
+the ending anglé of the arc. If the starting and ending angles are equal, the.arc is a
+full circle or ellipse.
+
+Some additional rules for the geometric data are
+
+4. The major axis does not need to be longer than the minor axis.
+
+2. The major and minor axes are perpendicular. If the first three points do not define perpendicular
+axes, ARC adjusts the points, before storing them in the database, to make the axes perpendicular.
+
+3. The points defining the starting and ending angles are in the plane containing the arc. If the points
+are not in this plane, ARC projects them onto the plane before storing them in the database.
+
+An example of statements that give the geometric data required to define an arc, a half ellipse, are
+
+shown below.
+
+0.0e0 8..0e0
+2.0e0 0.0e0
+0.0e0 1.0e0
+2.0e0 0.0e0
+-2.0e0 9.00
+
+2-D PT GEOM ( gives the center point)
+
+2-D PT GEOM (gives the major axis point)
+2-D PT GEOM (gives the minor axis point)
+2-D PT GEOM (gives the starting angle point)
+2-D PT GEOM ( gives the ending angle point)
+
+Related words include GEOM, @GEOM, !GEOM, 2-D, and 3-D. The description of GEOM has more
+information about specifying the geometric parameters of shapes.
+
+134 CADForth
+
+--- PAGE 4 (ocr) ---
+ADD-HELP-GEOMETRY ( help-panel-i — )
+
+Adds currently visible geometry to a given Help panel. The parameter help-panel-i is the number of
+the Help panel, taken from the current Help file, to which geometry is added. The geometry is scaled
+to fit the remaining area of the panel. The word USE-HELP-FILE must be used sometime before
+ADD-HELP-GEOMETRY. USE-HELP-FILE sets the current Help file. For an example of use, see the
+Help_Geometry option in the EXAMPLES.SCR file provided with CADForth
+
+ADD-HELP-PANEL ( keyword1-# ... keywordi-# i more-# help-panel# -- )
+
+Links one Help panel to other Help panels in the current Help file. The more-# is the number of the
+panel shown if the end user selects the MORE option. If the number is zero, the initial panel does not
+show the MORE option. The keyword numbers, such as keyword1-#, are pointers to the help panels
+that the end user may want to view. The end user views these panels by selecting keywords given on
+the initial help panel. You designate keywords on the initial panel by enclosing a word or string in [
+and ]. Each keyword on the initial panel must have a corresponding panel number, keyword-#, which
+links it to the next help panel. A help panel can have from 0 to 28 keywords.
+
+The word USE-HELP-FILE must be used sometime before ADD-HELP-PANEL. USE-HELP-FILE sets the
+current Help file.
+
+AGAIN ( - )
+
+Causes a loop to be repeated unconditionally. AGAIN follows the word BEGIN in a program, with
+BEGIN marking the start of a loop and AGAIN marking the end of the loop. The words between BEGIN
+and AGAIN are the body of the loop. Because AGAIN has no logical test before repeating the loop, the
+loop created by AGAIN is an infinite loop.
+
+The primary use of AGAIN is to create an infinite loop that repeats the outer portion of an option. The
+end user can then use the option repeatedly without having to re-select it from a menu. The exit from
+an option occurs when the end user selects another option; thus, the logical control to exit the option is
+not built into the option itself. Most standard options in IBM CAD use the BEGIN ... AGAIN structure.
+ALIAS: ( -- )
+
+Input stream contains: new-word-name old-word-name.
+
+Creates a new word that has the same effect as an existing word. ALIAS: is a defining word which is
+followed by two words: new-word-name is new word added to the dictionary, and old-word-name is an
+existing word. The run time effect of new-word-name will be identical to that of old-word-name; thus,
+you can think of new-word-name as an “alias” name for old-word-name.
+
+ALIGNED ( -- const )
+
+A constant used with DIMEN-STANDARD.
+
+ALLOT (i--)
+
+Allocates i bytes of storage. The dictionary pointer is incremented to allocate enough memory to hold
+i bytes.
+
+132  CADForth
+
+--- PAGE 5 (ocr) ---
+2OVER ( i1 i2 i3 i4 - i1 i2 i3 14 11 2 )
+
+Copies the second pair of integers on the stack to the top of the stack. You can also think of this as
+copying the second double length number on the stack to the top of the stack, ie, the double length
+number equivalent of OVER.
+
+2R> R( i1i2- ) ( -i1i2 )
+Read as two-r-from.
+
+Moves two integers from the return stack to the data stack. You can also think of this as moving the
+double length integer at the top of the return stack to the data stack.
+
+2ROT ( i1 i2 i3 14 i5 16 -- i3 14 i5 i6 1 12)
+Read as two-rote.
+Moves the third pair of integers on the stack to the top of the stack.
+
+You can also think of it as moving the third double length number on the stack to the top of the stack,
+ie, the double length equivalent of ROT.
+
+2S>F (i1 i2 -- f1 f2 )
+
+Read as two s fo f.
+
+Converts two integers to floating-point numbers.
+
+2SWAP ( i1 i2 i3 i4 -- i3 i4 i1 i2 )
+
+Exchanges the position of the pair of single length integers at the top of the stack with the next pair of
+integers betow it on the stack. You can also think of it as exchanging the first and second double
+length numbers on the stack, ie, the double length equivalent of SWAP.
+
+3D (-)
+
+Identifies an object as being 3-D. 3-D is a prefix word that can be used with entities, such as a view, a
+
+pattern, or specific shapes; and geometric data types such as PT or DRAWN-PT. Words that can follow
+this prefix are:
+
+Entities
+viEW PATTERN
+| Shapes
+LINE ARC
+Geometric data types
+PT DRAWN-PT
+
+130 CADForth
+
+--- PAGE 6 (ocr) ---
+Entities
+
+VIEW PATTERN
+
+Shapes
+
+ARC IMAGE POLYGON
+FILL-LINE LINE TEXT
+HERMITE-SPLINE POINT
+
+Geometric data types
+
+PT DRAWN-PT
+
+2! (i1 i2 adr -)
+Read as two-store.
+
+Stores two integers in memory. Stores two integers i1 and i2 at memory location adr. You can also
+think of this as storing a double length integer into memory.
+
+2* (i1--i2)
+
+Read as two-times.
+
+Multiplies an integer by two. Returns the product i2 obtained by multiplying 2xi1.
+2+ (i1 -i2)
+
+Read as two-plus.
+
+Increments an integer by two. It calculates i1 + 2 and returns the sum i2.
+
+2— (i1-i2)
+
+Read as two-minus.
+
+Decrements an integer by two. It calculates i1 — 2 and returns the difference i2.
+2/ (i1 ~-i2)
+
+Read as two-divide.
+
+Divides an integer by two. It divides i1 / 2 and returns the quotient i2.
+
+2>R (i112 --) R( -- i1 i2 )
+
+Read as two-to-r.
+
+Moves two integers from the data stack to the return stack. You can also view this as moving a double
+length integer from the data stack to the return stack.
+
+128 CADForth
+
+--- PAGE 7 (ocr) ---
+U] (~efa)
+
+Read as bracket tick.
+
+Returns the execution address of the Forth word which follows [’] . The execution address, also called
+the code field address or cfa, is returned at the top of the stack. The cfa is a single length integer.
+
+When you apply the word EXECUTE to the cfa, the result is the same as executing the word directly.
+
+The primary use of cfas in CADForth is with the set of words FOR ... EXECUTE, for which the cfa identi-
+fies a Forth word to execute. For example:
+
+: BRACKET-TICK-EXAMPLE
+
+[']  EXTRACT-ATTRIBUTE \ Finds cfa of EXTRACT-ATTRIBUTE
+
+SHAPE FOR-ATTRIBUTES-EXECUTE \ Uses cfa in FOR...EXECUTE word
+OTHER-TASKS
+
+3
+
+The word FOR-ATTRIBUTES-EXECUTE uses the cfa of EXTRACT-ATTRIBUTE to execute this word once
+for each attribute at the SHAPE level.
+
+J(-)
+Read as right bracket.
+
+Tells the Forth system to compile whatever follows. It is often used after [ to tell the system to resume
+compilation.
+
+[COMPILE] ( -- )
+Read as bracket compile.
+
+Tells Forth to compile the following word. You use [COMPILE] to put an immediate word, which ordi-
+narily executes immediately even during compilation, into the compiled code. For example, in
+
+[COMPILE] EXAMPLE-IMMEDIATE-WORD
+EXAMPLE-IMMEDIATE-WORD executes when the compiled code runs, but not during compilation.
+
+\ (7)
+Read as back slash.
+
+Tells Forth that the rest of a line of input is a comment. The characters after the \ up to the end of a
+64 character line of input are ignored.
+
+126 CADForth
+
+--- PAGE 8 (ocr) ---
+@.
+?DUP (i--ii) or (0--0)
+Read as question-dupe.
+
+Conditionally duplicates an integer. Duplicates the integer i at the top of the stack if i#0; leaves the
+stack unchanged if i=0.
+
+@ (adr--i)
+
+Read as fetch.
+
+Returns a single length integer stored at the specified address.
+@CALC-REGISTER ( i--f )
+
+Read as fetch calc register.
+
+Fetches a floating point number from the calculator. Returns the number currently held in the calcu-
+lator register, or memory, identified by i.
+
+@CALC-X-REGISTER ( --f )
+Read as fetch calc x register.
+
+Fetches a floating point number from the calculator. Returns the number currently held in the calcula-
+tor’s display register, also called the X register.
+
+@GEOM (-- data data-type )
+Read as fetch geom.
+
+Fetches geometric data from the current shape. @GEOM moves the database pointer to point to the
+next item of geometric data for a shape and then copies that data to the top of the stack.
+
+The words,
+SHAPE READ-DB_ ENTITY
+
+reset the pointer within the shape so that @GEOM retrieves the first data item in the shape. The
+current shape is determined by the database pointer to the current view, pattern, and shape. @GEOM
+moves through only the geometric data within the current shape. After retrieving the last of the
+geometric data for a shape, @GEOM returns the data type END, which indicates there is no more data.
+
+@GEOM can be used either to examine the geometric data in a shape or to move the pointer within a
+shape to data that is to be changed. To change data in a shape, you use !GEOM to store the new data.
+If a program modifies any data in the shape, it must go through all data in the shape and store the
+data, even if unchanged, back into the shape with !GEOM. The description of !GEOM explains how to
+modify shapes.
+
+Note: The database pointer used by @GEOM and !GEOM is independent of the pointer, used by
+GEOM, that points to data being stored in a new shape. @GEOM does not move the pointer associ-
+
+124 CADForth
+
+--- PAGE 9 (ocr) ---
+The word COLON-EXAMPLE does not appear in the dictionary until the word ; is compiled, ending
+the definition. Thus, if you want to make words recursive, you must use.the word RECURSE.
+
+i (~)
+Read as semi-colon.
+
+Ends a colon-definition. Forth stops compiling, and the next word in the input stream is interpreted.
+For example, in
+
+: SEMICOLON-EXAMPLE
+
+the word ; ends the compilation of SEMICOLON-EXAMPLE.
+
+< = (i1 i2 -- flag )
+
+Read as /ess-than.
+
+Compares integers. Returns true if i1<i2; otherwise, returns false.
+
+<= ((i1 i2 -- flag)
+
+Read as /ess than or equal.
+
+Compares integers. Returns true if i1<i2; otherwise, returns false.
+
+<> ( i1i2-- flag )
+
+Read as not equal.
+
+Tests integers for inequality. Returns true if i14i2 or false if i1=i2.
+
+<# (-)
+
+Read as /ess-sharp.
+
+Initializes conversion of a number to a string. <# initializes the words #, #S, and #> for creation of a
+string. The conversion changes the number from the bit pattern used internally by the computer to the
+ASCIl representation of the number. The ASCII digits can then be printed or displayed. Related words
+include #; #>; #8 ; HOLD; and SIGN.
+
+= (i1 i2 - flag)
+
+Read as equals.
+
+Compares integers for equality. Returns true if i1=i2; otherwise returns false.
+
+122) CADForth
+
+--- PAGE 10 (ocr) ---
+» (i-)
+Read as comma.
+
+Stores i into the current dictionary location. The current dictionary location is the memory address
+returned by the word HERE. The , allocates space for i by incrementing the dictionary’s current
+address. In effect, i is compiled into the program.
+
+— (i112 -i3)
+Read as minus.
+
+Subtracts integers. Returns the integer i3 obtained by subtracting i1—i2.
+
+» (i-)
+
+Read as dot.
+
+Prints an integer to the display. Prints an integer from the top of the stack at the current cursor posi-
+
+tion. You can produce notation other than base ten, like binary or octal, by setting the value in the
+word BASE. The printed number includes a trailing space.
+
+( (-)
+Read as dot-paren.
+
+Prints text to the display. Sends text to the display immediately whether compiled or interpreted. The
+text to be displayed follows the ( . The .(, as a Forth word, must be separated from other text by
+spaces. A) marks the end of the text. For example:
+
+«( text of message)
+
+The closing parenthesis is not a word, and so does not need to be preceded by a blank. Related
+words include .”
+
+" (-)
+Read as dot-quote.
+Input stream contains: text.
+
+Compiles text into a word definition. The ." precedes a string in the program. Forth compiles the
+string into the word definition. A" marks the end of the text. After the ", Forth goes back to looking at
+the text input stream as Forth words and numbers. When a word containing a ." executes, it prints the
+compiled text to the display. For example,
+
+: PRINT-HELLO ( -- )
+
+CLEAR-SCREEN
+-" Hello, programmers. * CR
+
+120 CADForth
+
+--- PAGE 11 (ocr) ---
+$USING ( filename -- )
+
+Read as dollar-using.
+
+Sets the current block file. The filename parameter is a counted string containing the name of the new
+block file. A file being loaded should not include $USING. in interpreted mode. If it does, the current
+block file, which is the file being loaded, is immediately changed to the file named by $USING, and
+loading of the original block file stops.
+
+’ (-cfa)
+Read as tick.
+
+Returns the execution address of a Forth word which follows ’ . The execution address, also called
+the code field address or cfa, is a single length integer which is returned at the top of the stack. When
+you apply the word EXECUTE to the cfa of a word, the result is the same as executing the word
+directly. The primary use of cfas in CADForth is with the set of words FOR ... EXECUTE, for which the
+cfa identifies a Forth word to execute.
+
+( (=)
+Read as paren.
+
+Permits comments within a program. Forth ignores the text following the ( uptoa ) , which marks
+the end of a comment. . The (is a Forth word, and so must have spaces between it and any other text.
+The ) is a delimiter, not a word, and so does not require a space before it. An example of a comment
+is
+
+({ text of comment)
+
+You can use the ( in both interpreted and compiled mode. A comment can use any space remaining in
+the block.
+
+* (i1i2~i3)
+
+Read as times.
+
+Multiplies integers. Returns the product i3 obtained by multiplying i1xi2. If the product requires more
+
+than a single integer, i3 contains the low order bits of the result and the upper bits are discarded. This
+situation, where the product is outside the range of a single integer, is an error called arithmetic over-
+flow; the calculated value i3 is meaningless. Forth gives no warning when this occurs.
+
+*/ (i1 i2 i3 -- ia)
+
+Read as times-divide.
+
+Multiples two integers and then divides by a third integer. Returns the integer i4 obtained by:
+1. Multiplying i1xi2, keeping the product as a double length integer.
+2. Dividing this product by i3.
+
+118  CADForth
+
+--- PAGE 12 (ocr) ---
+dinates of one point of a line, it must read all points of the line and store them, changed or unchanged,
+using !GEOM.
+
+A program might repeat the sequence,
+@GEOM !GEOM
+continuing until reaching the end of data, marked with the data type END. The program should store
+
+the data type END to complete addition of the modified shape to the database.
+
+Data types: The parameters on the stack for |GEOM include the identifier data-type and data that
+matches the data type. The possible data types and their corresponding data are:
+
+Data-type Data
+
+2-D PT x and y floating-point numbers
+
+2-D DRAWN-PT x and y floating-point numbers
+
+3-D PT x, y, and z floating-point numbers
+
+3-D DRAWN-PT x, y, and Z floating-point numbers
+
+FLOAT A single floating-point number
+
+INTEGER A single integer
+
+STRING The address of a counted string
+
+END Indicates that the shape has no more data.
+
+The data-type being stored by !GEOM is defined by the IBM CAD words for that data-type, for exampie
+3-D PT, or is unchanged from the value fetched by @GEOM. If a program modifies a shape using
+!GEOM, the type of data stored by !GEOM must be the same as that read by @GEOM. For example,
+the program should not store a 3-D PT in a location containing a 2-D PT. The one exception is that
+DRAWN-PT and PT are interchangeable in shapes, like LINE, that use both types of point.
+
+The programmer must make certain that the data-on the stack matches the data-type. if it doesn’t, the
+error can result in stack underflow, overflow, or invalid data being stored in the database.
+
+Related words include @GEOM, GEOM, END, and words for data types.
+
+# (d1~d2)
+
+Read as sharp.
+
+Used to convert a double integer to an ASCII string. Conversion to a string begins with the word <#.
+Each application of # finds the right-most digit of d1 in the number system defined by BASE. The digit,
+in ASCII notation, is appended to the string. # subtracts the digit from d1 and returns the difference d2.
+Repeated applications of # to the numbers on the stack convert a double length integer into an ASCII
+
+string of digits. The word #> ends the conversion and makes the string accessible to the programmer.
+
+#BLOCKS ( --n )
+Read as number blocks.
+Returns the number of blocks in the current Forth block file. The primary use of #BLOCK is to find the
+
+number of blocks in a file and to supply the number to the word THRU. Then, the word THRU loads the
+file up to the last block. For example,
+
+2 = #BLOCKS 1- THRU
+
+116 CADForth
+
+--- PAGE 13 (ocr) ---
+Numbers
+
+CADForth lets you use several types of numbers: integers, double length integers, unsigned integers,
+and floating-point numbers. With integers, you have the option of expressing numbers in hexadecimal
+notation.
+
+A program must use the correct notation for each type of number and words designed to work with a
+particular type of number. Integers in a program require no special notation. For example,
+
+5 100 -33 4500S 8
+
+are valid integers. Placing a decimal point in the number causes Forth to interpret that number as a
+double-length integer. Some examples of double length numbers are:
+
+5. 100. -33. 45.00 0.
+
+You can place the decimal point at any location; in Forth the decimal does not indicate a fractional
+part. The number 45.00, for example, is interpreted as 4,500. To improve readability though, place the
+decimal at the right. .
+
+You can also use hexadecimal notation for integers. Hexadecimal numbers end in an upper or lower
+case H. For example:
+
+Sh 100H -3aH 4CH
+
+Floating-point numbers always have an upper or lower case E within the number. The number con-
+sists of a minus sign if negative or no sign if positive, followed by the mantissa, the letter E, an optional
+plus or minus sign, and a one or two digit exponent. Some examples of valid real numbers are:
+
+1.0e0 31.41596E-1 31415e-04 = -.00314e+03
+
+Notice that there cannot be a plus sign in front of the mantissa.
+
+Number types and words
+
+Programmers who work with other languages may be used to the compiler converting numbers from
+one number type to another as needed and checking for errors in the way a data type is used. The
+Forth compiler does not do automatic type conversions or type checking. Historically, Forth was
+designed to give the programmer a high degree of flexibility, but this does require caution by the pro-
+grammer.
+
+Each Forth word works correctly for only one number type. For example, the word + is used only for
+adding integers, D+ for adding double length integers, and F+ for adding floating-point numbers. If
+numbers aren’t matched with the appropriate Forth word, results are meaningless and, worse, data
+may be removed from or left on the stack unintentionally. Programmers have the responsibility for
+choosing the appropriate words for whatever number type they are using.
+
+114  CADForth
+
+--- PAGE 14 (ocr) ---
+A stack comment is shown for both of the prefixes, 2-D and 3-D, that can be used with LINE. For LINE,
+the two stack comments are the same, but for other words the stack comment varies with different
+prefixes.
+
+Return-stack comments
+
+Some words affect two stacks: the data stack, which is the stack used by most words, and the return
+stack, which is the stack used internally by Forth. Usually these words move values from one stack to
+the other. The comment for the return stack is preceded by the letter R. For example:
+
+FR (f--) R(--f)
+
+Notice that the word F>R has both a data stack comment and a return stack comment.
+
+Other stack comments
+
+Other words affect the stack at both run time and compile time. These words have a stack comment,
+preceded by the letter C, that shows the compile time effect. For example:
+
+ASCIE C( -- ) ( == i-char-code )
+
+Notice that the word ASCII has both a data stack comment and a compile-time comment.
+
+Input stream
+
+Words that precede a particular type of object in a program have the comment, Input stream contains,
+followed by the name of the object expected. Forth uses the terminology input stream for all text and
+words that feed into the Forth system, whether during compilation or interpretation. If you think of a
+Forth program as one long string of text, then that string becomes the input stream as the program is
+compiled.
+
+The phrase /nput stream contains refers to something that must follow the word within a program. For
+example, the description of the word MESSAGE-MENU includes the paragraph:
+
+Input stream contains: menu-name.
+
+This means that in a program the word MESSAGE-MENU always precedes a name for the menu. A
+program would contain a word sequence like:
+
+MESSAGE-MENU = A-MENU-NAME
+BEGIN-MENU ...
+
+The word following MESSAGE-MENU in the input stream is the programmer-chosen name
+A-MENU-NAME.
+
+Stack parameters
+
+The names of the parameters in the stack comments tell you what type of object must be on the stack.
+The stack parameters are:
+
+f Floating-point number, equivalent to double precision numbers.
+
+i Single length integer.
+
+112  CADForth
+
+--- PAGE 15 (ocr) ---
+110 CaDForth
+
+--- PAGE 16 (ocr) ---
+108 CADForth
+
+--- PAGE 17 (ocr) ---
+\ This example creates a file in the macros directory
+
+MACROS\ COUNT MYFILE-NAME MAKES\ Write a macro file
+$" MYMACRO" COUNT MYFILE-NAME APPEND-STRING
+MYFILE-NAME FILE-CREATE
+
+I/O error codes
+
+Most of your I/O error codes are managed with one word: FILE-ERROR. It returns the error code for
+the last file access word executed. If non-zero, it indicates that an error occurred in the last FILE-
+word. The particular value returned may be useful, but it is usually operating system specific.
+
+DOS
+
+In DOS there are two CADForth words for communicating with programs external to IBM CAD:
+EXTERNAL-CALL and $EXEC-SHELL.
+
+EXTERNAL-CALL accesses a terminate-and-stay-resident program (TSR). When EXTERNAL-CALL exe-
+cutes, a DOS 65 HEX interrupt allows a TSR, if present, to take control. The TSR looks into the BX and
+ES registers to find out what to do. The BX register contains an address or the offset of the data area,
+and the ES register contains the segment of CADForth data used.
+
+The TSR returns a value to the AX register. It is up to the TSR to put something meaningful into the
+AX register. The contents of the AX register is put on the CADForth stack. For example, if the
+CADForth routine needs to check a return code, the TSR could place the return code in AX
+
+In order to handle multiple TSRs, each with its own calling option, a TSR must follow a convention to
+pass along any interrupts not intended for itself. This can be done by having the TSR fetch and save
+the old interrupt 65 HEX vector. Also, the first two bytes of the data area passed onto the stack should
+contain the address of a string which is the name of the calling routine. This lets each TSR check the
+passed string against the TSRs name. If the passed string does not correspond to the name, the TSR
+calls the old interrupt vector.
+
+For examples on how to code a TSR, see the C4THEXT.ASM file on the CADForth diskette. Here is an
+example taken from the EXAMPLES.SCR file on your CADForth diskette:
+
+1. First, define a process name and data area:
+
+$" CADForth sample interrupt handler " COUNT \ Process name
+CREATE PROGRAM-NAME
+
+DUP 1+ ALLOT \ String size
+PROGRAM-NAME MAKES. \ Store string into PROGRAM-NAME
+
+CREATE DATA-BUFFER 100 ALLOT
+
+2. Later in the option, call the terminate-and-stay-resident (TSR) program:
+
+106 CADForth
+
+--- PAGE 18 (ocr) ---
+104 CADForth
+
+--- PAGE 19 (ocr) ---
+SELECT MENU OPTION
+
+When you are creating geometry, the word READY-TO-ADD? checks if there is a current view and
+pattern. If not, a standard warning message appears and the option terminates.
+
+Note: It is important to use READY-TO-ADD? whenever appropriate, otherwise the database can
+become corrupted.
+
+You can also check for hidden colors and geometry types. Use the words COLOR-HIDDEN? and
+TYPE-HIDDEN? respectively. These words return a TRUE flag onto the stack if the specified color or
+type is hidden, or a FALSE flag, if it is not. For example, you can use TYPE-HIDDEN? before filling
+geometry:
+
+MESSAGE-MENU ERROR-HIDDEN ( -- mesgmenu )
+BEGIN-MENU — ERROR-HIDDEN
+$" FILL LINES ARE HIDDEN, CANNOT PROCEED"
+UNSELECTABLE MENU-ITEM
+END-MENU
+
+FILL-LINE TYPE-HIDDEN?
+
+IF  ERROR-HIDDEN ERROR
+QUIT-OPTION
+
+THEN
+
+Animating input
+
+You can produce a more interactive feel to drawing on the screen. DRAGGING, BANDING, and ANI-
+MATING all activate part of the screen while the user moves the tracker when drawing. DRAGGING
+allows the tracker to move a shape from a given vertex. It stops when an appropriate option, such as
+Attach, is selected. BANDING produces a rubberband-like line connecting the tracker to the specified
+point while the user decides where to fix the next point. ANIMATING modifies GET-POINT so the
+tracker animates a polyline. Snap, if active, affects the tracker. For example, if you are animating a
+box:
+
+OPTION Box \ Draws a box with animation
+BEGIN-OPTION Box
+
+CREATE 1ST-CORNER 2 REALS ALLOT
+CREATE 2ND-CORNER 2 REALS ALLOT
+
+MESSAGE-MENU FIRST-CORNER
+
+BEGIN-MENU FIRST-CORNER
+$" LOCATE FIRST CORNER OF BOX" UNSELECTABLE MENU-ITEM MENU-CR
+END-MENU
+
+MESSAGE-MENU SECOND-CORNER
+
+BEGIN-MENU SECOND-CORNER
+$" LOCATE OPPOSITE CORNER OF BOX" UNSELECTABLE MENU-ITEM MENU-CR
+END-MENU
+
+102. cabForth
+
+--- PAGE 20 (ocr) ---
+PULLDOWN-MENU USE-LIST-HEADER ( -- menu _
+BEGIN-MENU USE-LIST-HEADER
+
+$" 25 5 32" PULLDOWN-MENU-POSITION
+
+$" header text =" UNSELECTABLE MENU-ITEM
+END-MENU
+
+CREATE LIST-FILE-NAME 13 ALLOT
+$" LISTFILE.ABC™ COUNT LIST-FILE-NAME MAKES
+CRATE INPUT-STRING 33 ALLOT
+
+USE-LIST-HEADER LIST-FILE-NAME INPUT-STRING GET-LIST-TEXT
+
+In this case, the list file, LISTFILE.ABC, is a test file either created by CADForth or already in existence.
+When a line of LISTFILE.ABC is selected, its text is returned in the word INPUT-STRING. SELECTION
+
+can also return the line number selected.
+
+For an example of a dynamic list that behaves the way a normal pulldown menu constructed with
+GET-LIST-TEXT, see the example, SPECIFY-3D-VIEWS in the EXAMPLES.SCR file.
+
+You can let the user choose between different types of input and then determine which type is actually
+used. To determine whether the end-user picks a message line choice, use the CADForth word,
+SELECTION, which puts the number of the message line choice on the stack. If no message line
+choice is picked there will be a zero (0) on the stack. For example,
+
+MESSAGE-MENU SHAPE-OR-CHOICES
+BEGIN-MENU SHAPE-OR-CHOICES
+$" SELECT A SHAPE “ UNSELECTABLE MENU-ITEM MENU-CR
+
+$" CHOICE 1" MENU-ITEM MENU-CR
+
+$" CHOICE 2" MENU-ITEM MENU-CR
+
+$" CHOICE 3" MENU-ITEM
+END-MENU
+
+SHAPE-OR-CHOICES GET-SHAPE SELECTION —
+CASE ® OF DO-SOMETHING-WITH-SHAPE-PICKED ENDOF
+
+1 OF DO-CHOICE-1 ENDOF
+2 OF DO-CHOICE-2 ENDOF
+3 OF DO-CHOICE-3 ENDOF
+
+ENDCASE
+
+100 CADForth
+
+--- PAGE 21 (ocr) ---
+When a panel to which you have added geometry appears in IBM CAD Help, the geometry is scaled to
+fit the space available below the text.
+
+Step 4: Connecting Help to options
+
+Even though you have linked your Help text files together, you still need to connect your Help text to
+your options. This is done by the word IS-HELP-FOR in your source after the option that the Help
+refers to has been coded. It is recommended that you group all option words together, and then, later
+in the source file, group ail the IS-HELP-FOR links together. For an example see the EXAMPLES.SCR
+file in your CADForth directory.
+
+For a small example, suppose you have created an option called MYOPTION, and a Help text file called
+MYHELP.TXT containing the Help for MYOPTION in block 2. The Help and option are linked together
+using IS-HELP-FOR:
+
+$" MYHELP.TXT" 2 IS-HELP-FOR MYOPTION
+
+Linking Help if your option asks for user input
+
+The flow of execution of your new option, MYOPTION, may be interrupted by a request for user input.
+That is, the option contains a GET- word Prompting the end-user to do something. You should provide
+Help for this type of prompt.
+
+For example, suppose block 7 of your MYHELP.TXT contains the required Help text. Your code might
+look like this: .
+
+\Myoption
+BEGIN-OPTION MY-OPTION
+
+MESSAGE-MENU FIRST-POINT-MSG BEGIN-NENU FIRST-POINT-MSG
+$" LOCATE FIRST POINT" UNSELECTABLE MENU-ITEM END-MENU
+
+{7 ] IS-HELP-PANEL
+FIRST-POINT-MSG GET-POINT
+
+Each time an end-user provides input through a GET- word, the Help block that is current will change
+to the next MORE block, if one exists. IS-HELP-PANEL gives you explicit control over which Help text
+block is the current Help block. ‘In any case, you should provide Help text for each GET- word. That is,
+the word IS-HELP-PANEL should be used for each GET- word so that appropriate Help is always avail-
+able.
+
+98 CADForth

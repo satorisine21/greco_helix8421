@@ -1,0 +1,1157 @@
+
+
+--- PAGE 1 (ocr) ---
+MENU-GLOBAL ( string -- )
+
+Defines a menu item as referring to a global variable. The string parameter is a counted string giving
+the name of either a system or programmer-defined global variable. MENU-GLOBAL is used within the
+definition of a menu and causes the global variable$ value to be displayed on the menu. Whenever the
+value is updated, the menu field is updated accordingly. The menu does not need to be visible when
+the global variable is changed
+
+Restrictions for displaying a global variable on a menu are:
+
+41. A global variable can be displayed on only one menu.
+
+2. A menu can display the global variable only once.
+
+The length of the menu item’s field depends on the type of global variable. The type is determined by
+the data type specified to the defining word GLOBAL-VALUE.
+
+MENU-GLOBAL is used inside a GLOBAL-MENU definition to reserve space for displaying a
+GLOBAL-VALUE. Notice that MENU-GLOBAL must occur after a MENU-ITEM. Only one
+MENU-GLOBAL can be associated with a MENU-ITEM. For example:
+
+FLOAT GLOBAL-VALUE EXAMPLE-GLOBAL
+
+GLOBAL-MENU EXAMPLE-MENU
+
+BEGIN-MENU EXAMPLE-MENU
+$" EXAMPLE=" UNSELECTABLE MENU-ITEM MENU-CR
+$" EXAMPLE-GLOBAL" MENU-GLOBAL MENU-CR
+
+END-MENU
+
+Whenever the value of the global EXAMPLE-GLOBAL is changed using WRITE-GLOBAL, the new value
+appears in the global menu.
+
+The types of variables and the lengths of the fields are:
+
+Type Length of menu field
+
+STRING Length is the length of the global string.
+
+INTEGER Length is 6 characters.
+
+FLOAT Length is full width of the menu, which can be learned using
+GLOBAL-MENU-WIDTH.
+
+BOOLEAN Length is 3 characters to display YES or NO.
+
+COLOR Length is full width of ménu, which can be learned using GLOBAL-MENU-WIDTH.
+
+184 CADForth
+
+>
+
+--- PAGE 2 (ocr) ---
+LITERAL (i-) C( i- )
+
+Takes the number from the stack and compiles it as if the number were “literally” written in the
+program. For example:
+
+[ i] LITERAL
+
+The number i on the stack during compilation is compiled into the program. At run time, i is placed on
+the stack when the computer reaches this part of the program.
+
+LOAD ( i-- )
+Used for compiling. It is used to load the block, identified by i, of the current block file.
+LOAD-MODULE ( -- )
+
+Input stream contains: filename.
+
+Loads block 1 of the specified file. This block usually contain LOAD statements for the rest of the file.
+Related words include #BLOCKS.
+
+LOCAL-VALUE ( length string-type -- )
+Input stream contains: string-name.
+Creates a word and storage space for a menu string. LOCAL-VALUE is a defining word, and the word
+
+it defines stores a string. Length specifies the amount of storage. The word defined, string-name, is a
+prefixed word. It uses the prefixes READ$, WRITES, or MENU-LOCAL. For example,
+
+9 STRING LOCAL-VALUE string-name
+
+$" My string(this part will be truncated)" WRITE$ string-name
+
+stores a string into string-name, truncating the string if it doesn’t fit in the storage allocated for string-
+name. Related words include MENU-LOCAL, READS, and WRITES.
+
+LOG10X ( f--f’ )
+
+Returns the log to the base 10 of f. Both f and f’ are floating-point numbers. The returned value is
+f=log of.
+
+LOGEX ( f-f )
+
+Returns the floating-point number that is the natural log, that is, the log to the base e, of f. Both f and
+f’ are floating-point numbers.
+
+LONG-DASH ( -- const )
+A constant used by LINE-TYPE.
+LOOP (--)
+
+Defines the end point of a do-loop. For example:
+
+182 CADForth
+
+--- PAGE 3 (ocr) ---
+LINE
+2-D LINE ( —entity-type )
+3-D LINE ( - entity-type )
+
+Identifies a 2-D or 3-D line shape—a type of entity. The data for this shape type is a set of PTs and
+DRAWN-PTs. An example of the geometric data for a LINE is:
+
+PT GEOM ( required, location of Ist point )
+
+DRAWN-PT GEOM ( required, location of 2nd point )
+DRAWN-PT GEOM ( optional, location of 3rd point )
+DRAWN-PT GEOM ( optional, location of 4th point )
+
+DRAWN-PT GEOM ( optional, location of nth point )
+END GEOM
+
+You can continue adding points indefinitely, the number of points is limited only by the size of the data-
+base on your computer.
+
+The geometric data must obey the rules below.
+
+4. The first point must be a PT, the second must be a DRAWN-PT.
+2. There cannot be two consecutive PTs.
+
+LINE-COLOR
+
+WRITE-DB LINE-COLOR ( color level -- )
+READ-DB LINE-COLOR ( level -- color )
+
+WRITE-GLOBAL LINE-COLOR ( color -- )
+READ-GLOBAL LINE-COLOR ( -- color )
+
+Writes or reads the geometry line color. With the prefixes WRITE-DB and READ-DB, the value of level
+should be the constant SHAPE.
+
+LINE-TYPE
+
+WRITE-DB LINE-TYPE ( const level -- )
+READ-DB LINE-TYPE ( level -- const )
+
+WRITE-GLOBAL LINE-TYPE ( const -- )
+READ-GLOBAL LINE-TYPE ( -- const )
+
+Writes or reads the current line type. With the prefixes WRITE-DB and READ-DB, the value of level
+should be the constant SHAPE. LINE-TYPE uses one of the constants:
+
+180 CADForth
+
+--- PAGE 4 (ocr) ---
+This allows help panels in CADForth programmer created help files to reference help panels in the
+main IBM CAD help file HELP.
+
+INCHES ( -- const )
+
+A constant used with LINEAR-UNITS.
+INTEGER ( -- type-const )
+
+A constant used to identify an integer data type.
+1S-HELP-FOR ( file-name panel-scr# -- )
+Input stream contains: option-name.
+
+Specifies which help panel to use for option name. The parameter file-name is a counted string con-
+taining the name of the help file.
+
+IS-HELP-PANEL ( panel-# —- )
+
+Changes the help panel the end users see when they request help. By using this word in an option,
+you redirect the Help system to find the help panels you have written. This lets you include context-
+sensitive help in options.
+
+Panel-# should be a panel number in the current help file. \S-HELP-FOR determines what the current
+help file is. It is an immediate word that is checked for errors at compile time. For example:
+
+[ 22 ] IS-HELP-PANEL
+
+IS-HELP-PANEL makes 22 the help panel end users see when they request help during this part of the
+option.
+
+ISO ( -- const )
+
+A constant used with DIMEN-STANDARD.
+ISOMETRIC ( -- const )
+
+A constant used with GRID-TY PE.
+
+J (--i)
+
+Used within a nested do-loop. For example:
+DO... D0... J... LOOP ... +LOOP
+
+The word J returns the index of the next outer loop, in this case the loop terminated by +LOOP. Like I,
+J can only be used directly and not in a word called from within the loop.
+
+KEY (-- i-char-code )
+
+Pauses until a key is pressed, then places the ASCII value, i-char-code, of the key on the stack. Char-
+acters received by KEY are not displayed.
+
+178 CADForth
+
+--- PAGE 5 (ocr) ---
+HIDE-FLAG
+
+WRITE-DB HIDE-FLAG ( flag level -- )
+
+READ-DB HIDE-FLAG ( level -- flag )
+
+Writes or reads whether a given entity is hidden, that is, whether it is displayed to the user.
+HIDE-SHAPE-TYPE ( entity-type -- )
+
+Causes the specified shape type to be hidden when the drawing is displayed. Use one of the constants
+TEXT or FILL-LINE for entity-type. If the entity-type is FILL-LINE, then solid fills are also hidden.
+
+Related words include TYPE-HIDDEN?, SHOW-SHAPE-TYPE.
+
+HIGHLIGHT (level -- )
+
+Highlights the current entity at the specified level. The entity is immediately redrawn in the highlight
+color. A highlighted entity returns to its base color any time the geometry on the screen is redrawn.
+
+HIGHLIGHT-COLOR
+WRITE-GLOBAL HIGHLIGHT-COLOR ( color -- )
+READ-GLOBAL HIGHLIGHT-COLOR ( -- color )
+
+Writes or reads the highlight color. HIGHLIGHT-COLOR uses one of the following constants:
+
+BLACK CYAN . D.GREEN WHITE
+MAGENTA TURQ. RED D.BLUE
+MUSTARD GREEN ORANGE GRAY
+BLUE PURPLE BROWN YELLOW
+HOLD (i-)
+
+Inserts a character with ASCII value i into a pictured numeric output string. It is used between <# and
+#>.
+
+HORIZONTAL-TEXT ( -- const )
+A constant used with DIMEN-ALIGNMENT.
+1 (i)
+
+Places the index of a do-loop onto the stack. I can only be used directly and not in a word called from
+within a do-loop.
+
+IBMCAD (--)
+
+Starts the CADForth version of IBM CAD from CAD4TH.EXE or OS2C4TH.EXE. Any new options you
+have compiled will be available for testing. You can return to the operating system by selecting QUIT.
+
+176 CADForth
+
+--- PAGE 6 (ocr) ---
+GRID-SNAP
+WRITE-GLOBAL GRID-SNAP ( const -- )
+READ-GLOBAL GRID-SNAP ( -- const)
+
+Writes or reads the grid snap mode. GRID-SNAP uses the constants GEOMETRY-ONLY and
+CROSS&GEOMETRY.
+
+GRID-SPACING-X
+
+WRITE-GLOBAL GRID-SPACING-X ( f- )
+READ-GLOBAL GRID-SPACING-X ( --f)
+Writes or reads the grid x spacing distance.
+GRID-SPACING-Y
+
+WRITE-GLOBAL GRID-SPACING-Y ( f- )
+READ-GLOBAL GRID-SPACING-Y ( --f)
+Writes or reads the grid y spacing distance.
+GRID-TYPE
+
+WRITE-GLOBAL GRID-TYPE ( const -- )
+READ-GLOBAL GRID-TYPE ( -- const)
+
+Writes or reads the grid type. GRID-TYPE uses the constants RECTANGULAR, POLAR, and
+ISOMETRIC.
+
+GRID-VISIBILITY
+
+WRITE-GLOBAL GRID-VISIBILITY ( flag -- )
+
+READ-GLOBAL GRID-VISIBILITY ( -- flag )
+
+Writes or reads the grid visibility flag. This uses the constants TRUE for visible or FALSE for invisible.
+HERE (-- adr)
+
+Returns the address of the next available data location in the dictionary, that is, the location of the
+dictionary data pointer.
+
+174 CADForth
+
+--- PAGE 7 (ocr) ---
+INTEGER Creates a global variable for integers.
+FLOAT Creates a global variable for floating-point number.
+
+STRING Creates a global variable for strings. An integer, which defines the length of the
+string, must be on the stack. Thus, the stack comment when type-const has value
+STRING is ( i-length type-const -- ).
+
+Any variables defined by GLOBAL-VALUE take the same prefixes as IBM CAD global variables:
+WRITE-GLOBAL, READ-GLOBAL, and MENU-GLOBAL.
+
+Use this word after GLOBAL-AREA and BEGIN-GLOBAL-AREA. By repeated use of GLOBAL-VALUE,
+you can define as many as you need. End the global area definition with END-GLOBAL-AREA. You
+cannot use these words within an option or menu definition, however, you can use words defined by
+GLOBAL-VALUE in options and menus. All global values defined in a global area are saved with the
+end-user’s drawings.
+
+GRAY ( -- color )
+
+A color constant.
+
+GREEN ({ -- color )
+
+A color constant.
+
+GRID-ACTIVE
+
+WRITE-GLOBAL GRID-ACTIVE ( flag -- )
+
+READ-GLOBAL GRID-ACTIVE ( -- flag )
+
+Writes or reads the grid activity flag. This uses the constants TRUE, for active, or FALSE, for inactive.
+GRID-COLOR
+
+WRITE-GLOBAL GRID-COLOR ( color -- )
+
+READ-GLOBAL GRID-COLOR ( -- color )
+
+Writes or reads grid line color. GRID-COLOR uses the following constants:
+
+BLACK CYAN D.GREEN WHITE
+MAGENTA TURQ. RED D.BLUE
+MUSTARD GREEN ORANGE GRAY
+BLUE PURPLE BROWN YELLOW
+GRID-GLOBAL
+
+WRITE-GLOBAL GRID-GLOBAL ( flag -- )
+READ-GLOBAL GRID-GLOBAL ( -- flag )
+
+Writes or reads the grid global extents flag.
+
+172 CADForth
+
+--- PAGE 8 (ocr) ---
+GET-POINT (mesgmenu -- fx fy )
+
+Displays the message menu and waits for a selection by the user. It then returns the location selected
+by the user in absolute coordinates, that is, the coordinates of the database. GET-POINT automatically
+provides the user with the IBM CAD functions Attach, Int, Last, -Last, and Midpt selections and is
+subject to grid snap. The effect of GET-POINT can be modified by the words
+
+RELATIVE, DRAGGING, BANDING, ANIMATING,LAST-ABSOLUTE and LAST-RELATIVE.
+
+The end user can also choose from items in the message menu. In this case, the word SELECTION
+contains a nonzero value, and the program should discard the two floating point numbers from the
+stack. Related words include RELATIVE, DRAGGING, BANDING, ANIMATING,LAST-ABSOLUTE and
+LAST-RELATIVE.
+
+GET-SHAPE ( mesgmenu -- )
+
+Displays the message menu and waits for a user response. The user can only select a shape on the
+screen or, if one exists, a sub-option. Dynamic highlighting of shapes is active while the system is
+waiting for the user’s selection. If the user selects a shape, it becomes the current shape, and the
+pointer to geometric data for the shape points to the first data item in the shape.
+
+The end user can also choose from items in the message menu. In this case, the word SELECTION
+contains a nonzero value, and the program should discard the point number from the stack.
+
+GET-SHAPE-PT ( mesgmenu -- point-marker# )
+
+Displays the message menu and waits for a user selection. Dynamic highlighting of shapes with a
+marker at the closest vertex is active until the user makes a selection. The user can only select a
+shape on the screen or, if one exists, a sub-option.
+
+If the user selects a shape, it becomes the current shape, and the pointer to geometric data for the
+shape points to the first data item in the shape. The number of the marker where it is selected is
+returned on the stack. You can use the point number returned by GET-SHAPE-PT with the words
+DRAGGING and SHAPE-PT>XY.
+
+The end user can also choose from items in the message menu. In this case, the word SELECTION
+contains a nonzero value, and the program should discard the point number from the stack.
+
+GET-SHAPE-SEGMENT ( mesgmenu -- point-marker1 point-marker2 )
+
+Waits for the end-user to select a line segment. The line segment can be selected only from shapes
+visible on the display. GET-SHAPE-SEGMENT returns two integers, called point-markers, that identify
+the end points of the selected line segment.
+
+When the program reaches GET-SHAPE-SEGMENT, IBM CAD displays a message menu, identified by
+the parameter mesgmenu, and pauses until the end-user makes a selection. As the end-user moves
+the tracker, IBM CAD highlights shapes nearest the tracker and shows a marker at the midpoint of the
+nearest line segment. A segment is a pair of consecutive points on a shape the second of which must
+be a DRAWN-PT. The shape type determines how the segment is drawn. If the user selects a shape,
+it becomes the current shape, and the pointer to geometric data for the shape points to the first data
+item in the shape.
+
+170 CADForth
+
+--- PAGE 9 (ocr) ---
+GEOM ( data data-type -- )
+
+Stores data to define a shape. GEOM adds points or other data to the database and is repeated until
+all information required by a shape has been stored.
+
+GEOM is used following a SHAPE WRITE-DB ENTITY, which is the first step in adding a new shape
+
+The new shape is added to the current pattern and the current view. The shape requires data—usually
+2-D or 3-D points—to specify its size and location. GEOM stores this data. The shape does not
+become part of the database until all required data has been stored.
+
+The data-type at the top of the stack specifies what kind of data is to be stored. The data on the stack
+depends on the value of data-type. The list below shows the possible values of data type and the
+corresponding stack data. The data type column below shows the CADForth word or words that give
+an identifier for that data type.
+
+Data type Data on the stack
+
+2-D PT Two floating-point numbers: fx, fy
+
+2-D DRAWN-PT _ Two floating-point numbers: fx, fy
+
+3-D PT Three floating-point numbers: fx, fy, fz
+
+3-D DRAWN-PT Three floating-point numbers: fx, fy, fz
+FLOAT A single floating-point number: f
+
+INTEGER A single integer: i
+
+STRING The address of a counted string: string
+END Indicates that the shape has no more data
+
+Addition of a new shape to the database ends when one of the following events occurs:
+
++ Ashape, like TEXT, with a fixed amount of data (GEOM’s) becomes part of the database automat-
+ically when the last data has been stored. Storing END is optional for these shapes.
+
+* A shape, like LINE, with an indefinite amount of data (number of points) becomes part of the data-
+base when the first DRAWN-PT is stored. An END GEOM is not strictly required, but an END GEOM
+ends any possibility of adding to the shape, and also makes it usable by CADForth words such as
+!GEOM, FOR-CHILDREN-EXECUTE, etc. Starting to write to a new shape will automatically end the
+previous shape that was being added
+
+* Ifa program starts a new shape by using
+SHAPE WRITE-DB ENTITY
+
+and not all data for the previous shape has been stored, the partially completed shape is dis-
+carded. This is true even if the new shape is added in a different view and pattern. GEOM always
+stores data into the newest shape, so a program can add only one shape at a time.
+
+When a program uses SHAPE WRITE-DB ENTITY to add a shape to the database, the new shape is
+added to the current view and pattern. Then, GEOM stores data into the new shape, even if the
+program changes the database pointer. In effect, GEOM has a pointer to the new shape that is inde-
+pendent of the current database pointer.
+
+The words @GEOM and !GEOM work with data at the current database pointer, so their use does not
+
+interfere with GEOM. @GEOM and !GEOM cannot access the data stored by GEOM until addition of
+the shape to the database is complete.
+
+168 CADForth
+
+--- PAGE 10 (ocr) ---
+FOR-LEVEL-EXECUTE ( ? cfa1 cfa2 cfa3 cfa4 level -- ? )
+
+Executes a word identified by one of the code field addresses cfa1, cfa2, cfa3, or cfa4. The value of
+level determines which word executes. For the global, view, pattern, or shape level, the word exe-
+cuted is identified by cfa1, cfa2, cfa3, or cfa4 respectively.
+
+The words [’] and ” let you obtain the cfa of an CADForth word.
+FOREGROUND (color -- )
+
+Sets the color of subsequent menu items for global menus.
+
+FOVER ( f1 f2 -- 1 f2 f1)
+
+Copies the second floating-point number on the stack to the top of the stack.
+
+FPI (--f)
+
+Returns the floating-point value of 7, 3.14 ....
+
+FPICK (fi... f0i -- fi... f0 fi)
+
+Copies the ith floating-point number on the stack to the top of the stack.
+
+FR> (-f)R(f-)
+
+Read as f-r-from.
+
+Moves the floating-point number on top of the return stack to the top of the stack.
+FROLL (fi ... f0 i -- fi-1 ... f0 fi)
+
+Rotates the ith floating-point number on the stack to the top of the stack.
+
+FROT (f1 f2 f3 -- f2 £3 f1 )
+
+Rotates the third floating-point number on the stack to the top of the stack.
+FROUND (f1 -- f2 )
+
+Returns the value given by rounding f1 to the nearest integer.
+
+FSIN ( f1--f2 )
+
+Read as F-sine.
+
+Returns the sine of a floating-point number. Returns the floating-point number f2 calculated as
+f2=sin(f1)
+
+166 CADForth
+
+--- PAGE 11 (ocr) ---
+TRUE FLAG MYFLAG
+
+SET MYFLAG
+
+MYFLAG
+IF
+
+THEN
+
+MYFLAG puts the flag value on the stack. To change the value of the flag, the prefix words SET and
+RESET are used.
+
+FLITERAL ( --f ) C( f- )
+Read as f literal.
+
+Takes the floating-point number from the stack and compiles it as if the number were “literally” written
+in the program. For example:
+
+[ 3.14e0 ] LITERAL
+
+The number 3.14 on the stack during compilation is compiled into the program. At run time, 3.14 is
+placed on the stack when the computer reaches this part of the program.
+
+FLOAT ( -- type-const )
+A constant used to identify floating-point parameters.
+FMAX (f1 f2 -- fmax)
+
+Returns the maximum of two floating-point numbers. Compares f1 with f2 and returns the greater of
+the two as fmax.
+
+FMIN (f1 f2 -- fmin)
+
+Returns the minimum of two floating-point numbers. Compares f1 with f2 and returns the lesser of the
+two as fmin.
+
+FMOD ( f1 f2 - £3)
+
+Returns f1 module f2. Divides f1/f2 to produce a whole number quotient that is discarded. The
+remainder from the division is returned as 3.
+
+FNEGATE (f1 - f2)
+
+Changes the sign of a floating-point number.
+
+164 CADForth
+
+--- PAGE 12 (ocr) ---
+FILE-SIZE ( fid --d)
+
+Returns the file size in bytes. The returned value is a double integer.
+
+FILE-STR>NAME&PATH ( filename-adr path-adr string -- )
+
+Separates a counted string containing a path and a filename into a path string and a filename string.
+You supply two addresses, filename-adr and path-adr, to tell the word where you want it to store the
+filename and path name. The original string is at the top of the stack.
+
+FILE-WRITE ( adr i-bytes fid -- )
+
+Writes the number of bytes i-bytes from the address adr in memory. It writes the data to the current
+position in the file specified by fid.
+
+FILE-WRITE-LINE (string fid -- )
+
+Writes the string to the current position in the specified file. The parameter string is a pointer to a
+counted string. FILE-WRITE-LINE writes this string exactly as given, then adds a carriage-return and
+line-feed byte pair.
+
+FILL (adr it i2 --)
+
+Fills i1 bytes of memory beginning at the specified address with the least significant byte of i2, No
+action is taken if i1 is zero or negative.
+
+FILL-COLOR
+
+WRITE-DB FILL-COLOR ( color level -- )
+READ-DB FILL-COLOR ( level -- color )
+
+WRITE-GLOBAL FILL-COLOR ( color -- )
+READ-GLOBAL FILL-COLOR ( -- color)
+
+Writes or reads the color used for filled shapes and fill lines. With the prefixes WRITE-DB and
+READ-DB, the value of level should be the constant SHAPE. FILL-COLOR uses the following constants:
+
+BLACK CYAN D.GREEN WHITE
+MAGENTA TURQ. RED D.BLUE
+MUSTARD GREEN ORANGE GRAY
+BLUE PURPLE BROWN YELLOW
+FILL-LINE
+
+2-D FILL-LINE ( ~entity-type )
+Adds a 2-D line that can be hidden using HIDE-FILLS. Fill lines are equivalent to 2-D lines; the only
+
+difference is that a fill line is hidden when “fills,” usually meaning filled shapes, are hidden. You .
+precede FILL-LINE with the prefix word 2-D. Points in the fill shape are 2-D PTs and 2-D DRAWN-PTs.
+
+162 CADForth
+
+--- PAGE 13 (ocr) ---
+FILE-ERROR ( -- error-code )
+
+Returns any error code after a file access. If no error occurred, the error-code will be zero. Compare
+the error code with file-error constants to discover what kind of error occurred.
+
+FILE-EXISTS? ( string -- flag )
+
+Tells you whether a file name already exists. string is a counted string containing the name of the file,
+including a path, if desired. The flag returned will be TRUE if a file with the given name already exists.
+A FALSE flag will be returned if the file does not exist, and also if the string specified is not a valid file
+name.
+
+FILE-FID>NAME&PATH ( filename-adr path-adr fid -- )
+Read as file identifier to name and path.
+
+Converts a file identifier to a file name and path name. Filename-adr and path-adr are the addresses
+in memory where you want the counted strings stored.
+
+FILE-FIND-FIRST ( adr name-pattern -- string )
+
+Finds the name of a file matching the specified path name. The name-pattern consists of specific char-
+acters, which must match the path name of a file exactly, and wildcard characters, which can match
+any sequence of zero or more characters. FILE-FIND-FIRST finds the first file that matches the name-
+pattern and returns the name of the file as a counted string. You supply the parameter adr to specify
+where the string should be stored. If no filename matches the pattern, the returned string is empty.
+
+FILE-FIND-NEXT ( adr -- string )
+
+Finds the name of the next file that matches a previously specified pattern. Before the first use of
+FILE-FIND-NEXT, a use of FILE-FIND-FIRST specifies a pattern for the file name. The pattern consists of
+specific characters, which must match the name exactly, and wildcard characters, which can match
+any sequence of one or more characters. FILE-FIND-FIRST finds the first filename that matches the
+pattern. Each application of FILE-FIND-NEXT finds the name of the next file, if any, that matches the
+pattern. You supply the parameter adr to specify where the string should be stored. If no more
+filenames match the pattern, the returned string is empty.
+
+FILE-GET-PATH ( adr- )
+
+Obtains the current path name. FILE-GET-PATH stores a string, containing the name of the current
+path, at adr. It lets an option read the current path name before setting a new path. The option can
+then restore the path to its original value. It is very important for an option to restore the path value
+before exit. The path should also be at its original value during any input from the end-user. Related
+words include FILE-SET-PATH? .
+
+FILE-OPEN ( filename -- fid | 0 )
+Opens a file. The filename is a counted string which, together with the current path, specifies the file
+to be opened. To define the current path, you use the word FILE-SET-PATH?. FILE-OPEN returns the
+
+file descriptor fid if successful or zero if unable to open the file. If unable to open the file, the word
+FILE-ERROR can obtain a code for the type of error that occurred.
+
+160 CADForth
+
+--- PAGE 14 (ocr) ---
+F2SWAP ( f1 f2 3 f4 -- f3 £4 f1 2 )
+
+Exchanges the position of the pair of floating-point numbers at the top of the stack with the pair of
+floating-point numbers below it. You can also think of this as exchanging the position of the first and
+second 2-D vectors on the stack.
+
+F10**X ( f1 --f2 )
+
+Raises 10 to the given power. The returned value f2 is 10", where f1 and f2 are both floating-point
+numbers. If x = logyo y, then F10**X returns y. Thus, this is the inverse function of the logarithm base
+10.
+
+FABS (f1 -- f2)
+
+Read as Fabsolute.
+
+Returns the absolute value of floating-point number f1. [2 is of the same magnitude as f1, but the
+returned value f2 is always positive.
+
+FACOS ( f1 -- f2)
+
+Read as Farccosine.
+
+Returns the arccosine of x. The arccos f1 is valid for range —1 <= x <= +1.
+
+FALSE ( -- flag )
+
+Returns a FALSE flag.
+
+FASIN ( f1 -- f2 )
+
+Read as Farcsine.
+
+Returns the arcsine of x. Arcsin f1 is valid for range —1 <= x <= +1.
+
+FATAN (f-- f’)
+
+Read as farctangent.
+
+Calculates the arctangent of f and returns the floating-point value f’.
+
+FCONSTANT ( --f ) C( f-- )
+
+Read as f constant.
+
+Input stream contains: constant-name.
+
+Defines a word representing a constant floating-point value. FCONSTANT is followed by the word
+constant-name in a program. During compilation, FCONSTANT adds constant-name to the dictionary
+
+and stores the floating-point number f, which is on the stack at compile time, in memory. The word
+constant-name, when executed in a program, puts the floating-point number f on the stack.
+
+158 CADForth
+
+--- PAGE 15 (ocr) ---
+F<= (f1 f2 - flag)
+
+Read as f-less-than-or-equal-to.
+
+Compares floating-point numbers f1 and f2 and returns a true flag if f1 is less than or equal to f2.
+F= (f1 f2 -- flag )
+
+Read as f-equals.
+
+Compares floating-point numbers f1 and f2 and returns a true flag if f1 is equal to f2.
+F> (f1 f2 -- flag )
+
+Read as f-greater-than.
+
+Compares floating-point numbers f1 and f2 and returns a true flag if f1 is greater than f2.
+F>= (f1 f2 -- flag)
+
+Read as f-greater-than-or-equal-to.
+
+Compares floating-point numbers f1 and f2 and returns a true flag if f1 is greater than or equal to f2.
+F@ (adr--f)
+
+Read as Ffetch.
+
+Fetches the floating-point number from the specified address.
+
+F>D (f--d)
+
+Read as Fto-d.
+
+Converts floating-point f into a double integer d.
+
+FOR (f--)R(--f)
+
+Read as fto-r.
+
+Moves the floating-point number on top of the stack to the top of the return stack.
+
+F>Ss (f--i)
+
+Read as F-fo-s.
+
+Converts real f into an integer i.
+
+156 CADForth
+
+--- PAGE 16 (ocr) ---
+EXTENSION
+
+WRITE-DB EXTENSION ( adr level -- )
+READ-DB EXTENSION ( adr level -- )
+DELETE-DB EXTENSION ( level --)
+
+Writes, reads, or deletes an extension record for the current entity. It does this at the level specified;
+the value of level should be the constant SHAPE, PATTERN, or GLOBAL. You can attach any number
+of extension records to a given entity. Each extension record can contain up to 96 bytes of user data.
+The current values of EXT-TYPE, EXT-SUB-TYPE, and EXT-OWNER are stored as part of the extension
+record
+
+EXTERNAL-CALL ( adr -- i-return-code )
+
+Lets an CADForth option call a subroutine external to 1BM CAD. EXTERNAL-CALL lets CADForth use
+subroutines compiled in other programming languages. The parameter adr is the address of a data
+area used to exchange data with the subroutine. The parameter i-return-code is a code returned by
+the subroutine indicating the result—successful or unsuccessful—of using the subroutine. The above
+describes only the CADForth side of this word, the other side of it is the external side. The.way that
+this word works depends on the operating system. For DOS, the external call interface uses a TSR
+program hooked to dos interrupt 65H. For OS/2, the call is handled by a DLL file called CAD4TH.OLL.
+In both cases, the external program receives control with register pair ES:BX pointing to "adr". Before
+returning, the external program is supposed to restore all registers to their original state, except for
+the AX register which is used to pass a return code for the EXTERNAL-CALL word to leave on the
+stack.
+
+CADForth comes with an example of the use of EXTERNAL-CALL under DOS, the option is called
+Access_TSR.
+
+EXTRUSION ( shape-typet -- shape-type2 )
+
+Gives identifiers for 3-D extrusions: a type of shape. Application of EXTRUSION requires that there
+already be a shape type, shape-type1, on the stack; the allowed shape types are 3-D LINE and 3-D
+ARC. EXTRUSION modifies this shape type and returns a new shape type, shape-type2, that identifies
+a type of extrusion, for example, a 3-D LINE EXTRUSION. You can then write this shape to the data-
+base, using SHAPE WRITE-DB ENTITY, or you can compare this shape type to a shape type read from
+the database using SHAPE READ-DB ENTITY.
+
+All extrusion shapes require the geometric data listed below.
+
+Data type Purpose
+
+Two 3-D PTs These two points define the axis of the extrusion.
+
+Three 3-D PTs These points define a plane; this plane is the first limit plane of the extrusion.
+Three 3-D PTs These points define a plane; this plane is the second limit plane of the extrusion.
+
+Points, number varies
+The remaining points are points that define the shape being extruded. If the
+shape is a 3-D ARC, then there are five 3-D PTs to define the arc. If the shape is
+a 3-D LINE, then there are any number of 3-D PTs and 3-D DRAWN-PTs to define
+
+154 CADForth
+
+--- PAGE 17 (ocr) ---
+read. When storing data into a shape, END is the last data item, which completes addition of the
+shape to the database. Storing the data type END is optional for shapes, like ARC, that have a set
+number of points, and it is required for shapes, like line, that have varying numbers of points.
+
+ENDCASE ( - )
+
+Ends the set of words controlled by the word CASE. Execution of words between CASE and ENDCASE
+is affected by the logic of the word CASE; words after ENDCASE are unaffected by CASE. The
+description of CASE gives more details and an example using ENDCASE.
+
+ENDOF ( -- )
+
+Marks the end of a set of words controlled by the word OF. Execution of words between OF and
+ENDOF occurs if OF finds that the integer at the top of the stack equals the integer given to the word
+CASE. Otherwise, the words between OF and ENDOF are not executed. The description of CASE gives
+more details and an example using ENDOF.
+
+END-GLOBAL-AREA C( -- )
+
+Marks the end of the definition of a global area. END-GLOBAL-AREA ends the definition that was initi-
+ated with BEGIN-GLOBAL-AREA. Related words include BEGIN-GLOBAL-AREA and GLOBAL-VALUE
+WARNING: It is very important not to omit this word at the end of a global area definition, the compiler
+will not immediately detect its omission and hard-to-track-down compile errors will occur.
+END-MENU (--)
+
+Marks the end of a menu definition. END-MENU ends a menu definition that was initiated with
+
+BEGIN-MENU. WARNING: It is very important not to omit this word at the end of a menu definition, the
+compiler will not immediately detect its omission and hard-to-track-down compile errors will occur.
+
+END-OPTION (--)
+
+Ends the option definition. |t also creates an entry point for the completed option. The last Forth word
+compiled before END-OPTION is the entry point for that option. WARNING: It is very important not to
+omit this word at the end of an option definition, the compiler will not immediately detect its omission
+and hard-to-track-down compile errors will occur.
+
+END-TERM ( -- const )
+
+A constant used with DIMEN-TERMINATOR-POSITION.
+
+ENTITY
+
+WRITE-DB ENTITY ( type level -- )
+
+READ-DB ENTITY ( level -- type )
+
+DELETE-DB ENTITY ( level --)
+
+152 CADForth
+
+--- PAGE 18 (ocr) ---
+DRAGGING ( point-mark# -- )
+Modifies GET-POINT so the tracker drags the current shape at the given vertex.
+DRAW (level -- )
+Draws the current entity at the specified level on the screen.
+DRAWINGS\ ( adr - path-string )
+Returns the path name for drawings and IFF files. You must use this word when accessing these files
+since the user can customize directories. The parameter adr specifies where you want the path name
+stored.
+DRAWN-PT
+. 2-D DRAWN-PT ( -- data-type )
+3-D DRAWN-PT ( -- data-type )
+
+Identifies a type of geometric data. DRAWN-PT must have one of the prefixes 2-D or 3-D. This data
+type is used only in polylines. It specifies a point visibly connected to the previous point.
+
+DROP (i--)
+
+Removes i from the stack.
+
+DUAL ( -- const )
+
+A constant used with DIMEN-TYPE.
+
+DUP (i--ii)
+
+Read as dupe.
+
+Duplicates the single length integer i on the top of the stack.
+DX=:
+
+WRITE-GLOBAL DX=: ( f-- )
+
+READ-GLOBAL DX:
+
+~f)
+Read as dx equals.
+
+Writes or reads the difference between the x coordinates of the previous point and the current point.
+The current point is the point most recently chosen by the end user. ve
+
+This is one of the * Coordinate Readout Globals". It is updated automatically by many of the IBM CAD
+options when the user selects an X,Y location. The CADForth word GET-POINT also updates this global
+
+150 CADForth
+
+--- PAGE 19 (ocr) ---
+measurement units. The size defines the width of the arrowhead terminator, all other terminators are
+indirectly defined in terms of this width.
+
+DIMEN-TERMINATOR
+
+WRITE-DB DIMEN-TERMINATOR ( const level ~)
+
+READ-DB DIMEN-TERMINATOR ( level -- const )
+
+WRITE-GLOBAL DIMEN-TERMINATOR ( const -- )
+
+READ-GLOBAL DIMEN-TERMINATOR ( -- const )
+
+Writes or reads the type of dimension terminator. DIMEN-TERMINATOR uses one of the constants:
+
+NO-TERMINATOR FILLED-ARROW ARROW
+SLASH DOT TILDE
+
+With the prefixes WRITE-DB and READ-DB, the value of level should be the constant SHAPE.
+DIMEN-TEXT-COLOR
+
+WRITE-GLOBAL DIMEN-TEXT-COLOR ( color -- )
+
+READ-GLOBAL DIMEN-TEXT-COLOR ( -- color)
+
+Writes or reads the color of the dimension text. It uses the constants listed below.
+
+BLACK CYAN . D.GREEN WHITE
+MAGENTA TURO. RED D.BLUE
+MUSTARD GREEN ORANGE GRAY
+BLUE PURPLE BROWN YELLOW
+DIMEN-TYPE
+
+WRITE-GLOBAL DIMEN-TYPE ( const -- )
+
+READ-GLOBAL DIMEN-TYPE ( -- const )
+
+Writes or reads the dimension type using one of the constants REGULAR, DUAL, or LIMIT.
+DIMEN-WIDTH
+
+WRITE-GLOBAL DIMEN-WIDTH ( f-- )
+
+READ-GLOBAL DIMEN-WIDTH ( --f)
+
+Sets or gets the dimension text cell width.
+
+148 CADForth
+
+--- PAGE 20 (ocr) ---
+BLACK CYAN D.GREEN WHITE
+
+MAGENTA TURQ. RED D.BLUE
+MUSTARD GREEN ORANGE GRAY
+BLUE PURPLE BROWN YELLOW
+
+DIMEN-EXTEN-OFFSET
+
+WRITE-GLOBAL DIMEN-EXTEN-OFFSET ( flag -- )
+READ-GLOBAL DIMEN-EXTEN-OFFSET ( -- flag )
+
+Writes or reads the dimension extension line handling mode.
+DIMEN-FONT
+
+WRITE-GLOBAL DIMEN-FONT ( string -- )
+
+READ-GLOBAL DIMEN-FONT ( -- string )
+
+Writes or reads the name of the font for dimension text. The name can have a maximum of 8 charac-
+ters.
+
+DIMEN-HEIGHT
+
+WRITE-GLOBAL DIMEN-HEIGHT (f -- )
+READ-GLOBAL DIMEN-HEIGHT ( -- f)
+
+Writes or reads the dimension text cell height.
+DIMEN-POSITION
+
+WRITE-GLOBAL DIMEN-POSITION (const -- )
+READ-GLOBAL DIMEN-POSITION ( -- const)
+
+Writes or reads the position of the dimension text. DIMEN-POSITION uses one of the constants
+TEXT-ABOVE-LINE or TEXT-IN-LINE.
+
+DIMEN-PREFIX
+WRITE-GLOBAL DIMEN-PREFIX ( flag -- )
+READ-GLOBAL DIMEN-PREFIX (- flag )
+
+Writes or reads the dimension prefix. DIMEN-PREFIX uses the constants TRUE and FALSE.
+
+146 CADForth
+
+--- PAGE 21 (ocr) ---
+DB-POSITION C(--) (-)
+
+Input stream contains: position-name.
+
+Creates a word for recording the database position. DB-POSITION is.a defining word, and the word
+defined is used to record the current position in the database. The word defined stores all information
+required to specify the database position, including the current view, pattern, shape, and pointer to
+data within the shape.
+
+The defined word uses the prefix words SAVE-POSITION and RESTORE-POSITION to record the current
+position in the database and restore this position later in a program. For example,
+
+DB-POSITION OLD-POSITION /defines new word
+SAVE-POSITION OLD-POSITION /prefixes new word
+
+MOVE-ELSEWHERE DO-SOME-TASK
+
+RESTORE-POSITION OLD-POSITION /second prefix for new word
+
+moves to another location in the database, performs a task, and then returns to the original location.
+Related words include the prefixes SAVE-POSITION and RESTORE-POSITION.
+
+DD=:
+
+WRITE-GLOBAL DD=: ( f-- )
+
+READ-GLOBAL DD=: ( --f )
+
+Read as dd equals.
+
+Writes or reads the distance between the previous point and the current point. The current point is the
+point most recently chosen by the end user.
+
+This is one of the " Coordinate Readout Globals*. It is updated automatically by many of the IBM CAD
+options when the user selects an X,Y location. The CADForth word GET-POINT also updates this global
+when a RELATIVE point is asked for. The value of this global is displayed on the IBM CAD Readout
+menu in the current units.
+
+DECIMAL (--)
+
+Selects decimal notation for input and output. Puts 10, for decimal, in the variable BASE.
+
+DEGREES ( -- const )
+
+A constant used with ANGULAR-UNITS.
+
+144 CADForth
+
+--- PAGE 22 (ocr) ---
+D+ (d1d2--d3)
+
+Read as d-plus.
+
+Adds d2 to d1 and gives the sum d3.
+D.BLUE ( -- color )
+
+A color constant.
+
+D.GREEN ( -- color )
+
+A color constant.
+
+D.R ( di-- )
+
+Read as d-dot-r.
+
+Displays the value d in a field i characters wide. An error occurs if i does not give enough characters
+to represent d.
+
+D< (1 d2 -- flag )
+
+Read as d-/ess-than.
+
+Compares d1 with d2 and returns a true flag if d1 is less than d2.
+D— (d1d2--d3)
+
+Read as d-minus.
+
+Subtracts d2 from d1 and returns the difference d3.
+
+D= (d1 d2 -- flag )
+
+Read as d-equals.
+
+Compares d1 with d2 and returns a true flag if d1 is equal to d2.
+D> (1 d2 -- flag )
+
+Read as d-greater-than.
+
+Compares d1 with d2 and returns a true flag if d1 is greater than d2.
+D>F (d-f)
+
+Read as o-to-f.
+
+Converts double integer d into real f.
+
+142  CADForth
+
+--- PAGE 23 (ocr) ---
+CENTER ( -- const )
+
+A constant used with LINE-TYPE.
+CENTER-CENTER (-- const )
+
+A constant used with TEXT-JUSTIFICATION.
+CENTER-LEFT ( -- const )
+
+A constant used with TEXT-JUSTIFICATION.
+CENTER-RIGHT ( -- const )
+
+A constant used with TEXT-JUSTIFICATION.
+CENTIMETERS ( -- const )
+
+A constant used with LINEAR-UNITS.
+
+COLOR ( -- type-const )
+
+A constant that identifies a data type of color.
+COLOR-HIDDEN? (color -- flag )
+
+Returns a TRUE flag if the specified color is hidden.
+COMPILE (--) :
+
+Typically used in the form
+: A-WORD ... COMPILE LATER-COMPILED-WORD ... 5
+When A-WORD is executed, LATER-COMPILED-WORD is compiled at the top of the dictionary, usually
+in a colon-definition.
+CONSTANT C( i-- ) (-i)
+Input stream contains: constant-name.
+A defining word that creates a single length constant. Used in the form
+i CONSTANT <name>
+
+creates a dictionary entry for <name>. When <name> is executed, the single length integer i is
+placed on the stack. Related words include VARIABLE.
+
+140 CADForth

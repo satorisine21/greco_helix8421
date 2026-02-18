@@ -25,3 +25,27 @@ create index if not exists archive_media_inventory_kind_idx
 
 create index if not exists archive_media_inventory_sha_idx
   on public.archive_media_inventory (sha256_hash);
+
+-- Normalized Google Drive shared-link intake queue.
+create table if not exists public.google_drive_link_intake (
+  id bigserial primary key,
+  ingested_at timestamptz not null default now(),
+  intake_batch text not null,
+  row_index integer not null,
+  drive_id text not null unique,
+  canonical_url text not null,
+  original_url text not null,
+  status text not null default 'queued',
+  notes text not null default '',
+  constraint google_drive_link_intake_status_chk
+    check (status in ('queued', 'resolved', 'skipped'))
+);
+
+create unique index if not exists google_drive_link_intake_canonical_uq
+  on public.google_drive_link_intake (canonical_url);
+
+create index if not exists google_drive_link_intake_status_idx
+  on public.google_drive_link_intake (status, ingested_at desc);
+
+create index if not exists google_drive_link_intake_batch_idx
+  on public.google_drive_link_intake (intake_batch, row_index);

@@ -77,6 +77,16 @@ Outputs in `archive_roundups/knowledge/`:
 - Duplicate hash CSV
 - Repo-candidate report Markdown
 
+## Google Drive link intake
+
+Queue and dedupe shared Google Drive links into a canonical intake map:
+
+`python .\scripts\build-drive-link-intake.py --input .\archive_roundups\intake\google_drive_links_2026-02-18.txt`
+
+Outputs:
+- `archive_roundups/consolidated/google_drive_link_intake.csv`
+- `docs/google-drive-link-intake.md`
+
 ## Finalization docs
 
 - Verification spec: `docs/greco-verify.md`
@@ -196,8 +206,10 @@ Fast path (skip full harvest):
 `powershell -ExecutionPolicy Bypass -File .\scripts\run-full-consolidation.ps1 -SkipHarvest`
 
 This loop now also refreshes:
+- `archive_roundups/consolidated/google_drive_link_intake.csv`
 - `archive_roundups/consolidated/canonical_reference_map.csv`
 - `archive_roundups/consolidated/greco_finishup_intake.csv`
+- `docs/google-drive-link-intake.md`
 - `docs/greco-next-step-loop.md`
 - `reports/recent_repo_summary.md` + `.json`
 - `app/docs/recent_repo_summary.md`

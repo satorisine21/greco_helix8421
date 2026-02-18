@@ -1,0 +1,88 @@
+
+
+--- PAGE 1 (ocr) ---
+IBM INTERNAL USE ONLY/DRAFT COPY
+
+OPERATOR CONSOLE LOG
+
+The OPERATOR CONSOLE LOG is close every hour on the hour.
+
+The OPERATOR can close the LOG anytime by ENTER:
+
+VMkX sp cons close ( X is the system)
+
+The OPERATOR can PEEK at the operator log.
+To peek at the operator log on VM1 thur VM4 you can be log on
+any system VM1 thur VM4. To peek at VMO and VM9 you mush be
+
+log VM0 or VM9.
+
+Logon OPRI,and ENTER - CONS
+Select the system and ENTER - VMX ( X is the system)
+
+By placing the CURSOR on the appropriate time and pressing
+
+PF11 you can peek at the file.
+
+page 106.
+
+--- PAGE 2 (ocr) ---
+IBM INTERNAL USE ONLY/DRAFT COPY
+
+NETVIEW PROCEDURES
+
+VTAM OPERATOR COMMANDS
+
+¢ DNET,CDRMS = check VTAM Connections from your connection.
+
+¢ NVI DNET,CDRMS = Display VTAM Connections :t vM1.
+
+© NVI VICTCVIV2 = Vary VTAM Connection Incative From VMI TO VM2.
+© VACTCV1V2 = Vary VTAM Connection Active From VMI TO VM2.
+
+¢ DNET,APPLS = Display All Application Programs.
+
+© D/NET,CDRMS = Display all Cross-Domain Resourses.
+
+© DDET,CDRSCS = Display all CDR!
+
+in one Network.
+
+© DDET,CDRSCS,netid = Display CDRM for a Specific Network.
+e DNET,CLSTRS = Display All Physical 14Units (PUs) (3820)
+
+© DNET,GROUP,SCOPE = All Didplay Line Groups.
+
+D NET,LINES = Display All Lines.
+
+D NET,MAJNODES = Display All Major Nodes.
+
+3 NET,PENDING = Display Nodes in a Pending State.
+
+4
+
+D NET,STATIONS = Display All Link Stations.
+
+ET,TERMS,A = Display all Terminals.
+
+BLO VTAM CONNECTIONS / CTC CONNECTIONS - PAGE 6,7 NET/PVM
+
+IBM INTERNAL USE CNLY|DRAFT COPY
+
+'VM1 SM NET FLUSH LINKID SPOOLID ALL
+LINKID LINK IDENTIFIER FOR THE LINK ON WHICH THE FILE TO BE FLUSHED.
+
+SPOOLID IS THE NUMERIC SPOOL FILE IDENTIFIER FOR THE FILE WHICH IS TO
+BE FLUSHED.
+
+ALL IS AKEYWORD WHICH SPECIFIES THAT ALL COPIES OF THE FILE
+BEING TRANSMITTED ARE TO BE DELETED.
+
+HOLD IS A KEYWORD WHICH SPECIFIES THAT THE FILE BEING TRANSMITTED IS
+
+NOT TO BE PURGED, BUT RATHER TO BE SAVED AND PLACED IN SYSTEM HOLD STATUS. °
+
+PROCESSING OF THE FILE MAY BE RESTARTED AETER THE FILE HAS BEEN TAKEN
+OUT OF HOLD STATUS BY MEANS OF THE CHANGE COMMAND.
+
+M1 SM NET FLUSH OPID 5687 ALL

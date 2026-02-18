@@ -1,0 +1,1314 @@
+
+
+--- PAGE 1 (ocr) ---
+MENU-ITEM ( string - )
+
+Adds a menu item at the menu’s current position. Menu items are by default selectable by the end
+user. They can be made unselectable to the end-user by putting the word UNSELECTABLE before
+them in the menu definition. in GLOBAL-MENU definitions, the string can be the name of an option.
+Selectable menu items for MESSAGE-MENU and PULLDOWN-MENU definitions affect the value
+returned by SELECTION.
+
+Related words include BEGIN-MENU,END-MENU,MENU-CR,UNSELECTABLE, SELECTION.
+MENU-LOCAL ( -- )
+
+Adds a menu string into the menu being defined. MENU-LOCAL lets you change message and
+pulldown menus. MENU-LOCAL is used within the definition of a message menu or a pulldown menu
+to add a string to the menu. It is a prefix word, and it is used as a prefix for words that have been
+defined using LOCAL-VALUE.
+
+For example, a program could define the word menu-string using LOCAL-VALUE, store a string in
+menu-string using WRITE$, and add the string to the menu using MENU-LOCAL. The program, omitting
+the words that demarcate a menu definition, would look like:
+
+10 STRING LOCAL-VALUE menu-string
+
+$" BOLT SIZE" WRITE$ menu-string
+MENU-LOCAL menu-string
+
+The selection BOLT SIZE would then appear on the menu. The string length determines the length of
+menu string on the menu.
+
+Related words include LOCAL-VALUE, READ$, and WRITES.
+MENU-RESERVED ( i-- )
+
+Reserves i characters in a global menu. MENU-RESERVED is used in the definition of some built-in
+IBM CAD global menus, but it is not intended for use by the CADForth programmer. The definitions for
+most IBM CAD global menus are located in a file called MENUDEF.SCR. You can customize these
+menus by modifying and reloading them. In those global menus that use the word MENU-RESERVED,
+you must not change MENU-RESERVED or the word, usually GLOBAL-MENU-WIDTH, that supplies the
+value of i
+
+MESSAGE (mesgmenu -- )
+
+Displays the specified message without waiting for user input. MESSAGE is commonly used for pro-
+viding a confirmation message at the end of an option.
+
+MESSAGE-MENU ( -- )
+Input stream contains: menu-name.
+Creates a new message menu. MESSAGE-MENU is a defining word which defines the word menu-
+
+name. It is followed by BEGIN-MENU and words that specify what text is included in the menu and
+what menu items the end user can select. The word END-MENU ends the menu definition.
+
+Chapter 8. Vocabulary 185
+
+--- PAGE 2 (ocr) ---
+(
+
+value of level should be the constant SHAPE or PATTERN, deleting the name of a view is not permitted
+in IBM CAD
+
+NEGATE (i1 --i2)
+Reverses the sign of a single length integer, that is, i2=0—i1.
+NIP ( i1i2--i2 )
+
+Discards the integer second from the top of the stack. NIP finds integers i2 at the top of the stack and
+i1 second from the top. It discards i1 from the stack, leaving i2 on top of the stack.
+
+NO-TERMINATOR ( -- const )
+A constant used with DIMEN-TERMINATOR.
+
+NOT (i1 -- i2 )
+
+Returns a number obtained. by changing each 1 bit to 0 and each 0 bit to 1. For example, NOT would
+change the four bit binary number 1011 to 0100, though of course, Forth integers are longer than four
+bits. NOT works with single length integers.
+
+The most common use of NOT is to reverse the value of a flag. For example:
+
+SHAPE READ-DB ENTITY TYPE-HIDDEN? NOT
+IF SHAPE DRAW THEN
+
+Draws the current shape only if it is NOT hidden.
+
+WARNING, be careful about using NOT in this way, if there is any doubt about whether a value is a
+legal flag, use O= instead.
+
+NOTE
+
+WRITE-DB NOTE ( string i-note -- )
+
+READ-DB NOTE ( adr i-note -- string )
+
+Writes, or reads a text note associated with a drawing. Each note can contain up to 64 characters, and
+there can be up to 32767 notes associated with a drawing. For a read, the adr points to the location
+where the string is to be put. Text notes are identified by a number, i-note. Notes are normally written
+to the database sequentially, but it is permissible to skip note identifying numbers.
+NUMBER>STRING ( f len #dec-places adr -- string )
+
+Converts a floating-point number to a counted string. A field len bytes long holds the string, which is
+
+right justified in the field. The string has the specified number of decimal places. It is returned as a
+counted string at the given address.
+
+Chapter 8. Vocabulary 187
+
+--- PAGE 3 (ocr) ---
+does something if the current shape is a 2-d line OR arc.
+
+ORANGE ( - color )
+
+A color constant.
+
+ORIGIN-X
+
+WRITE-DB ORIGIN-X ( f level -- )
+
+READ-DB ORIGIN-X ( level --f )
+
+Writes or reads the origin’s X coordinate for the current 2-D view. When an CADForth program adds a
+view to the database, the origin, or point of reference, has initial coordinates (0,0). For WRITE-DB,
+ORIGIN-X changes the X coordinate to the floating-point number f. For READ-DB, ORIGIN-X returns the
+X coordinate as the floating-point number f. The value of level must be VIEW. ORIGIN-X is applicable
+only with 2-D views.
+
+ORIGIN-Y
+
+WRITE-DB ORIGIN-Y ( f level -- )
+
+READ-DB ORIGIN-Y ( level --f )
+
+Writes or reads the origin’s Y coordinate for the current 2-D view. When an CADForth program adds a
+view to the database, the origin, or point of reference, has initial coordinates (0,0). For WRITE-DB,
+ORIGIN-Y changes the Y coordinate to the floating-point number f. For READ-DB, ORIGIN-Y returns the
+Y coordinate as the floating-point number f. The value of level must be VIEW. ORIGIN-Y is applicable
+only with 2-D views. :
+
+OVER (i1 i2 -- i1 i211)
+
+Copies the second number on the stack to the top of the stack.
+
+PARALLEL-TEXT ( -- const )
+
+A constant used with DIMEN-ALIGNMENT.
+
+PATTERN
+
+PATTERN ( -- level )
+
+2-D PATTERN ( -- entity-type )
+
+3-D PATTERN ( -- entity-type )
+
+Identifies the pattern-level, or with the prefixes 2-D or 3-D, identifies an entity type.
+
+PHANTOM ( -- const )
+
+A constant used by LINE-TYPE.
+
+Chapter 8. Vocabulary 189
+
+--- PAGE 4 (ocr) ---
+Pulldown menus behave like the IBM CAD menus for symbols or macros. PULLDOWN-MENU lets you
+create, for CADForth options, menus that have the same appearance and user interaction as other IBM
+CAD list menus.
+
+The position and size should be chosen so that the pulldown menu is contained entirely in the drawing
+area. Program errors may occur if the pulldown menu overlays any of the area occupied by other
+menus. Related words include #ROWS, #COLS, BEGIN-MENU, and END-MENU.
+
+PULLDOWN-MENU-POSITION ( string -- )
+
+Defines the position and size of pulldown menus. This word requires a counted string, supplied by the
+program, as input. This string is interpreted at run time, so the string must contain Forth words or
+numbers. Interpretation of the string should result in three numbers being left on the stack. Those
+numbers define the start-row, start-column, and width used for the menu.
+
+PULLDOWN-MENU-POSITION must immediately follow the BEGIN-MENU name in a pulldown menu defi-
+nition. For example,
+
+PULLDOWN-MENU HVAC ( °-- menu )
+BEGIN-MENU HVAC
+$" 18 30 18" .PULLDOWN-MENU-POSITION
+
+supplies the integers 18 for the starting row, 30 for the starting column, and 18 for the width.
+PURPLE ( -- color )
+
+A color constant.
+
+QUIT-IBMCAD ( -- )
+
+Immediately destroys the current drawing and exits IBM CAD. If a batch file called EPILOGUE.BAT (
+EPILOGUE.CMD in OS/2 ) exists, it will be executed. WARNING: You must delete this batch file after it
+executes, The programmer is also responsible for asking if the user wishes to lose the current
+drawing.
+
+QUIT-OPTION (--)
+
+Immediately exits the current option and displays the message, SELECT MENU OPTION
+
+R@ (~i)
+
+Read as r-fetch.
+
+Copies i from the return stack to the data stack without changing the return stack. R@ is useful when
+the return stack is used for temporary storage of numbers within a colon-definition.
+
+R> (-i) R(i- )
+Read as r-from.
+
+Removes i from the return stack and places it on the data stack. R> generally must be used with a
+corresponding >R to prevent the return stack from becoming unbalanced.
+
+Chapter 8. Vocabulary 191
+
+--- PAGE 5 (ocr) ---
+©O
+
+REAL+ (adr -- adr’ )
+
+Read as real plus.
+
+Increments an address to move past one floating-point number.
+
+REALS ( #reals -- #bytes )
+
+Returns the number of bytes in the given number of floating-point numbers.
+
+RECTANGULAR ( -- const )
+
+A constant used with GRID-TYPE.
+
+RECURSE (--)
+
+Compiles the current word into its own definition, thus making a recursive call.
+
+RED ( -- color ) ,
+
+A color constant.
+
+REGULAR ( -- const )
+
+A constant used with DIMEN-TYPE.
+
+RELATIVE ( fx fy -- )
+
+Forces the next GET-POINT to be “relative” to the specified point. The point returned by the next
+GET-POINT will still be in absolute database coordinates, however, while the user is locating the point,
+Snap will affect the tracker and -Last will be available.
+
+GET-POINT normally asks the user for an "absolute" point. For an absolute point, Snap has no effect
+and -Last is not available.
+
+The word RELATIVE forces GET-POINT to ask the user for a relative point. It sets the point to which the
+point will be relative, this is usually the last point chosen, but does not have to be. When Last or -Last
+is chosen, the point returned is not the last point selected, but depends on both the last relative and
+absolute points selected. For example, if the Box option is used to draw 2 boxes, and Last is selected
+for the second point on the second Box, both boxes will have the same size, and their position will
+depend on the first points selected for each box.
+
+This word can be used in conjunction with ANIMATING and must precede it. Related words include
+GET-POINT,LAST-RELATIVE and LAST-ABSOLUTE.
+
+REPEAT (--)
+
+Repeats a BEGIN...WHILE...REPEAT loop. For example:
+BEGIN ... flag WHILE ... REPEAT
+
+Chapter 8. Vocabulary 193
+
+--- PAGE 6 (ocr) ---
+«>
+
+S>F (i--f)
+
+Read as s-to-f.
+
+Converts the single length integer i into the floating-point number f.
+
+SAVE-POSITION (--) A prefix word.
+
+Remembers a named database position. This is a prefix word for words created with DB-POSITION.
+DB-POSITION is a defining word, and the words it creates must have the prefix SAVE-POSITION or
+RESTORE-POSITION.
+
+SCROLL
+
+WRITE-GLOBAL SCROLL (i--)
+
+READ-GLOBAL SCROLL (--i)
+
+Writes or reads the scrolling distance for use with the cursor keys. The integer i is the percentage,
+from 1 to 100, of the screen size. The image on the screen moves this distance with each press of a
+cursor key.
+
+SELECTION (--i)
+
+Returns the sub-option number picked from the last message or pulldown menu.
+
+SET (--)
+
+Input stream contains: flag-name
+
+SET is a prefix word which changes the value of a word created by the defining word FLAG to TRUE.
+Related words include FLAG,RESET.
+
+SHAPE (-- level )
+
+Identifies the shape level or, together with other words, gives an identifier for a type of entity. For
+example,
+
+2-D ARC SHAPE WRITE-DB ENTITY / SHAPE helps specify entity type
+
+RED SHAPE WRITE-DB LINE-COLOR / SHAPE specifies level for WRITE
+
+SHAPE-PT>XY ( point-marker# -- fx fy )
+
+Converts a point-marker into the corresponding absolute x and y coordinates. Returns a pair of
+floating-point numbers, fx and fy.
+
+Chapter 8. Vocabulary 195
+
+--- PAGE 7 (ocr) ---
+START-TERM ( -- const )
+
+A constant used with DIMEN-TERMINATOR-POSITION.
+
+START&END-TERM ( -- const )
+
+A constant used with DIMEN-TERMINATOR-POSITION.
+
+STRING { -- type-const )
+
+A constant that identifies a counted string parameter.
+
+STRING>NUMBER ( string -- false | [ f true ] )
+
+Converts the specified string into a floating-point number and returns true if the conversion is suc-
+cessful. If the base is not decimal or the string is not a valid number, STRING>NUMBER returns a
+FALSE flag and does not put a floating-point number on the stack.
+
+STRING>WIDTH ( font-adr font-count adr count -- fwidth )
+
+Returns the width of the string. The calculated width depends on the font, and STRING>WIDTH uses
+the font identified by the counted string at font-adr.
+
+SURFACE-OF-REVOLUTION ( entity-type1 -- entity-type2 )
+
+Identifies a surface of revolution shape. Entity-type1 must be either a 3-D LINE or a 3-D ARC. The
+returned value, entity-type2, is an identifier for a type of surface of revolution. A surface of revolution
+consists of end planes of the surface of revolution, an axis of revolution, and an rotation profile
+
+Two 3-D PTs define the first and second axis points. The third 3-D PT, combined with the axis points,
+defines the starting plane. Similarly, the fourth 3-D PT defines the ending plane. For surfaces of revo-
+lution using a 3-D LINE, the rotation profile consists of a series of 3-D DRAWN-PTs and 3-D PTs that
+define a 3-D polyline. For surfaces of revolution using a 3-D ARC, the rotation profile consists of five
+3-D PTs that define a 3-D arc.
+
+SWAP (iti
+
+i2i1 )
+
+Swaps the top two numbers on the stack.
+
+SYMBOLS\ ( adr -- path-string )
+
+Returns the path name for symbol files. You must use this word when accessing symbol files because
+
+IBM CAD lets the user customize directories. The parameter adr specifies where you want the path
+name stored.
+
+Chapter 8. Vocabulary 197
+
+--- PAGE 8 (ocr) ---
+i)
+
+READ-DB is used to read the string that is the current prompt for a tag. The number i-tag identifies the
+tag, and adr specifies where the string should be stored.
+
+TD=:
+
+WRITE-GLOBAL TD=: ( f-- )
+
+READ-GLOBAL TD=: ( --f )
+
+Read as fd equals.
+
+Writes or reads the total distance between all points chosen up to the current point since the last time
+this global was initialized. The total distance is the sum of the distances between each pair of points,
+equivalent to summing the values given by DD=: as each point is selected. The sum continues
+
+through the distance between the current point and the previous point. The current point is the point
+most recently chosen by the end user.
+
+This is one of the " Coordinate Readout Globals". It is updated automatically by many of the IBM CAD
+options when the user selects an X,Y location. The CADForth word GET-POINT also updates this global
+when a RELATIVE point is asked for. The value of this global is displayed on the IBM CAD Readout
+menu in the current units.
+
+TEXT
+2-D TEXT ( -- entity-type )
+
+Returns the identifier for a text shape. TEXT must follow the prefix word 2-D. You can use 2-D TEXT
+before SHAPE WRITE-DB ENTITY as the first step of adding a text shape to the database. You can also
+use 2-D TEXT to give you an identifier for comparison with a shape type that has been read from the
+database.
+
+2-D TEXT requires, as geometric data, three 2-D PTs, a floating-point number, and two strings. This list
+shows the purpose of the data.
+
+Data Purpose
+
+2-D PT Gives the text point of reference. The location of the text in the drawing depends on this
+point and on the value of the variable TEXT-JUSTIFICATION. The TEXT shape records the
+value of the global variable TEXT-JUSTIFICATION at the time the shape is created.
+
+2-D PT This point, together with the first point, defines the angle of the text baseline. The points
+also define the width of the string. The width is equal to the length of the line between the
+two points. Notice, however, that this line is not necessarily the actual baseline of the text,
+depending on the value of TEXT-JUSTIFICATION.
+
+2-D PT This point, together with the first point, defines width and height of a character. You can
+think of the two points as the opposite corners of a box, angled along the baseline. A char-
+acter has the same width and height as this box.
+
+FLOAT This floating-point number, f, tells what to do with the text to fit it in the given width. If f<0,
+IBM CAD does nothing to fit the text, and the text occupies as much space as required by
+the character size, as defined by the first and third points, and the number of characters.
+The text width defined by the second point is ignored. If f=0, IBM CAD fits the text to the
+given text width. IBM CAD changes the spacing between characters or words or both. The
+
+Chapter 8. Vocabulary 199
+
+--- PAGE 9 (ocr) ---
+2)
+
+TEXT-HEIGHT
+
+WRITE-GLOBAL TEXT-HEIGHT ( f-- )
+READ-GLOBAL TEXT-HEIGHT ( --f)
+
+Writes or reads the text character cell height. The cell height is a floating-point number.
+TEXT-IN-LINE ( -- const )
+
+A constant used with DIMEN-POSITION.
+TEXT-JUSTIFICATION
+
+WRITE-DB TEXT-JUSTIFICATION ( const level -- )
+READ-DB TEXT-JUSTIFICATION ( level -- const )
+WRITE-GLOBAL TEXT-JUSTIFICATION ( const -- )
+READ-GLOBAL TEXT-JUSTIFICATION ( -- const )
+
+Writes or reads the text justification mode. With the prefixes WRITE-DB and READ-DB, the value of
+level should be the constant SHAPE. TEXT-JUSTIFICATION uses one of the following constants:
+
+TOP-LEFT TOP-CENTER TOP-RIGHT.
+CENTER-LEFT CENTER-CENTER CENTER-RIGHT
+BOTTOM-LEFT BOTTOM-CENTER BOTTOM-RIGHT
+
+TEXT-LINE-SPACING
+
+WRITE-GLOBAL TEXT-LINE-SPACING ( f-- )
+
+READ-GLOBAL TEXT-LINE-SPACING ( --f)
+
+Writes or reads the text line spacing distance. The line spacing is given as a floating-point number.
+TEXT-ROTATION
+
+WRITE-GLOBAL TEXT-ROTATION ( f-- )
+
+READ-GLOBAL TEXT-ROTATION ( --f)
+
+Writes or reads the text baseline rotation angle in degrees. The text rotation angle is a floating-point
+number that can range from OEO to 360E0.
+
+Chapter 8. Vocabulary 201
+
+--- PAGE 10 (ocr) ---
+()
+
+TOP-CENTER { -- const )
+
+A constant used with TEXT-JUSTIFICATION.
+TOP-LEFT ( -- const )
+
+A constant used with TEXT-JUSTIFICATION.
+TOP-RIGHT ( -- const )
+
+A constant used with TEXT-JUSTIFICATION.
+TRACKER-COLOR
+
+WRITE-GLOBAL TRACKER-COLOR ( color -- )
+READ-GLOBAL TRACKER-COLOR ( -- color )
+
+Writes or reads the tracking cross color. TRACKER-COLOR uses the following constants:
+
+BLACK CYAN D.GREEN WHITE
+MAGENTA TURQ. RED D.BLUE
+MUSTARD GREEN ORANGE GRAY
+
+BLUE PURPLE BROWN YELLOW
+TRACKER-POSITION ( -- fx fy flag )
+
+Returns the current tracker position as floating-point numbers in database coordinates. The flag is
+true if the end user pressed the stylus or mouse button.
+
+TRUE (-- flag )
+
+Returns a TRUE flag. Some global variables use the values TRUE and FALSE to indicate a particular
+setting
+
+TUCK ( i1 i2 --i2i1i2 )
+
+Places a copy of the top-of-stack integer below the second-on-stack integer. You can think of this as
+“tucking” a copy of the integer i2, from the top of the stack, below the integer i1 that is second on the
+stack.
+
+TURQ. ( -- color )
+
+A color constant.
+
+TYPE (adri--)
+
+Displays a string of i characters from memory starting with the character at the specified address.
+Nothing is displayed if i is zero or negative.
+
+Chapter 8. Vocabulary 203
+
+--- PAGE 11 (ocr) ---
+UNTIL ( flag -- )
+
+Marks the end of an indefinite loop. For example:
+BEGIN ... flag UNTIL
+The UNTIL puts in a conditional branch back to the corresponding BEGIN. When the program runs,
+
+UNTIL expects a flag on the stack, and execution loops back to the corresponding BEGIN until the flag
+is true. If the flag is true, execution continues with the word following UNTIL.
+
+USE-HELP-FILE ( filename -- )
+
+Sets the Help file to the given file name. The parameter filename is a counted string that gives the file
+name of the Help file. The words ADD-HELP-PANEL and ADD-HELP-GEOMETRY write to the current
+Help file, and thus require USE-HELP-FILE to select which Help file to modify.
+
+V+ ( fv1 fv2 -- fv3 )
+
+Read as v-plus.
+
+Adds two floating-point 2-D vectors. Returns the sum fv3 calculated as fx3=fx1+fx2 and fy3=fy1+fy2.
+V— ( fv1 fv2 --fv3 )
+
+Read as v-minus.
+
+Subtracts floating-point 2-D vectors. Returns the difference fv3 calculated as fx3=fx1—fx2 and
+fy3=fy1—fy2.
+
+VA=:
+WRITE-GLOBAL VA=: ( f-- )
+
+READ-GLOBAL VA
+
+(-f)
+Read as v a equals.
+
+Writes or reads the value of the angle for the two most recently selected points. The two points
+defining the angle are the current point P1, the previous point P2. The angle is measured between the
+line segment connecting P2 with P1 and the drawing coordinate system’s X axis. The angle is the
+number of degrees expressed as a floating-point number from OE0 to 360E0.
+
+This is one of the " Coordinate Readout Globals". It is updated automatically by many of the IBM CAD
+options when the user selects an X,Y location. The CADForth word GET-POINT also updates this global
+when a RELATIVE point is asked for. The value of this global is displayed on the IBM CAD Readout
+menu in the current units.
+
+Chapter 8. Vocabulary 205
+
+--- PAGE 12 (ocr) ---
+WINDOW-3D-2D-X
+WRITE-GLOBAL WINDOW-3D-2D-X ( fx-- )
+
+READ-GLOBAL WINDOW-3D-2D-X ( -- fx )
+
+Writes or reads the x coordinate, in the 2-D coordinate system, that corresponds to the viewpoint of the
+
+3-D coordinate system.
+WINDOW-3D-2D-Y
+WRITE-GLOBAL WINDOW-3D-2D-Y ( fx-- }
+
+READ-GLOBAL WINDOW-3D-2D-Y ( -- fx )
+
+Writes or reads the y coordinate, in the 2-D coordinate system, that corresponds to the viewpoint of the
+
+3-D coordinate system.
+
+WINDOW-CENTER-X
+
+WRITE-GLOBAL WINDOW-CENTER-X ( f-- )
+READ-GLOBAL WINDOW-CENTER-X ( --f)
+
+Writes or reads the current window center x-coordinate.
+WINDOW-CENTER-Y
+
+WRITE-GLOBAL WINDOW-CENTER-Y ( f-- ) °
+READ-GLOBAL WINDOW-CENTER-Y ( --f)
+
+Writes or reads the current window center y-coordinate.
+WINDOW-EYE-X
+
+WRITE-GLOBAL WINDOW-EYE-X ( f-- )
+
+READ-GLOBAL WINDOW-EYE-X ( --f)
+
+Writes or reads the x coordinate of the eye point for the 3-D window.
+
+WINDOW-EYE-Y
+WRITE-GLOBAL WINDOW-EYE-Y ( f— )
+READ-GLOBAL WINDOW-EYE-Y ( ~f)
+
+Writes or reads the y coordinate of the eye point for the 3-D window.
+
+Chapter 8. Vocabulary 207
+
+--- PAGE 13 (ocr) ---
+WORD ( i-char -- adr )
+Input stream contains: delimited-text.
+
+Creates a counted string from characters in the input stream. When WORD executes, the code number
+i-char of an ASCII character should be on the stack. This character is the delimiter that WORD uses to
+identify the end of the string. Any occurrences of the delimiting character immediately after WORD and
+before the string are ignored. WORD takes characters from the input stream and stores them in
+memory until WORD finds the delimiting character or until the end of the input stream is reached.
+WORD then leaves the address of the string on the stack.
+
+Note: Forth uses WORD to find Forth words in the input stream before interpreting them. WORD puts
+strings at the memory location identified by HERE, whether WORD is acting for the Forth system or for
+a programmer’s program. WORD does not protect, by allocating space, the string it has found, so the
+next application of WORD overwrites this string. Thus, a program must move or allocate space for the
+string before the Forth system reads characters from the input stream.
+
+WRITE-DB ( - ) |
+
+Specifies the action taken with a database object. WRITE-DB is a prefix word which precedes words
+that identify a type of database object. Words that can follow this prefix are:
+
+Database objects
+
+ENTITY . ATTRIBUTE EXTENSION
+NAME TAG TAG-PROMPT
+TAG-DEFAULT NOTE HIDE-FLAG
+
+Shape level variables.
+
+WRITE-GLOBAL ( -- )
+
+Specifies the action to be taken with a global variable. WRITE-GLOBAL is a prefix word for all system
+global variables and global variables added by the applications programmer. It specifies that a value
+will be written into the prefixed global variable.
+
+WRITES ( — )
+
+Updates a menu string with a new string. WRITES is a prefix word, which is used as a prefix for words
+defined by LOCAL-VALUE. If a program defines the new word STRING-NAME with LOCAL-VALUE, then
+WRITES is used as a prefix for STRING-NAME to store a string in it. If necessary, WRITES truncates the
+new string to fit the size of STRING-NAME.
+
+For example,
+
+CREATE MY-BUFFER 50 ALLOT
+49 STRING LOCAL-VALUE STRING-NAME
+
+MY-BUFFER WRITE$ STRING-NAME
+updates STRING-NAME with the string contained in MY-BUFFER.
+
+Related words LOCAL-VALUE. Related prefix words include READ$ and MENU-LOCAL.
+
+Chapter 8. Vocabulary 209
+
+--- PAGE 14 (ocr) ---
+Chapter 9. Using the word lists
+
+The lists in this section group words together by function. In a program, you may need to perform
+some function, such as accessing a file, but not know all the words CADForth provides to make this
+possible. The “Words listed by function” section of this book makes it easy to find words for a partic-
+ular function.
+
+The words in the lists have no stack comments, so for more detailed information you need to look in
+
+the vocabulary section of this book. Some words fit in several functional categories; they are listed in
+any categories that apply.
+
+Chapter 9. Using the word lists 211
+
+--- PAGE 15 (ocr) ---
+Chapter 10. Words listed by function
+
+Color constants
+Conversion of data
+Coordinate readout
+Data types
+Database
+Access to database .:
+Data types for geometric data sae wes bee sae fae
+Entity types stored in database 6... ee 216
+
+Geometric data for shapes... 2... 0... ee 216
+Information stored in database sae . . sae 216
+Levels indatabase ©... 1... eee as 217
+Operations on the database... 2... ee 217
+Movement and position in database 217
+
+Prefix words for database .......... : .
+Defining-words 2.0.0... ee
+Double-number Forth extensions
+File words
+
+Access to file sae :
+
+Errorcodes ...........
+
+Path names .
+Forth, ‘83 standard
+Floating-point numbers
+Globals «1... 2,-0.2.
+
+Constants used with global variables
+
+Coordinate variables ............. eee 224
+
+Defining-words for creating global variables 25. 2. ee 224
+
+Global variables sae tae sae
+
+Prefixes for global variables . 2... 2. ee we 226
+Menu creation and messages. ee Le ee ee ee ee 226
+
+Option creation
+Portable code
+Prefix words
+Shape types bee ee
+Shape-level variables 2.2.0.0... 2.00. eee ee
+User interface
+General
+Input/Output
+Utility 6.0.00.
+
+Chapter 10. Words listed by function 213
+
+--- PAGE 16 (ocr) ---
+Coordinate readout
+
+Data types
+
++ 2-D
+
++ 3D
+
+* BOOLEAN
++ COLOR
+
++ DRAWN-PT
++ END
+
++ FLOAT
+
++ INTEGER
++ PT
+
++ STRING
+
+Database
+
+Access to database
+
++ !GEOM
++ @GEOM
+
++ COLOR-HIDDEN?
+DELETE-DB
+
+* GEOM
+
++ STRING>WIDTH
++ TYPE-HIDDEN?
++ READ-DB
+
++ WRITE-DB
+
+Data types for geometric data
+
+* 2-D
+
++ 3D
+
++ DRAWN-PT
+* END
+
++ FLOAT
+
++ INTEGER
++ PT
+
++ STRING
+
+Chapter 10. Words listed by function 215
+
+--- PAGE 17 (ocr) ---
+Levels in database
+
+* GLOBAL
+* LEVEL
+
++ PATTERN
+* SHAPE
+
++ VIEW
+
+Operations on the database
+
++ 2-D
+
+* 3-D
+
+* DB-POSITION
+
++ DRAW
+
++ FOR-ATTRIBUTES-EXECUTE
+* FOR-CHILDREN-EXECUTE
+* FOR-EXTENSIONS-EXECUTE
+* FOR-LEVEL-EXECUTE
+
+* GLOBAL ,
+
+* HIGHLIGHT
+
+* LEVEL
+
++ PATTERN
+
++ RESTORE-POSITION
+
+* SAVE-POSITION
+
+* SHAPE
+
++ UNDELETE
+
++ UNDRAW
+
++ UNHIGHLIGHT
+
++ VIEW
+
+Movement and position in database
+
+* 2D
+
++ 3-D
+
+* DB-POSITION
+
++ FOR-ATTRIBUTES-EXECUTE
+* FOR-CHILDREN-EXECUTE
++ FOR-EXTENSIONS-EXECUTE
+* FOR-LEVEL-EXECUTE
+
+* GET-SHAPE
+
+* GET-SHAPE-PT
+
+* GET-SHAPE-SEGMENT
+
+* GLOBAL
+
+° LEVEL
+
++ PATTERN
+
+* RESTORE-POSITION
+
+* SAVE-POSITION
+
+* SHAPE
+
++ VIEW
+
+Chapter 10. Words listed by function 217
+
+--- PAGE 18 (ocr) ---
+* D>
+
++ DO=
+
++ DABS
+
+* DNEGATE
+
+File words
+
+Access to file
+
+* FILE-CLOSE
+
+* FILE-CREATE
+
+* FILE-DELETE
+
++ FILE-ERROR
+
++ FILE-EXISTS?
+
+* FILE-FID>NAME&PATH
++ FILE-FIND-FIRST
+* FILE-FIND-NEXT
++ FILE-GET-PATH
++ FILE-OPEN
+
++ FILE-POSITION
+
++ FILE-READ
+
+* FILE-READ-LINE
++ FILE-RENAME?
+
++ FILE-SEEK-ABS
++ FILE-SEEK-EOF
+
++ FILE-SEEK-REL
+
++ FILE-SET-PATH?
++ FILE-SIZE
+
++ FILE-STR>NAME&PATH
++ FILE-WRITE
+
++ FILE-WRITE-LINE
+
+Error codes
+
++ FILE-END-ERR
++ FILE-ERROR
+
+Path names
+
+* CALC\
+
+* DRAWINGS\
++ FONTS\
+
+* IBMCAD\
+
++ IMAGE\
+
++ MACROS\
++ SYMBOLS\
+
+Chapter 10. Words listed by function 219
+
+--- PAGE 19 (ocr) ---
+CONVERT
+COUNT
+CR
+CREATE
+DECIMAL
+DEPTH
+DO
+DROP
+DUP
+ELSE
+EMIT
+EXECUTE
+EXIT
+
+FILL
+HERE
+HOLD
+
+|
+
+IF
+IMMEDIATE
+J
+
+KEY
+LEAVE
+LITERAL
+LOAD
+LOOP
+M*
+
+M+
+
+M—
+
+MAX
+
+MIN
+MOD
+NEGATE
+NOT
+
+SPACES
+SWAP
+THEN
+THRU
+TYPE
+
+U.
+
+U<
+
+UM"
+UNTIL
+
+Chapter 10. Words listed by function 221
+
+--- PAGE 20 (ocr) ---
+* FROT
+
+* FROUND
+
++ FSIN
+
++ FSQRT
+
++ FSWAP
+
+* FTAN
+
+* FTRUNCATE
++ FTUCK
+
+* FVARIABLE
+* FY"*X
+
+* LOG10X
+
++ LOGEX
+ev!
+
+. V+
+
+eve
+
+- V@
+
+Globals
+
+Constants used with global variables
+
++ ALIGNED
+
+* ARROW
+
+* BOTTOM-CENTER
+* BOTTOM-LEFT
+
+* BOTTOM-RIGHT
+
++ BREAKLINE
+
+* CENTER
+
+* CENTER-CENTER
+
++ CENTER-LEFT
+
+* CENTER-RIGHT
+
+* CENTIMETERS.
+
+* CROSS&GEOMETRY
+* DASH-DOT
+
+* DEGREES
+* DOT
+
+* DOTTED
+* DUAL
++ END-TERM
+
+* FEET
+
+* FEETINCHFRAC.
+
++ FILLED-ARROW
+
+* GEOMETRY-ONLY
+* HORIZONTAL-TEXT
++ INCHES
+
+* ISO
+
+* ISOMETRIC
+
+* KILOMETERS
+
+© LIMIT
+
+* LONG-DASH
+
+Chapter 10. Words listed by function 223
+
+--- PAGE 21 (ocr) ---
+Global variables
+
+3D-FACETS
+ANGULAR-UNITS
+AUTO-MAG-FACTOR
+AXIS-ROTATION
+BACKGROUND-COLOR
+DIGITS
+DIMEN-ALIGNMENT
+DIMEN-COLOR
+DIMEN-EXTEN-OFFSET
+DIMEN-FONT
+DIMEN-HEIGHT
+DIMEN-POSITION
+DIMEN-PREFIX
+DIMEN-SCALE
+DIMEN-STANDARD
+DIMEN-SUFFIX
+DIMEN-TERMINATOR-POSITION
+DIMEN-TERMINATOR-SIZE
+DIMEN-TERMINATOR
+DIMEN-TEXT-COLOR
+DIMEN-TYPE
+DIMEN-WIDTH
+EXT-OWNER
+EXT-SUB-TYPE
+EXT-TYPE
+FILL-COLOR
+FILL-SHAPE
+GRID-ACTIVE
+GRID-COLOR
+GRID-GLOBAL
+GRID-MAX-EXTENT-X
+GRID-MAX-EXTENT-Y
+GRID-MIN-EXTENT-X
+GRID-MIN-EXTENT-Y
+GRID-REFERENCE-X
+GRID-REFERENCE-Y
+GRID-SNAP.
+GRID-SPACING-X
+GRID-SPACING-Y
+GRID-TY PE
+GRID-VISIBILITY
+HIDE-COLOR
+HIDE-SHAPE-TY PE
+HIGHLIGHT-COLOR
+LINE-COLOR
+LINE-TYPE
+LINE-WIDTH
+LINEAR-UNITS
+LISTING-COLOR
+REVERSE-IMAGE
+
+Chapter 10. Words listed by function
+
+225
+
+--- PAGE 22 (ocr) ---
+PULLDOWN-MENU
+PULLDOWN-MENU-POSITION
+UNSELECTABLE
+
+WARNING
+
+Option creation
+
+BEGIN-OPTION
+END-OPTION
+IBMCAD
+
+OPTION
+OPTION-CLEANUP:
+OPTION-STACK-SIZE
+QUIT-OPTION
+
+Portable code
+
+CELL
+CELL+
+CELLS
+REAL+
+REAL
+REALS
+
+( Prefix words
+
+ee eee
+
+DELETE-DB
+MENU-LOCAL
+READ-DB
+READ-GLOBAL
+READS
+
+RESET
+RESTORE-POSITION
+SAVE-POSITION
+SET
+
+WRITE-DB
+WRITE-GLOBAL
+WRITES
+
+Shape types
+
+2-D
+
+3-D
+
+ARC
+
+EXTRUSION
+FILL-LINE
+HERMITE-SPLINE
+IMAGE
+
+Chapter 10. Words listed by function
+
+227
+
+--- PAGE 23 (ocr) ---
++ GET-POINT
+
+* GET-SHAPE
+
+* GET-SHAPE-PT
+
++ GET-SHAPE-SEGMENT
+* GET-TEXT
+
++ LAST-ABSOLUTE
++ LAST-RELATIVE
++ MESSAGE
+
++ READY-TO-ADD?
++ RELATIVE
+
+* SELECTION
+
++ WARNING
+
+Utility
+
++ #BLOCKS
+-$"
+
+* $EXEC-SHELL
++ SUSING
+
+* .FREE
+
+- Ss
+
+72
+
++ >CRT
+
+* >PRN
+
+-\
+
+-\s
+
++ AGAIN
+
+* ALIAS:
+
+* ARRAY
+
+* ASCII
+
+* BEEP
+
++ BETWEEN
+
++ BL
+
++ BYE
+
++ CASE
+
++ FALSE
+
++ ELSEOF
+
++ ENDCASE
+
++ ENDOF
+
++ EXTERNAL-CALL
++ KEY?
+
++ LOAD-MODULE
++ LIST
+
++ MAKES
+
+* MOVE
+
++ NIP
+
+° OF
+
+* RECURSE
+
+* SKIP-LEADING
+* SKIP-TRAILING
++ THRU
+
+Chapter 10. Words listed by function 229

@@ -76,6 +76,7 @@ Run-Step "Copy presentation docs" {
     ".\docs\greco-command-center.md",
     ".\docs\greco-design-reference.md",
     ".\docs\greco-verify.md",
+    ".\docs\google-drive-link-intake.md",
     ".\reports\recent_repo_summary.md",
     ".\app\docs\recent_repo_summary.md",
     ".\grecoarmour21\public\briefs\recent_repo_summary.md"
@@ -91,6 +92,7 @@ Run-Step "Copy key CSV data" {
     ".\archive_roundups\consolidated\assur_ibm_inventory.csv",
     ".\archive_roundups\consolidated\canonical_reference_map.csv",
     ".\archive_roundups\consolidated\greco_finishup_intake.csv",
+    ".\archive_roundups\consolidated\google_drive_link_intake.csv",
     ".\reports\recent_repo_summary.json",
     ".\grecoarmour21\public\briefs\recent_repo_summary.json"
   )

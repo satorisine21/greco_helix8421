@@ -33,6 +33,17 @@ Run-Step "Build GRECO finalization brief" {
   python .\scripts\build-greco-finalization.py
 }
 
+Run-Step "Build Google Drive link intake (if input exists)" {
+  $latestInput = Get-ChildItem -Path .\archive_roundups\intake -File -Filter "google_drive_links_*.txt" -ErrorAction SilentlyContinue |
+    Sort-Object LastWriteTime -Descending |
+    Select-Object -First 1
+  if ($null -ne $latestInput) {
+    python .\scripts\build-drive-link-intake.py --input $latestInput.FullName
+  } else {
+    Write-Host "No google_drive_links_*.txt found in archive_roundups/intake; skipping."
+  }
+}
+
 Run-Step "Build canonical reference index" {
   python .\scripts\build-reference-index.py
 }

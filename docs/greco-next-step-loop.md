@@ -1,14 +1,14 @@
 # Greco Next-Step Loop
 
-Generated: 2026-02-17T19:40:06
-Plan source: `C:\Users\Sator\macro-maestro\greco_helix8421\app\docs\greco-program-evaluation-and-task-plan-v0.1.md`
-Governor source: `C:\Users\Sator\macro-maestro\greco_helix8421\app\docs\green-zone-governor-v0.1.md`
-Intake source: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\greco_finishup_intake.csv`
+Generated: 2026-02-18T01:47:50
+Plan source: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\app\docs\greco-program-evaluation-and-task-plan-v0.1.md`
+Governor source: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\app\docs\green-zone-governor-v0.1.md`
+Intake source: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consolidated\greco_finishup_intake.csv`
 
 ## Alignment Snapshot
 - New design reviewed this cycle: `greco-program-evaluation-and-task-plan-v0.1` + `green-zone-governor-v0.1`.
 - Governor verdict contract found: COMMIT, SNAP, DAMP, RELOOP, REJECT
-- Intake gates: commit=21, reloop=219, reject=0
+- Intake gates: commit=14, reloop=226, reject=0
 
 ## Commit This Cycle (top 12)
 1. score=7 feature=bridge_lane topic=scans `2025_08_08 11_00 PM Office Lens.pdf`
@@ -27,14 +27,14 @@ Intake source: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\co
    source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\HPSCANS\scanibmisg0001.pdf`
 8. score=7 feature=snap_zone topic=scans `scan0035.pdf`
    source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\satori21\scan0035.pdf`
-9. score=6 feature=bridge_lane topic=spec `greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
-   source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (1).pdf`
-10. score=6 feature=bridge_lane topic=spec `greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
-   source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21\greco_developer_integration_manual_phase_omega1 (1) (2).pdf`
-11. score=6 feature=snap_zone topic=archive `early education 1969-70s[b].pdf`
-   source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\early education 1969-70s[b].pdf`
-12. score=6 feature=snap_zone topic=archive `early education 1969-70s.pdf`
-   source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\21MASTERIBMARCHIVE\early education 1969-70s.pdf`
+9. score=6 feature=bridge_lane topic=archive `v10065-012-0012-4.pdf`
+   source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\Satori_Shiden_Archive_Uploads\v10065-012-0012-4.pdf`
+10. score=6 feature=snap_zone topic=scans `scan0030.pdf`
+   source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\Satori_Shiden_Archive_Uploads\scan0030.pdf`
+11. score=6 feature=snap_zone topic=archive `ibm isg0005.pdf`
+   source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\My Drive\satori21\ibm isg0005.pdf`
+12. score=6 feature=snap_zone topic=scans `scan0018 (1).pdf`
+   source=`C:\Users\Sator\OneDrive\Imports\assuranceairmt@gmail.com - Google Drive\consolidate all satori\Satori_Shiden_Archive_Uploads (1)\scan0018 (1).pdf`
 
 ## Reloop Next (top 12)
 1. score=5 feature=snap_zone topic=scans `Copy of Scanned_20250516-0620-13.jpg`
