@@ -1,5 +1,11 @@
 [
   {
+    "workflow": "Quick Run: greco-verify.yml",
+    "command": "act push -W .github\\workflows\\greco-verify.yml",
+    "success": true,
+    "timestamp": "2026-02-18T09:01:08.083Z"
+  },
+  {
     "workflow": "Dry run",
     "command": "act -n",
     "success": true,
