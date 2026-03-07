@@ -1,6 +1,6 @@
 # GRECO Master Brief
 
-Generated: 2026-02-16T00:08:46
+Generated: 2026-02-18T01:47:50
 
 ## Executive Position
 - GRECO now runs as a deterministic, provenance-first program with a presentable consolidation pipeline.
@@ -10,8 +10,8 @@ Generated: 2026-02-16T00:08:46
 - Finalization indexed rows: 25679
 - Finalization unique paths: 9223
 - Finalization indexed bytes: 57,041,525,802
-- IBM consolidated files: 2448
-- IBM consolidated bytes: 3,143,312,430
+- IBM consolidated files: 2395
+- IBM consolidated bytes: 2,895,247,611
 - Scanner duplicate hash groups: 57
 
 ## Decision Backbone

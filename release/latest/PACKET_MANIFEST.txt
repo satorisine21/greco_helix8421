@@ -1,8 +1,9 @@
 ﻿GRECO Release Packet
-Generated: 2026-02-17T18:47:32
-Packet directory: C:\Users\Sator\macro-maestro\greco_helix8421\release\greco_packet_20260217_184732
+Generated: 2026-03-07T05:39:35
+Packet directory: C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\release\greco_packet_20260307_053935
 
 Docs:
+ - docs/google-drive-link-intake.md
  - docs/greco-command-center.md
  - docs/greco-design-reference.md
  - docs/greco-finalization-brief.md
@@ -17,6 +18,7 @@ Docs:
 Data:
  - data/assur_ibm_inventory.csv
  - data/canonical_reference_map.csv
+ - data/google_drive_link_intake.csv
  - data/greco_finishup_intake.csv
  - data/ibm_archive_master.csv
  - data/recent_repo_summary.json
