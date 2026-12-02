@@ -14,5 +14,17 @@ jobs:
           python-version: "3.11"
       - name: Install test dependency
         run: python -m pip install pytest
-      - name: Run greco_verify tests
-        run: python -m pytest -q tests/test_greco_verify.py tests/test_greco_verify_io.py tests/test_ibm_treasure_pipeline.py
+      - name: Run root tests
+        run: python -m pytest -q tests
+      - name: Run failure atlas tests
+        run: python -m pytest -q greco-failure-atlas/tests
+      - name: Run Satori Shiden archive tests
+        run: python -m pytest -q satori_shiden_archive/tests
+      - name: Run governor example checks
+        working-directory: greco-governor-examples
+        run: |
+          set -e
+          for f in tests/test_*.py; do
+            echo "== $f"
+            python "$f"
+          done
