@@ -1,0 +1,413 @@
+# GRECO Receipt Island
+
+> Receipt of greco_helix8421 @ 7bceb67: 967 files, ledger sha256 094f0fc1174d80d76581d0a628bd853f6985919b72a18bddee6c9f5da25fd624
+
+Traverse topic by topic. Full detail per file is in island/receipt.json.
+Etiquette is mandatory for every model: read island/ETIQUETTE.md before answering anything about this island.
+
+## GRECO Kernel Seed (1 files)
+
+- README.md: GRECO Traversal Ring Ledger + Sphere Ledger — A carpenter-built, geometrically precise, helical ring-based system for deterministic word/sentence processing, im
+
+## GRECO Verify Gate (6 files)
+
+- docs/greco-verify.md: GRECO Verify Checklist (Deterministic Readiness) — <<<<<<< ours # GRECO Verify Checklist (Deterministic Readiness)
+- greco_verify.py: Verification-first GRECO XYZ folding intake checks. Defines: parse_args, _to_point, _to_segment, load_input, distance, dot, sub, snap_angle_deg…
+- tests/test_build_drive_link_intake.py: import csv
+- tests/test_greco_verify.py: import math
+- tests/test_greco_verify_io.py: Defines: test_cli_creates_missing_output_directories
+- tests/test_ibm_treasure_pipeline.py: Defines: _load_pipeline_module, test_pipeline_build_records_from_sample_fixtures
+
+## GRECO Governor and Commit Ledger (18 files)
+
+- greco-governor-examples/.gitignore: examples/robotics/replay_log.json
+- greco-governor-examples/README.md: greco-governor-examples — Canonical, domain-specific examples and fixtures for validating Green Zone Governor behavior in three target domains:
+- greco-governor-examples/docs/where-when.md: Where / When — This is the **proof + adoption layer** for Green Zone Governor. It demonstrates behavior and integration shape before production wiring.
+- greco-governor-examples/examples/robotics/replay_log.json: JSON object with keys: proposal, verdict, reasons, safe_action
+- greco-governor-examples/examples/robotics/run_example.py: Defines: to_rfa
+- greco-governor-examples/examples/ssm-mamba/run_example.py: Defines: to_rfa, run_fixture
+- greco-governor-examples/examples/vision-scan/run_example.py: Defines: to_rfa, run
+- greco-governor-examples/fixtures/commit.json: JSON object with keys: name, from_rfa, observed_rfa, metrics, expected_verdict
+- greco-governor-examples/fixtures/damp.json: JSON object with keys: name, from_rfa, observed_rfa, metrics, expected_verdict
+- greco-governor-examples/fixtures/reject.json: JSON object with keys: name, from_rfa, observed_rfa, metrics, expected_verdict
+- greco-governor-examples/fixtures/reloop.json: JSON object with keys: name, from_rfa, observed_rfa, metrics, expected_verdict
+- greco-governor-examples/fixtures/snap.json: JSON object with keys: name, from_rfa, observed_rfa, metrics, expected_verdict
+- greco-governor-examples/lib/commit_ledger.py: Defines: make_gfv, compute_input_digest, build_commit_record, append_commit_record, load_records
+- greco-governor-examples/lib/governor.py: Defines: govern, parent, collapse_mask, compute_damp_mask
+- greco-governor-examples/lib/master_equations.py: Defines: primary_radius_scaling, circumference, unit_normalization, scaled_radius, scaled_circumference, perimeter_approximation, shell_distortion, green_zone_l
+- greco-governor-examples/tests/test_commit_ledger.py: Defines: to_rfa, run
+- greco-governor-examples/tests/test_fixtures.py: Defines: to_rfa, run
+- greco-governor-examples/tests/test_master_equations.py: Defines: approx, run
+
+## GRECO Failure Atlas (10 files)
+
+- greco-failure-atlas/Dockerfile: FROM python:3.12-slim
+- greco-failure-atlas/README.md: Greco Failure Atlas — Standalone containerized lab to Greco-phi historical algorithm/system failures using deterministic geometric routing.
+- greco-failure-atlas/atlas.py: Defines: _stable_unit, _node_points, _intersect, _snap_angle, parse_gbv, evaluate_case, load_builtin_cases, parse_args…
+- greco-failure-atlas/data/failure_cases.json: JSON object with keys: cases
+- greco-failure-atlas/docker-compose.yml: services:
+- greco-failure-atlas/examples/ra1990_style.gbv: GBV file, 393 bytes. Receipted by hash only.
+- greco-failure-atlas/output/atlas_report.json: JSON object with keys: results
+- greco-failure-atlas/output/tmp_test.gbv: GBV file, 71 bytes. Receipted by hash only.
+- greco-failure-atlas/requirements.txt: # stdlib only
+- greco-failure-atlas/tests/test_atlas.py: import json
+
+## GRECO-CHELIX-10AI (23 files)
+
+- greco-chelix-10ai/README.md: GRECO-CHELIX-10AI (Canonical Repo) — This repo area is the canonical master reference + minimal implementation scaffold for GRECO → GRECO-CHELIX-10AI.
+- greco-chelix-10ai/docs/00_repo_map.md: DOC MAP (GRECO-CHELIX-10AI)
+- greco-chelix-10ai/docs/01_terms_glossary.md: TERMS / GLOSSARY (Canonical)
+- greco-chelix-10ai/docs/02_core_constants.md: CORE CONSTANTS
+- greco-chelix-10ai/docs/03_shells_S_index.md: SHELLS (S-index)
+- greco-chelix-10ai/docs/04_green_zone_and_snap.md: GREEN ZONE + SNAP-LOCK + PRECISION ALIGNMENT — Snapback vector (symbolic): SV = −∇(ΔSₙ)
+- greco-chelix-10ai/docs/05_transforms_verm45_m45.md: TRANSFORMS (VERM45 / VARR45 / M45)
+- greco-chelix-10ai/docs/06_routing_fio_421x4.md: ROUTING (FIO-421×4)
+- greco-chelix-10ai/docs/07_identity_gfv_gfh.md: IDENTITY (GFV / GFH)
+- greco-chelix-10ai/docs/08_heat_stability.md: HEAT / STABILITY
+- greco-chelix-10ai/docs/09_docking_thumbnail.md: DOCKING / THUMBNAIL / CONTINUITY / AXIS
+- greco-chelix-10ai/docs/10_master_equations.md: GRECO-CHELIX-10AI — MASTER OF MASTER EQUATIONS LIST — Primary Radius Scaling: Rₙ = n · JL
+- greco-chelix-10ai/docs/11_reverse_radius_ibm.md: REVERSE RADIUS + IBM FAILURE GEOMETRY (SIDE TRACK)
+- greco-chelix-10ai/docs/12_failure_probe_defaults.md: FAILURE PROBE DEFAULTS
+- greco-chelix-10ai/docs/MASTER.md: GRECO-CHELIX-10AI — MASTER (Printable Canon) — > Single-document export for sharing/printing. > Authority is still modular docs; code must match docs.
+- greco-chelix-10ai/examples/run_basic.ts: import { decide } from "../src/governor.js";
+- greco-chelix-10ai/examples/run_failure_probe.ts: import { build_default_probe_series, probe_case } from "../src/failure_probe.js";
+- greco-chelix-10ai/package.json: JSON object with keys: name, version, private, type, scripts, devDependencies
+- greco-chelix-10ai/src/equations.ts: import { JL, SIGMA_1, Real, ShellN, GFV, Trajectory, Thresholds, IndexBase } from "./terms.js";
+- greco-chelix-10ai/src/failure_probe.ts: import {
+- greco-chelix-10ai/src/governor.ts: import { Real, ShellN, Thresholds, GFV, Trajectory } from "./terms.js";
+- greco-chelix-10ai/src/terms.ts: export type Real = number;
+- greco-chelix-10ai/tsconfig.json: JSON object with keys: compilerOptions, include
+
+## GRECO Green Zone Robotics (4 files)
+
+- greco-green-zone-robotics/README.md: greco-green-zone-robotics — Robotics-first runtime package that places Green Zone between planner/policy outputs and actuation.
+- greco-green-zone-robotics/docs/where-when.md: Where / When — This is the **runtime execution layer** between policy/planner output and actuators.
+- greco-green-zone-robotics/track-a/stdio_governor.py: Defines: moving_average, verdict, safe_cmd, evaluate_message, main
+- greco-green-zone-robotics/track-b-ros2/green_zone_node.py: ROS2 node scaffold for Green Zone command gating. Defines: has_ros2, compute_verdict
+
+## GRECO Armour 21 (31 files)
+
+- docs/grecoarmour21/.dockerignore: node_modules
+- docs/grecoarmour21/.gitignore: # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+- docs/grecoarmour21/.vscode/tasks.json: JSON object with keys: version, tasks
+- docs/grecoarmour21/Dockerfile: FROM node:20-bookworm-slim
+- docs/grecoarmour21/README.md: Getting Started — This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-nex
+- docs/grecoarmour21/app/.next.code-workspace: {
+- docs/grecoarmour21/app/Thumbs.db: DB file, 5,632 bytes. Receipted by hash only.
+- docs/grecoarmour21/app/api/greco/route.ts: import { NextRequest, NextResponse } from "next/server";
+- docs/grecoarmour21/app/favicon.ico: ICO file, 25,931 bytes. Receipted by hash only.
+- docs/grecoarmour21/app/globals.css: @import "tailwindcss";
+- docs/grecoarmour21/app/layout.tsx: import type { Metadata } from "next";
+- docs/grecoarmour21/app/page.tsx: "use client";
+- docs/grecoarmour21/eslint.config.mjs: import { defineConfig, globalIgnores } from "eslint/config";
+- docs/grecoarmour21/grecoarmour21.code-workspace: {
+- docs/grecoarmour21/lib/db.ts: import { Pool } from "pg";
+- docs/grecoarmour21/lib/grecoCommand.ts: import { Pool } from "pg";
+- docs/grecoarmour21/next.config.ts: import type { NextConfig } from "next";
+- docs/grecoarmour21/package-lock.json: JSON object with keys: name, version, lockfileVersion, requires, packages
+- docs/grecoarmour21/package.json: JSON object with keys: name, version, private, scripts, dependencies, devDependencies
+- docs/grecoarmour21/postcss.config.mjs: const config = {
+- docs/grecoarmour21/public/briefs/recent_repo_summary.json: JSON object with keys: generated_at, previous_generated_at, intake, metrics, latest_material_changes, changed_since_last_run, application_decisions
+- docs/grecoarmour21/public/briefs/recent_repo_summary.md: Recent Repo Summary — Generated: 2026-02-18T01:47:50
+- docs/grecoarmour21/public/file.svg: <svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 13.5V5.41a1 1 0 0 0-.3-.7L9.8.29A1 1 0 0 0 9.08 0H1.5v13.5A2.5 2.5 0 0 0 
+- docs/grecoarmour21/public/globe.svg: <svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><g clip-path="url(#a)"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.27 14.1a6.5 
+- docs/grecoarmour21/public/next.svg: <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 394 80"><path fill="#000" d="M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h4
+- docs/grecoarmour21/public/vercel.svg: <svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1155 1000"><path d="m577.3 0 577.4 1000H0z" fill="#fff"/></svg>
+- docs/grecoarmour21/public/window.svg: <svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.5 2.5h13v10a1 1 0 0 1-1 1h-11a1 1 0 
+- docs/grecoarmour21/scripts/archive-roundup.mjs: #!/usr/bin/env node
+- docs/grecoarmour21/tsconfig.json: JSON object with keys: compilerOptions, include, exclude
+- notes/runbook.txt: greco_armour21 runbook
+- notes/uspto/discussion.txt: paste your discussion notes here (gfv/gfh, greco, armor, shell, etc.)
+
+## GRECO Satori Shiden Archive (33 files)
+
+- satori_shiden_archive/.gitignore: # python
+- satori_shiden_archive/Makefile: PYTHON=python3
+- satori_shiden_archive/docs/runbook.md: Greco Archive Runbook — Place new source files under `data/_inbox` before ingestion.
+- satori_shiden_archive/docs/where_when_why.md: Where / When / Why — This repository exists to build a deterministic, audit-friendly archive for IBM technical documents and vintage collectibles. Every ingest 
+- satori_shiden_archive/requirements.txt: pydantic==2.8.2
+- satori_shiden_archive/schemas/manifest_v1.json: JSON object with keys: $schema, $id, title, type, additionalProperties, required, properties
+- satori_shiden_archive/scripts/wsl_quickstart.sh: #!/usr/bin/env bash
+- satori_shiden_archive/src/__init__.py: Root package for the Greco archive tooling.
+- satori_shiden_archive/src/cli/__init__.py: CLI package for the Greco archive pipeline.
+- satori_shiden_archive/src/cli/main.py: Defines: write_index_line, ingest, thumbs, dedupe, export, pdf_notes, triage_material
+- satori_shiden_archive/src/core/__init__.py: Core utilities for the Greco archive pipeline.
+- satori_shiden_archive/src/core/dedupe/__init__.py: Dedupe utilities.
+- satori_shiden_archive/src/core/dedupe/dedupe.py: Defines: hamming_distance, group_by_phash
+- satori_shiden_archive/src/core/hash/__init__.py: Hash utilities.
+- satori_shiden_archive/src/core/hash/hashing.py: Defines: compute_sha256, compute_file_size, compute_phash
+- satori_shiden_archive/src/core/manifest/__init__.py: Manifest models and IO.
+- satori_shiden_archive/src/core/manifest/io.py: Defines: write_manifest, load_manifest
+- satori_shiden_archive/src/core/manifest/models.py: from __future__ import annotations
+- satori_shiden_archive/src/core/normalize/__init__.py: Normalization and routing helpers.
+- satori_shiden_archive/src/core/normalize/routing.py: Defines: decide_route, target_path
+- satori_shiden_archive/src/core/pathing.py: Defines: bucket_dir, manifest_path_for_id, asset_path_for_id_with_ext, locate_asset_path
+- satori_shiden_archive/src/core/paths.py: Defines: find_repo_root, data_dir, reports_dir, store_dir, thumbs_dir
+- satori_shiden_archive/src/core/report/__init__.py: Reporting utilities.
+- satori_shiden_archive/src/core/report/exporter.py: Defines: export_manifests
+- satori_shiden_archive/src/core/scan/__init__.py: Scan utilities.
+- satori_shiden_archive/src/core/scan/media.py: Defines: detect_media_type
+- satori_shiden_archive/src/core/scan/scanner.py: Defines: iter_files
+- satori_shiden_archive/src/core/thumbs/__init__.py: Thumbnail utilities.
+- satori_shiden_archive/src/core/thumbs/thumbnailer.py: Defines: generate_image_thumb, generate_pdf_preview
+- satori_shiden_archive/src/core/witness/__init__.py: Witness logging utilities.
+- satori_shiden_archive/src/core/witness/logger.py: Defines: utc_now, get_tool_versions, get_git_commit, write_witness, build_witness_payload
+- satori_shiden_archive/tests/test_cli_paths.py: import tempfile
+- satori_shiden_archive/tests/test_routing.py: import unittest
+
+## GRECO Reverse Radius (IBM Archive) (14 files)
+
+- docs/ibm-archive-consolidation-brief.md: IBM Archive Consolidation Brief — Generated: 2026-02-18T01:47:48 Source manifests: - `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\
+- docs/reverse-radius-ibm-brief.md: Reverse Radius IBM Brief — Generated: 2026-02-14T19:41:00 Canonical source: `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\consolidated\canonica
+- ibm-treasure-pipeline/.gitignore: output/manifest.jsonl
+- ibm-treasure-pipeline/README.md: ibm-treasure-pipeline — Pipeline for ingesting scanned PDFs/images, deduplicating by content hash, classifying IBM relevance, and exporting an IBM-focused revie
+- ibm-treasure-pipeline/docs/where-when.md: Where / When — This is the **archive ingestion + classification layer** that feeds IBM-only local review sets.
+- ibm-treasure-pipeline/output/contact_sheets/sheet.md: Generated at runtime
+- ibm-treasure-pipeline/output/ibm_hits.csv: CSV table, 1 rows. Columns: note
+- ibm-treasure-pipeline/output/manifest.jsonl: {"note":"generated at runtime"}
+- ibm-treasure-pipeline/output/top_100/001_ibm_contract_2021.pdf: Symlink to ibm_contract_2021.pdf (target lives outside this repo). Receipted by link text.
+- ibm-treasure-pipeline/output/top_100/002_photo.jpg: Symlink to photo.jpg (target lives outside this repo). Receipted by link text.
+- ibm-treasure-pipeline/pipeline.py: Defines: iter_inputs, hash_file, classify, build_records, write_manifest, write_ibm_hits, write_contact_sheet, write_top_100…
+- ibm-treasure-pipeline/samples/README.md: Sample corpus for local pipeline testing.
+- ibm-treasure-pipeline/samples/ibm_contract_2021.pdf: PDF file, 350 bytes. Receipted by hash only.
+- ibm-treasure-pipeline/samples/photo.jpg: JPG file, 401 bytes. Receipted by hash only.
+
+## GRECO Knowledge Harvest (562 files)
+
+- archive_roundups/knowledge/_fullpass/crossdevice/greco_satori_manifest_2026-02-18T02-23-41.csv: CSV table, 1,390 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/crossdevice/greco_satori_manifest_latest.csv: CSV table, 1,390 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/crossdevice/greco_satori_repo_candidates_2026-02-18T02-23-41.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T07:35:05 Manifest: archive_roundups\knowledge\_fullpass\crossdevice\greco_satori_manifest_2026-02-18T
+- archive_roundups/knowledge/_fullpass/crossdevice/greco_satori_repo_candidates_latest.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T07:35:05 Manifest: archive_roundups\knowledge\_fullpass\crossdevice\greco_satori_manifest_2026-02-18T
+- archive_roundups/knowledge/_fullpass/crossdevice/greco_satori_snippets_2026-02-18T02-23-41.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice/greco_satori_snippets_latest.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice/manifest_name_size_duplicates.csv: CSV table, 2,038 rows. Columns: duplicate_key, duplicate_count, full_path, file_name, extension, bytes, topic
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_2026-02-18T02-44-17.csv: CSV table, 18 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_2026-02-18T02-44-18.csv: CSV table, 0 rows. Columns: 
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_2026-02-18T02-44-19.csv: CSV table, 0 rows. Columns: 
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_2026-02-18T02-44-20.csv: CSV table, 87 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_2026-02-18T03-30-13.csv: CSV table, 0 rows. Columns: 
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_2026-02-18T03-42-07.csv: CSV table, 2 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_2026-02-18T03-42-18.csv: CSV table, 1 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_2026-02-18T04-03-17.csv: CSV table, 36 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_manifest_latest.csv: CSV table, 36 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_2026-02-18T02-44-17.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T02:44:17 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_2026-02-18T02-44-18.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T02:44:18 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_2026-02-18T02-44-19.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T02:44:19 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_2026-02-18T02-44-20.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T03:30:12 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_2026-02-18T03-30-13.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T03:30:13 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_2026-02-18T03-42-07.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T03:42:07 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_2026-02-18T03-42-18.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T03:42:18 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_2026-02-18T04-03-17.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T07:24:50 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_repo_candidates_latest.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T07:24:50 Manifest: archive_roundups\knowledge\_fullpass\crossdevice_parts\greco_satori_manifest_2026-
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_2026-02-18T02-44-17.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_2026-02-18T02-44-18.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_2026-02-18T02-44-19.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_2026-02-18T02-44-20.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_2026-02-18T03-30-13.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_2026-02-18T03-42-07.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_2026-02-18T03-42-18.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_2026-02-18T04-03-17.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/greco_satori_snippets_latest.md: Greco/Satori Text Snippets
+- archive_roundups/knowledge/_fullpass/crossdevice_parts/manifest_name_size_duplicates.csv: CSV table, 0 rows. Columns: 
+- archive_roundups/knowledge/_fullpass/crossdevice_supplemental_manifest_rg.csv: CSV table, 1,207 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/downloads/greco_satori_manifest_2026-02-18T03-38-55.csv: CSV table, 1,090 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/downloads/greco_satori_manifest_latest.csv: CSV table, 1,090 rows. Columns: root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at, sha256
+- archive_roundups/knowledge/_fullpass/downloads/greco_satori_repo_candidates_2026-02-18T03-38-55.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T03:38:56 Manifest: archive_roundups\knowledge\_fullpass\downloads\greco_satori_manifest_2026-02-18T03
+- archive_roundups/knowledge/_fullpass/downloads/greco_satori_repo_candidates_latest.md: Greco/Satori Repository Candidates — Generated: 2026-02-18T03:38:56 Manifest: archive_roundups\knowledge\_fullpass\downloads\greco_satori_manifest_2026-02-18T03
+- … 522 more in receipt.json
+
+## GRECO Archive Roundups (29 files)
+
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T09-47-01.758Z.csv: CSV table, 1,016 rows. Columns: profile, root_path, full_path, directory_path, file_name, extension, bytes, modified_at, source_kind, platform_hint
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T09-47-01.758Z.summary.json: JSON object with keys: generatedAt, profile, roots, scannedFiles, writtenRows, scannerPdf, androidPhoto, mediaOther, csvPath
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-31-29.472Z.csv: CSV table, 250 rows. Columns: profile, root_path, full_path, directory_path, file_name, extension, bytes, modified_at, sha256_hash, source_kind
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-31-29.472Z.duplicates.csv: CSV table, 132 rows. Columns: sha256_hash, duplicate_count, full_path
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-31-29.472Z.summary.json: JSON object with keys: generatedAt, profile, roots, scannedFiles, writtenRows, scannerPdf, androidPhoto, mediaOther, hashedRows, mode, hashEnabled, csvPath
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-31-44.492Z.csv: CSV table, 250 rows. Columns: profile, root_path, full_path, directory_path, file_name, extension, bytes, modified_at, sha256_hash, source_kind
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-31-44.492Z.duplicates.csv: CSV table, 132 rows. Columns: sha256_hash, duplicate_count, full_path
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-31-44.492Z.summary.json: JSON object with keys: generatedAt, profile, roots, scannedFiles, writtenRows, scannerPdf, androidPhoto, mediaOther, hashedRows, mode, hashEnabled, csvPath
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-32-14.099Z.csv: CSV table, 250 rows. Columns: profile, root_path, full_path, directory_path, file_name, extension, bytes, modified_at, sha256_hash, source_kind
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-32-14.099Z.duplicates.csv: CSV table, 132 rows. Columns: sha256_hash, duplicate_count, full_path
+- archive_roundups/archive_ibm_2026-02-14_2026-02-14T10-32-14.099Z.summary.json: JSON object with keys: generatedAt, profile, roots, scannedFiles, writtenRows, scannerPdf, androidPhoto, mediaOther, hashedRows, mode, hashEnabled, csvPath
+- archive_roundups/archive_ibm_scanner_usb_2026-02-14T10-32-32.177Z.csv: CSV table, 269 rows. Columns: profile, root_path, full_path, directory_path, file_name, extension, bytes, modified_at, sha256_hash, source_kind
+- archive_roundups/archive_ibm_scanner_usb_2026-02-14T10-32-32.177Z.duplicates.csv: CSV table, 132 rows. Columns: sha256_hash, duplicate_count, full_path
+- archive_roundups/archive_ibm_scanner_usb_2026-02-14T10-32-32.177Z.summary.json: JSON object with keys: generatedAt, profile, roots, scannedFiles, writtenRows, scannerPdf, androidPhoto, mediaOther, hashedRows, mode, hashEnabled, csvPath
+- archive_roundups/archive_ibm_scanner_usb_test_2026-02-14T10-31-57.359Z.csv: CSV table, 269 rows. Columns: profile, root_path, full_path, directory_path, file_name, extension, bytes, modified_at, sha256_hash, source_kind
+- archive_roundups/archive_ibm_scanner_usb_test_2026-02-14T10-31-57.359Z.duplicates.csv: CSV table, 132 rows. Columns: sha256_hash, duplicate_count, full_path
+- archive_roundups/archive_ibm_scanner_usb_test_2026-02-14T10-31-57.359Z.summary.json: JSON object with keys: generatedAt, profile, roots, scannedFiles, writtenRows, scannerPdf, androidPhoto, mediaOther, hashedRows, mode, hashEnabled, csvPath
+- archive_roundups/consolidated/assur_ibm_inventory.csv: CSV table, 1,210 rows. Columns: source_manifest, root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at
+- archive_roundups/consolidated/canonical_reference_map.csv: CSV table, 1,066 rows. Columns: duplicate_key, duplicate_count, topic, file_name, bytes, full_path, root_path, modified_at
+- archive_roundups/consolidated/google_drive_link_intake.csv: CSV table, 50 rows. Columns: index, drive_id, canonical_url, original_url, status, notes
+- archive_roundups/consolidated/greco_finishup_intake.csv: CSV table, 240 rows. Columns: gate, score, feature, topic, duplicate_count, bytes, file_name, modified_at, cache_method, has_cached_text
+- archive_roundups/consolidated/ibm_archive_master.csv: CSV table, 1,233 rows. Columns: source_manifest, root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at
+- archive_roundups/consolidated/out/SHA256SUMS.txt: 041dde0ae54b504796ab75bbf9b52813863fc1b77294e1833d2ebc31ea4764da archive_roundups/consolidated/out/ibm_archive_master.csv
+- archive_roundups/consolidated/out/canonical_reference_map.csv: CSV table, 1,105 rows. Columns: duplicate_key, duplicate_count, topic, file_name, bytes, full_path, root_path, modified_at
+- archive_roundups/consolidated/out/canonical_reference_map.csv.sha256.txt: 3736ff91c4d71436f118d4da6b1ec22868700f69f35f3dcff6a67972b7cd7374 canonical_reference_map.csv
+- archive_roundups/consolidated/out/ibm_archive_master.csv: CSV table, 1,226 rows. Columns: source_manifest, root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at
+- archive_roundups/consolidated/out/ibm_archive_master.csv.sha256.txt: 041dde0ae54b504796ab75bbf9b52813863fc1b77294e1833d2ebc31ea4764da ibm_archive_master.csv
+- archive_roundups/consolidated/pdf_text_cache.csv: CSV table, 17 rows. Columns: full_path, topic, file_name, bytes, extract_method, text
+- archive_roundups/intake/google_drive_links_2026-02-18.txt: https://drive.google.com/open?id=1Ha0hsxHaqp75Mb4mAz6UIpoQp70jI7T0sm1u7mfiGqg&usp=drive_copy
+
+## GRECO Release Packets (88 files)
+
+- release/RELEASE_INDEX.txt: GRECO Release Index
+- release/_latest_working_state_path.txt: release\working_state_20260216_000915
+- release/greco_packet_20260217_150016.zip: ZIP file, 117,799 bytes. Receipted by hash only.
+- release/greco_packet_20260217_150016.zip.sha256.txt: 460a80bf17eea17e816901a13da392cf6aee8d29022d334476751498753860d8
+- release/greco_packet_20260217_150016/PACKET_MANIFEST.txt: GRECO Release Packet
+- release/greco_packet_20260217_150016/SHA256SUMS.txt: ba7cbc7101877ed20ff19654812e2447d0121b7cba14c47773de21b631aa8ac6 data\assur_ibm_inventory.csv
+- release/greco_packet_20260217_150016/data/assur_ibm_inventory.csv: CSV table, 1,210 rows. Columns: source_manifest, root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at
+- release/greco_packet_20260217_150016/data/canonical_reference_map.csv: CSV table, 1,105 rows. Columns: duplicate_key, duplicate_count, topic, file_name, bytes, full_path, root_path, modified_at
+- release/greco_packet_20260217_150016/data/greco_finishup_intake.csv: CSV table, 240 rows. Columns: gate, score, feature, topic, duplicate_count, bytes, file_name, modified_at, cache_method, has_cached_text
+- release/greco_packet_20260217_150016/data/ibm_archive_master.csv: CSV table, 1,226 rows. Columns: source_manifest, root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at
+- release/greco_packet_20260217_150016/data/recent_repo_summary.json: JSON object with keys: generated_at, metrics, latest_material_changes
+- release/greco_packet_20260217_150016/docs/greco-command-center.md: GRECO Command Center v1
+- release/greco_packet_20260217_150016/docs/greco-design-reference.md: GRECO Design Reference (Living) — <<<<<<< ours This is the single orientation reference that connects: ======= This is the **single orientation reference** that
+- release/greco_packet_20260217_150016/docs/greco-finalization-brief.md: GRECO Finalization Brief — Generated: 2026-02-17T15:00:14
+- release/greco_packet_20260217_150016/docs/greco-master-brief.md: GRECO Master Brief — Generated: 2026-02-17T15:00:16
+- release/greco_packet_20260217_150016/docs/greco-next-step-loop.md: Greco Next-Step Loop — Generated: 2026-02-17T15:00:15 Plan source: `C:\Users\Sator\macro-maestro\greco_helix8421\app\docs\greco-program-evaluation-and-task-plan
+- release/greco_packet_20260217_150016/docs/greco-presentation-outline-v1.md: GRECO Presentation Outline v1
+- release/greco_packet_20260217_150016/docs/greco-release-checklist-v1.md: GRECO Release Checklist v1
+- release/greco_packet_20260217_150016/docs/greco-verify.md: GRECO Verify Checklist (Deterministic Readiness) — <<<<<<< ours # GRECO Verify Checklist (Deterministic Readiness)
+- release/greco_packet_20260217_150016/docs/ibm-archive-consolidation-brief.md: IBM Archive Consolidation Brief — Generated: 2026-02-17T15:00:14 Source manifests: - `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\knowledge\gr
+- release/greco_packet_20260217_150016/docs/recent_repo_summary.md: Recent Repo Summary — Generated: 2026-02-17T15:00:15
+- release/greco_packet_20260217_184732.zip: ZIP file, 117,817 bytes. Receipted by hash only.
+- release/greco_packet_20260217_184732.zip.sha256.txt: bcf82142a82cc0c7e1bca6237b3861febb6c0bb11229324fa8a8395d81baeccb
+- release/greco_packet_20260217_184732/PACKET_MANIFEST.txt: GRECO Release Packet
+- release/greco_packet_20260217_184732/SHA256SUMS.txt: ba7cbc7101877ed20ff19654812e2447d0121b7cba14c47773de21b631aa8ac6 data\assur_ibm_inventory.csv
+- release/greco_packet_20260217_184732/data/assur_ibm_inventory.csv: CSV table, 1,210 rows. Columns: source_manifest, root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at
+- release/greco_packet_20260217_184732/data/canonical_reference_map.csv: CSV table, 1,105 rows. Columns: duplicate_key, duplicate_count, topic, file_name, bytes, full_path, root_path, modified_at
+- release/greco_packet_20260217_184732/data/greco_finishup_intake.csv: CSV table, 240 rows. Columns: gate, score, feature, topic, duplicate_count, bytes, file_name, modified_at, cache_method, has_cached_text
+- release/greco_packet_20260217_184732/data/ibm_archive_master.csv: CSV table, 1,226 rows. Columns: source_manifest, root_path, full_path, directory_path, file_name, extension, file_type, topic, bytes, modified_at
+- release/greco_packet_20260217_184732/data/recent_repo_summary.json: JSON object with keys: generated_at, metrics, latest_material_changes
+- release/greco_packet_20260217_184732/docs/greco-command-center.md: GRECO Command Center v1
+- release/greco_packet_20260217_184732/docs/greco-design-reference.md: GRECO Design Reference (Living) — <<<<<<< ours This is the single orientation reference that connects: ======= This is the **single orientation reference** that
+- release/greco_packet_20260217_184732/docs/greco-finalization-brief.md: GRECO Finalization Brief — Generated: 2026-02-17T18:47:30
+- release/greco_packet_20260217_184732/docs/greco-master-brief.md: GRECO Master Brief — Generated: 2026-02-17T18:47:32
+- release/greco_packet_20260217_184732/docs/greco-next-step-loop.md: Greco Next-Step Loop — Generated: 2026-02-17T18:47:31 Plan source: `C:\Users\Sator\macro-maestro\greco_helix8421\app\docs\greco-program-evaluation-and-task-plan
+- release/greco_packet_20260217_184732/docs/greco-presentation-outline-v1.md: GRECO Presentation Outline v1
+- release/greco_packet_20260217_184732/docs/greco-release-checklist-v1.md: GRECO Release Checklist v1
+- release/greco_packet_20260217_184732/docs/greco-verify.md: GRECO Verify Checklist (Deterministic Readiness) — <<<<<<< ours # GRECO Verify Checklist (Deterministic Readiness)
+- release/greco_packet_20260217_184732/docs/ibm-archive-consolidation-brief.md: IBM Archive Consolidation Brief — Generated: 2026-02-17T18:47:28 Source manifests: - `C:\Users\Sator\macro-maestro\greco_helix8421\archive_roundups\knowledge\gr
+- release/greco_packet_20260217_184732/docs/recent_repo_summary.md: Recent Repo Summary — Generated: 2026-02-17T18:47:32
+- … 48 more in receipt.json
+
+## GRECO Reports (81 files)
+
+- reports/hpscans_ocr/ocr_keyword_hits.csv: CSV table, 11 rows. Columns: file, keyword, snippet
+- reports/hpscans_ocr/ocr_summary.csv: CSV table, 75 rows. Columns: file, pages, chars, text_pages, ocr_pages, keywords_found
+- reports/hpscans_ocr/run_meta.json: JSON object with keys: pdf_dir, out_dir, pdf_count, seconds, keywords, hit_rows
+- reports/hpscans_ocr/texts/scan.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0001.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0002.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0003.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0004.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0005.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0006.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0007.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0008.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0009.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0010.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0011.txt: --- PAGE 1 (text) ---
+- reports/hpscans_ocr/texts/scan0012.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0013.txt: --- PAGE 1 (text) ---
+- reports/hpscans_ocr/texts/scan0014.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0015.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0016.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0017.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0018.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0019.txt: --- PAGE 1 (text) ---
+- reports/hpscans_ocr/texts/scan0020.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0021.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0022.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0023.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0024.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0025.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0026.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0027.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0028.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0029.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0030.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0031.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0032.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0033.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0034.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0035.txt: --- PAGE 1 (ocr) ---
+- reports/hpscans_ocr/texts/scan0036.txt: --- PAGE 1 (ocr) ---
+- … 41 more in receipt.json
+
+## GRECO Briefs and Design Docs (19 files)
+
+- docs/google-drive-link-intake.md: Google Drive Link Intake — Generated: 2026-02-18T01:47:49 Source list: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\intake\google_
+- docs/greco-command-center.md: GRECO Command Center v1
+- docs/greco-design-reference.md: GRECO Design Reference (Living) — <<<<<<< ours This is the single orientation reference that connects: ======= This is the **single orientation reference** that
+- docs/greco-finalization-brief.md: GRECO Finalization Brief — Generated: 2026-02-18T01:47:49
+- docs/greco-finishup-intake.md: Greco Finish-Up Intake — Generated: 2026-02-18T01:47:49 Source: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consolidated\canonica
+- docs/greco-inclusion-decision.md: Inclusion Decision: Design Reference and Failure Atlas
+- docs/greco-master-brief.md: GRECO Master Brief — Generated: 2026-02-18T01:47:50
+- docs/greco-next-step-loop.md: Greco Next-Step Loop — Generated: 2026-02-18T01:47:50 Plan source: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\app\docs\greco-program-evaluation-a
+- docs/greco-presentation-outline-v1.md: GRECO Presentation Outline v1
+- docs/greco-release-checklist-v1.md: GRECO Release Checklist v1
+- docs/greco_repo_ingest_shortlist.md: Greco Repo Ingest Shortlist — Generated: 2026-02-14T04:20:08
+- docs/reference-material-index.md: Reference Material Index — Generated: 2026-02-18T01:47:49 Source master: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consolidated
+- docs/references/README.md: Topic Summaries Index — Generated from canonical reference map: `archive_roundups/consolidated/canonical_reference_map.csv`
+- docs/references/archive-summary.md: Archive Reference Summary — Generated: 2026-02-17T22:56:47 Source canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\cons
+- docs/references/equations-summary.md: Equations Reference Summary — Generated: 2026-02-17T22:56:47 Source canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\co
+- docs/references/gpt_assets-summary.md: Gpt_Assets Reference Summary — Generated: 2026-02-17T22:56:47 Source canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\c
+- docs/references/patent-summary.md: Patent Reference Summary — Generated: 2026-02-17T22:56:47 Source canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\conso
+- docs/references/scans-summary.md: Scans Reference Summary — Generated: 2026-02-17T22:56:47 Source canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consol
+- docs/references/spec-summary.md: Spec Reference Summary — Generated: 2026-02-17T22:56:47 Source canonical map: `C:\Users\Sator\OneDrive\Documents\GitHub\greco_helix8421\archive_roundups\consoli
+
+## GRECO Tooling (35 files)
+
+- .github/act-history.json: JSON list of 5 items
+- .github/workflows/greco-verify.yml: name: Greco Verify CI
+- app/docs/greco-chelix-10ai-master-equations.md: GRECO-CHELIX-10AI Master Equations (v0.2 codified) — This document maps the **Master of Master Equations** into executable helpers shared across app/runtime exa
+- app/docs/greco-program-evaluation-and-task-plan-v0.1.md: GRECO Program Evaluation & Task Plan (v0.1) — This document evaluates current conclusions from our discussions against what is implemented in-repo, then defines
+- app/docs/greco-program-task-backlog.yaml: version: 0.1
+- app/docs/green-zone-governor-v0.1.md: Green Zone Governor Interface v0.1 — This document defines a buildable governor interface for deterministic legitimacy gating. The governor **does not** replace
+- app/docs/recent_repo_summary.md: Recent Repo Summary — Generated: 2026-02-18T01:47:50
+- app/src/lib/grecoChelix10ai.ts: import { createHash } from "node:crypto";
+- app/src/lib/greenZoneGovernor.ts: export type Verdict = "COMMIT" | "SNAP" | "DAMP" | "RELOOP" | "REJECT";
+- scripts/build-drive-link-intake.py: Normalize and dedupe Google Drive links into consolidated intake artifacts. Defines: _extract_id, _canonical, _read_links, _write_csv, _write_md, main
+- scripts/build-greco-finalization.py: Build a presentable GRECO finalization brief from local inventory artifacts. Defines: parse_dt, read_csv, top_recent, top_by_size, classify_focus, build_brief, 
+- scripts/build-greco-finishup-intake.py: Build a Greco finish-up intake shortlist from consolidated drive indexes. Defines: _read_cache, _is_drive_relevant, _has_keyword, _compute, _read_items, _write_
+- scripts/build-greco-loop-brief.py: Build next-step loop brief from program plan + governor spec + intake gate. Defines: _read, _extract_phase_tasks, _extract_verdicts, _read_intake, _counts, _top
+- scripts/build-ibm-archive-brief.py: Build IBM archive consolidation artifacts from harvested manifests and scanner runs. Defines: _latest, _to_int, _is_ibm_relevant, _read_manifest, _read_suppleme
+- scripts/build-master-brief.py: Build a single presentation-ready master brief from existing GRECO docs. Defines: _read, _extract, build, main
+- scripts/build-pdf-ocr-cache.py: Extract PDF text/OCR cache from canonical references (focused and resumable). Defines: find_tesseract, read_existing_cache, extract_pdf_text, main
+- scripts/build-reference-index.py: Build canonical IBM/Greco reference map from consolidated inventory + duplicate heuristics. Defines: _read_master, _read_dupes, _dup_key, _path_rank, _choose_ca
+- scripts/build-reverse-radius-brief.py: Build a reverse-radius failure geometry brief from canonical IBM/archive indexes. Defines: _read_rows, _read_cache, _is_ibm_candidate, _pick, _geometry_map, _sn
+- scripts/build-topic-summaries.py: Generate topic summary docs from canonical reference map. Defines: _read_refs, _safe_read_text, _read_pdf_cache, _read_docx_text, _find_tesseract, _extract_pdf_
+- scripts/export-release-packet.ps1: param(
+- scripts/greco_verify.sh: #!/usr/bin/env bash
+- scripts/harvest-greco-assets.ps1: param(
+- scripts/hash-dedupe-from-manifest.ps1: param(
+- scripts/make_pdfs.sh: #!/usr/bin/env bash
+- scripts/pdf_from_txt.py: Defines: main
+- scripts/run-full-consolidation.ps1: param(
+- scripts/scan-assur-archive.ps1: param(
+- scripts/sync-repo-materials.py: Multi-pass material intake and summary sync across consumer repos. Defines: _to_iso, _load_previous_summary, _collect_recent_files, _read_csv_rows, _compute_met
+- sql/01_schema.sql: -- 01_schema.sql
+- sql/02_leaderboard_view.sql: -- 02_leaderboard_view.sql
+- sql/03_rls_policies.sql: -- 03_rls_policies.sql
+- sql/10_greco_lab.sql: -- 10_greco_lab.sql
+- sql/11_archive_media_inventory.sql: -- 11_archive_media_inventory.sql
+- tools/build_master.mjs: // Node-only doc concatenator. No dependencies.
+- tools/extract_equations.mjs: // Node-only (no deps). Extracts equation-like lines/blocks from docs/10_master_equations.md
+
+## GRECO Loose Shards (13 files)
+
+- .actrc: -P ubuntu-latest=catthehacker/ubuntu:act-latest
+- .gitignore: __pycache__/
+- .vscode/launch.json: JSON (could not parse)
+- .vscode/tasks.json: JSON object with keys: version, tasks
+- Music - Shortcut.lnk: LNK file, 994 bytes. Receipted by hash only.
+- Thumbs.db: DB file, 18,944 bytes. Receipted by hash only.
+- android_photo_matches.csv: CSV table, 2,520 rows. Columns: FullName, DirectoryName, Name, Length, LastWriteTime
+- docker-compose.yml: services:
+- onedrive_media_index.csv: CSV table, 1,519 rows. Columns: FullName, DirectoryName, Name, Length, LastWriteTime
+- original_93931d20-4930-42b1-8444-5677fa4a69f1_2025_08_30 7_14 AM Office Lens (3).jpg: JPG file, 1,520,338 bytes. Receipted by hash only.
+- priority_media_matches.csv: CSV table, 1,519 rows. Columns: FullName, DirectoryName, Name, Length, LastWriteTime
+- scanner_pdf_matches.csv: CSV table, 267 rows. Columns: FullName, DirectoryName, Name, Length, LastWriteTime
+- strict_photo_scan_matches.csv: CSV table, 1,609 rows. Columns: FullName, DirectoryName, Name, Length, LastWriteTime
