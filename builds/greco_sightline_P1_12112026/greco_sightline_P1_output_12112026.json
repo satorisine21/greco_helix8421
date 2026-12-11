@@ -1,0 +1,131 @@
+{
+ "canvas": "9x12",
+ "center": [
+  "9/2",
+  "6"
+ ],
+ "S": [
+  "3/4",
+  "41/4"
+ ],
+ "S_ring_r2": "257/8",
+ "rows": [
+  {
+   "letter": "G",
+   "map": 12,
+   "point": [
+    "3/2",
+    "101/16"
+   ],
+   "ray_len2_from_S": "4113/256",
+   "ray_slope": "-21/4",
+   "ring_r2_from_center": "2329/256",
+   "crosses_red_diag": false,
+   "crosses_green_diag": false,
+   "kiss6_of_map": [
+    [
+     3
+    ],
+    5
+   ]
+  },
+  {
+   "letter": "R",
+   "map": 23,
+   "point": [
+    "3",
+    "13/2"
+   ],
+   "ray_len2_from_S": "153/8",
+   "ray_slope": "-5/3",
+   "ring_r2_from_center": "5/2",
+   "crosses_red_diag": false,
+   "crosses_green_diag": false,
+   "kiss6_of_map": [
+    [
+     2,
+     1
+    ],
+    4
+   ]
+  },
+  {
+   "letter": "E",
+   "map": 10,
+   "point": [
+    "9/2",
+    "107/16"
+   ],
+   "ray_len2_from_S": "6849/256",
+   "ray_slope": "-19/20",
+   "ring_r2_from_center": "121/256",
+   "crosses_red_diag": true,
+   "crosses_green_diag": false,
+   "kiss6_of_map": [
+    [
+     1
+    ],
+    5
+   ]
+  },
+  {
+   "letter": "C",
+   "map": 8,
+   "point": [
+    "6",
+    "55/8"
+   ],
+   "ray_len2_from_S": "2493/64",
+   "ray_slope": "-9/14",
+   "ring_r2_from_center": "193/64",
+   "crosses_red_diag": true,
+   "crosses_green_diag": true,
+   "kiss6_of_map": [
+    [
+     5
+    ],
+    4
+   ]
+  },
+  {
+   "letter": "O",
+   "map": 20,
+   "point": [
+    "15/2",
+    "113/16"
+   ],
+   "ray_len2_from_S": "14265/256",
+   "ray_slope": "-17/36",
+   "ring_r2_from_center": "2593/256",
+   "crosses_red_diag": true,
+   "crosses_green_diag": true,
+   "kiss6_of_map": [
+    [
+     5,
+     0
+    ],
+    4
+   ]
+  }
+ ],
+ "GRECO_letter_sum": 73,
+ "GRECO_sum_is_prime": true,
+ "GRECO_concat": 122310820,
+ "rail_hits_center?": false,
+ "rail_offset_at_center": "11/16",
+ "GRECO_concat_kiss6": [
+  [
+   1,
+   2,
+   2,
+   1,
+   5,
+   0,
+   3,
+   2,
+   4,
+   3
+  ],
+  5
+ ]
+}

@@ -1,0 +1,5 @@
+agree with naive: 20200/20200
+bits    10,000  tethers     3,868  fast    0.001s  naive    0.005 s  rebuild_exact True
+bits   100,000  tethers    38,685  fast    0.024s  naive    0.560 s  rebuild_exact True
+bits   300,000  tethers   116,056  fast    0.060s  naive    (skip)  rebuild_exact True
+bits 1,000,000  tethers   386,853  fast    0.397s  naive    (skip)  rebuild_exact True
