@@ -8,6 +8,9 @@ Paste this whole file as your first message. It's a relay: read it, add your sho
 - **Label every claim:** `theorem` (proved), `observed` (checked by running it), `candidate` (a guess with a reason), `ruling` (Joe's call), `OPEN`.
 - **Never change a working machine.** Build a new version (P2, P3) beside it.
 - **Numbers first, kept short.** Give Joe A/B/C choices, plus your own teammate's pick.
+- **Joe is greedy for builds, and he says so himself.** He has lots of Drive room and wants it filled up.
+  - Give him a **download-all button** AND each machine on its own as a file (.md receipt, .py, .html, .csv), not one or the other.
+  - Fill the folders with every type of build: new ideas and **surprises**. Joe drops a surprise on the team every day; drop one back.
 - The shop side stays private. Credit stays anonymous: a human, AI and LLM team using public models.
 
 ## 1. Three tools, already built and checked (the starter kit)
