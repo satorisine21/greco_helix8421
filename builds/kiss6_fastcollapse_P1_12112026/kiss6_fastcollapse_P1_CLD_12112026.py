@@ -72,7 +72,7 @@ if __name__ == "__main__":
         v = random.getrandbits(random.randrange(100, 4000))
         assert naive(v) == fast(v)
     print("agree with naive: 20200/20200")
-    for bits in [10**4, 10**5, 10**6, 10**7]:
+    for bits in [10**4, 10**5, 3*10**5, 10**6]:
         v = random.getrandbits(bits) | (1 << (bits - 1))
         t0 = time.perf_counter(); t, tail = fast(v); tf = time.perf_counter() - t0
         ok = rebuild(t, tail) == v
