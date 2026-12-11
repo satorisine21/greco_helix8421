@@ -1,0 +1,69 @@
+{
+ "1_normalize": {
+  "input": "dont cheat yourself treat yourself",
+  "how": "lineal ring (base 27)",
+  "digits": 48
+ },
+ "2_kiss6": {
+  "tethers": 62,
+  "tail": 4,
+  "rebuild_exact": true,
+  "first_12": [
+   3,
+   4,
+   3,
+   0,
+   3,
+   5,
+   3,
+   5,
+   0,
+   0,
+   3,
+   3
+  ],
+  "sig369_first_12": [
+   3,
+   6,
+   3,
+   3,
+   3,
+   9,
+   3,
+   9,
+   3,
+   3,
+   3,
+   3
+  ]
+ },
+ "3_4_billiard": {
+  "rejects_A": 9,
+  "rejects_B": 5,
+  "reject_rate": "7/62",
+  "projected_sum": 12,
+  "collisions": 14,
+  "collision_seats": {
+   "3": 2,
+   "6": 8,
+   "9": 4
+  }
+ },
+ "5_entropy": {
+  "counts_0to5": [
+   6,
+   5,
+   10,
+   16,
+   14,
+   11
+  ],
+  "W_digits": 43,
+  "log2W_per_tether~": 2.257809,
+  "shannon_2^(N*H)_digits": 93,
+  "H_bits_per_tether~": 2.475238,
+  "max_bits~(log2 6)": 2.584963,
+  "machine_reading": "7/62",
+  "machine_note": "reject rate; see --study for how well it tracks H"
+ }
+}
